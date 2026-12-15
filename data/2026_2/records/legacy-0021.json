@@ -1,0 +1,84 @@
+{
+  "events": [
+    {
+      "goalTeamAbbr": "BQB",
+      "note": "",
+      "playerId": "15",
+      "teamAbbr": "BQB",
+      "time": "8:28",
+      "type": "红牌"
+    },
+    {
+      "goalTeamAbbr": "QX",
+      "note": "",
+      "playerId": "10",
+      "teamAbbr": "QX",
+      "time": "10:27",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "18",
+      "teamAbbr": "BQB",
+      "time": "18:22",
+      "type": "乌龙"
+    },
+    {
+      "goalTeamAbbr": "QX",
+      "note": "",
+      "playerId": "20",
+      "teamAbbr": "QX",
+      "time": "24:40",
+      "type": "进球"
+    },
+    {
+      "goalTeamAbbr": "QX",
+      "note": "",
+      "playerId": "10",
+      "teamAbbr": "QX",
+      "time": "38:19",
+      "type": "进球"
+    },
+    {
+      "goalTeamAbbr": "QX",
+      "note": "",
+      "playerId": "2",
+      "teamAbbr": "QX",
+      "time": "41:36",
+      "type": "进球"
+    },
+    {
+      "goalTeamAbbr": "BQB",
+      "note": "",
+      "playerId": "42",
+      "teamAbbr": "BQB",
+      "time": "43:26",
+      "type": "黄牌"
+    },
+    {
+      "goalTeamAbbr": "BQB",
+      "note": "",
+      "playerId": "69",
+      "teamAbbr": "BQB",
+      "time": "44:17",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0021",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0021",
+    "refFee": 40,
+    "referee": "张家齐",
+    "score": "5:1",
+    "team1": "QX",
+    "team2": "BQB",
+    "time": "2026-10-23T17:00",
+    "upcoming": false
+  },
+  "team1Goal": 5,
+  "team1Name": "七喜",
+  "team2Goal": 1,
+  "team2Name": "比奇堡联",
+  "time": "2026-10-23T17:00"
+}

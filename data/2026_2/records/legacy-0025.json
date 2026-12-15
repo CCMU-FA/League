@@ -1,0 +1,20 @@
+{
+  "events": [],
+  "id": "legacy-0025",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0025",
+    "refFee": 150,
+    "referee": "佧米力江",
+    "score": "1:2",
+    "team1": "PSG",
+    "team2": "SPR",
+    "time": "2026-10-28T16:00",
+    "upcoming": false
+  },
+  "team1Goal": 1,
+  "team1Name": "PASARGAD",
+  "team2Goal": 2,
+  "team2Name": "SPIRIT",
+  "time": "2026-10-28T16:00"
+}

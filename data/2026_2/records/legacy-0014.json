@@ -1,0 +1,98 @@
+{
+  "events": [
+    {
+      "note": "",
+      "playerId": "9",
+      "teamAbbr": "PSG",
+      "time": "18:41",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "26",
+      "teamAbbr": "BGT",
+      "time": "18:45",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "19",
+      "teamAbbr": "BGT",
+      "time": "19:58",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "26",
+      "teamAbbr": "BGT",
+      "time": "25:00",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "13",
+      "teamAbbr": "BGT",
+      "time": "30:01",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "4",
+      "teamAbbr": "PSG",
+      "time": "38:32",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "10",
+      "teamAbbr": "BGT",
+      "time": "39:51",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "21",
+      "teamAbbr": "PSG",
+      "time": "42:36",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "4",
+      "teamAbbr": "PSG",
+      "time": "43:31",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "6",
+      "teamAbbr": "PSG",
+      "time": "58:36",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "10",
+      "teamAbbr": "PSG",
+      "time": "63:00",
+      "type": "红牌"
+    }
+  ],
+  "id": "legacy-0014",
+  "summary": {
+    "assistRefs": "张兴源,都熠桐",
+    "id": "legacy-0014",
+    "refFee": 60,
+    "referee": "周子意",
+    "score": "3:1",
+    "team1": "BGT",
+    "team2": "PSG",
+    "time": "2026-09-22T18:17",
+    "upcoming": false
+  },
+  "team1Goal": 3,
+  "team1Name": "黑山羊",
+  "team2Goal": 1,
+  "team2Name": "PASARGAD",
+  "time": "2026-09-22T18:17"
+}

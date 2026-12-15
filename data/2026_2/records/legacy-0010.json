@@ -1,0 +1,42 @@
+{
+  "events": [
+    {
+      "note": "",
+      "playerId": "5",
+      "teamAbbr": "DPG",
+      "time": "29:46",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "5",
+      "teamAbbr": "DPG",
+      "time": "38:36",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "10",
+      "teamAbbr": "XWM",
+      "time": "43:53",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0010",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0010",
+    "refFee": 30,
+    "referee": "张兴源",
+    "score": "0:1",
+    "team1": "DPG",
+    "team2": "XWM",
+    "time": "2026-09-21T18:12",
+    "upcoming": false
+  },
+  "team1Goal": 0,
+  "team1Name": "东单公园巡游者",
+  "team2Goal": 1,
+  "team2Name": "宣武医院梦之队",
+  "time": "2026-09-21T18:12"
+}

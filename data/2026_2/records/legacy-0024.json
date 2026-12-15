@@ -1,0 +1,70 @@
+{
+  "events": [
+    {
+      "note": "进球⚽️",
+      "playerId": "10",
+      "teamAbbr": "XJ",
+      "time": "56",
+      "type": "进球"
+    },
+    {
+      "note": "黄牌🟨",
+      "playerId": "29",
+      "teamAbbr": "XJ",
+      "time": "48",
+      "type": "黄牌"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "5",
+      "teamAbbr": "XJ",
+      "time": "46",
+      "type": "进球"
+    },
+    {
+      "note": "黄牌🟨",
+      "playerId": "5",
+      "teamAbbr": "XJ",
+      "time": "45",
+      "type": "黄牌"
+    },
+    {
+      "note": "黄牌🟨",
+      "playerId": "28",
+      "teamAbbr": "XZT",
+      "time": "34",
+      "type": "黄牌"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "3",
+      "teamAbbr": "XJ",
+      "time": "28",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "6",
+      "teamAbbr": "XJ",
+      "time": "7",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0024",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0024",
+    "refFee": 30,
+    "referee": "刘俊辉",
+    "score": "4:0",
+    "team1": "XJ",
+    "team2": "XZT",
+    "time": "2026-10-26T18:00",
+    "upcoming": false
+  },
+  "team1Goal": 4,
+  "team1Name": "足球小酱",
+  "team2Goal": 0,
+  "team2Name": "选择题对对队",
+  "time": "2026-10-26T18:00"
+}

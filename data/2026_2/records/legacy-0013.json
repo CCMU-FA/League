@@ -1,0 +1,63 @@
+{
+  "events": [
+    {
+      "note": "",
+      "playerId": "7",
+      "teamAbbr": "QX",
+      "time": "10:54",
+      "type": "乌龙"
+    },
+    {
+      "note": "",
+      "playerId": "18",
+      "teamAbbr": "SPR",
+      "time": "14:17",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "50",
+      "teamAbbr": "SPR",
+      "time": "26:06",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "18",
+      "teamAbbr": "SPR",
+      "time": "47:36",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "1",
+      "teamAbbr": "QX",
+      "time": "53:04",
+      "type": "黄牌"
+    },
+    {
+      "note": "点球",
+      "playerId": "18",
+      "teamAbbr": "SPR",
+      "time": "53:19",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0013",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0013",
+    "refFee": 40,
+    "referee": "杨恒",
+    "score": "0:4",
+    "team1": "QX",
+    "team2": "SPR",
+    "time": "2026-09-21T18:23",
+    "upcoming": false
+  },
+  "team1Goal": 0,
+  "team1Name": "七喜",
+  "team2Goal": 4,
+  "team2Name": "SPIRIT",
+  "time": "2026-09-21T18:23"
+}

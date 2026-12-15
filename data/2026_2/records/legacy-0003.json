@@ -1,0 +1,49 @@
+{
+  "events": [
+    {
+      "note": "",
+      "playerId": "12",
+      "teamAbbr": "JGD",
+      "time": "10:22",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "79",
+      "teamAbbr": "DPG",
+      "time": "17:30",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "79",
+      "teamAbbr": "DPG",
+      "time": "18:25",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "5",
+      "teamAbbr": "DPG",
+      "time": "40:14",
+      "type": "黄牌"
+    }
+  ],
+  "id": "legacy-0003",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0003",
+    "refFee": 30,
+    "referee": "王唯一",
+    "score": "1:2",
+    "team1": "JGD",
+    "team2": "DPG",
+    "time": "2026-09-16T19:19",
+    "upcoming": false
+  },
+  "team1Goal": 1,
+  "team1Name": "首医融创队",
+  "team2Goal": 2,
+  "team2Name": "东单公园巡游者",
+  "time": "2026-09-16T19:19"
+}

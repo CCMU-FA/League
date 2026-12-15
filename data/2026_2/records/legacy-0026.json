@@ -1,0 +1,20 @@
+{
+  "events": [],
+  "id": "legacy-0026",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0026",
+    "refFee": 40,
+    "referee": "赵立强",
+    "score": "0:0",
+    "team1": "MDQ",
+    "team2": "XWM",
+    "time": "2026-10-28T17:00",
+    "upcoming": false
+  },
+  "team1Goal": 0,
+  "team1Name": "蒙的全队",
+  "team2Goal": 0,
+  "team2Name": "宣武医院梦之队",
+  "time": "2026-10-28T17:00"
+}

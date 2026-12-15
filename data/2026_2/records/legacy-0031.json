@@ -1,0 +1,42 @@
+{
+  "events": [
+    {
+      "note": "进球⚽️",
+      "playerId": "39",
+      "teamAbbr": "BX",
+      "time": "45",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "17",
+      "teamAbbr": "XWM",
+      "time": "35",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "28",
+      "teamAbbr": "XWM",
+      "time": "30",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0031",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0031",
+    "refFee": 150,
+    "referee": "张兴源",
+    "score": "2:1",
+    "team1": "XWM",
+    "team2": "BX",
+    "time": "2026-11-02T18:00",
+    "upcoming": false
+  },
+  "team1Goal": 2,
+  "team1Name": "宣武医院梦之队",
+  "team2Goal": 1,
+  "team2Name": "八喜",
+  "time": "2026-11-02T18:00"
+}

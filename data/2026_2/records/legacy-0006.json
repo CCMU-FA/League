@@ -1,0 +1,42 @@
+{
+  "events": [
+    {
+      "note": "",
+      "playerId": "9",
+      "teamAbbr": "QX",
+      "time": "24:06",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "4",
+      "teamAbbr": "QX",
+      "time": "31:40",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "10",
+      "teamAbbr": "XZD",
+      "time": "54:05",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0006",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0006",
+    "refFee": 40,
+    "referee": "赵立强",
+    "score": "2:1",
+    "team1": "QX",
+    "team2": "XZD",
+    "time": "2026-09-18T17:16",
+    "upcoming": false
+  },
+  "team1Goal": 2,
+  "team1Name": "七喜",
+  "team2Goal": 1,
+  "team2Name": "海底小纵队",
+  "time": "2026-09-18T17:16"
+}

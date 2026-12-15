@@ -1,0 +1,42 @@
+{
+  "events": [
+    {
+      "note": "",
+      "playerId": "39",
+      "teamAbbr": "BX",
+      "time": "25:19",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "39",
+      "teamAbbr": "BX",
+      "time": "36:58",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "28",
+      "teamAbbr": "BX",
+      "time": "44:38",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0009",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0009",
+    "refFee": 30,
+    "referee": "刘俊辉",
+    "score": "3:0",
+    "team1": "BX",
+    "team2": "MDQ",
+    "time": "2026-09-20T15:46",
+    "upcoming": false
+  },
+  "team1Goal": 3,
+  "team1Name": "八喜",
+  "team2Goal": 0,
+  "team2Name": "蒙的全队",
+  "time": "2026-09-20T15:46"
+}

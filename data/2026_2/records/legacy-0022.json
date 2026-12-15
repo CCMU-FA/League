@@ -1,0 +1,84 @@
+{
+  "events": [
+    {
+      "note": "进球⚽️",
+      "playerId": "21",
+      "teamAbbr": "PSG",
+      "time": "45",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "21",
+      "teamAbbr": "XJ",
+      "time": "37",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "21",
+      "teamAbbr": "XJ",
+      "time": "37",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "6",
+      "teamAbbr": "PSG",
+      "time": "31",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "29",
+      "teamAbbr": "XJ",
+      "time": "28",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "17",
+      "teamAbbr": "XJ",
+      "time": "24",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "21",
+      "teamAbbr": "PSG",
+      "time": "17",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "29",
+      "teamAbbr": "XJ",
+      "time": "13",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "17",
+      "teamAbbr": "XJ",
+      "time": "10",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0022",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0022",
+    "refFee": 40,
+    "referee": "张家齐",
+    "score": "6:3",
+    "team1": "XJ",
+    "team2": "PSG",
+    "time": "2026-10-25T11:27",
+    "upcoming": false
+  },
+  "team1Goal": 6,
+  "team1Name": "足球小酱",
+  "team2Goal": 3,
+  "team2Name": "PASARGAD",
+  "time": "2026-10-25T11:27"
+}

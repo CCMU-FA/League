@@ -1,0 +1,70 @@
+{
+  "events": [
+    {
+      "note": "进球⚽️",
+      "playerId": "20",
+      "teamAbbr": "XWM",
+      "time": "45",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "10",
+      "teamAbbr": "XWM",
+      "time": "41",
+      "type": "进球"
+    },
+    {
+      "note": "黄牌🟨",
+      "playerId": "19",
+      "teamAbbr": "ZDY",
+      "time": "31",
+      "type": "黄牌"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "7",
+      "teamAbbr": "XWM",
+      "time": "26",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "4",
+      "teamAbbr": "XWM",
+      "time": "20",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "28",
+      "teamAbbr": "XWM",
+      "time": "5",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "4",
+      "teamAbbr": "XWM",
+      "time": "3",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0017",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0017",
+    "refFee": 30,
+    "referee": "张兴源",
+    "score": "0:6",
+    "team1": "ZDY",
+    "team2": "XWM",
+    "time": "2026-10-16T17:32",
+    "upcoming": false
+  },
+  "team1Goal": 0,
+  "team1Name": "自定义名称138",
+  "team2Goal": 6,
+  "team2Name": "宣武医院梦之队",
+  "time": "2026-10-16T17:32"
+}

@@ -1,0 +1,20 @@
+{
+  "events": [],
+  "id": "legacy-0008",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0008",
+    "refFee": 0,
+    "referee": "周子意",
+    "score": "3:0",
+    "team1": "XZD",
+    "team2": "PSG",
+    "time": "2026-09-20T15:45",
+    "upcoming": false
+  },
+  "team1Goal": 3,
+  "team1Name": "海底小纵队",
+  "team2Goal": 0,
+  "team2Name": "PASARGAD",
+  "time": "2026-09-20T15:45"
+}

@@ -1,0 +1,37 @@
+{
+  "events": [
+    {
+      "goalTeamAbbr": "JGD",
+      "note": "点球",
+      "playerId": "18",
+      "teamAbbr": "JGD",
+      "time": "14",
+      "type": "点球"
+    },
+    {
+      "goalTeamAbbr": "JGD",
+      "note": "",
+      "playerId": "6",
+      "teamAbbr": "JGD",
+      "time": "20",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0018",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0018",
+    "refFee": 30,
+    "referee": "肖天时",
+    "score": "0:2",
+    "team1": "BX",
+    "team2": "JGD",
+    "time": "2026-10-22T17:00",
+    "upcoming": false
+  },
+  "team1Goal": 0,
+  "team1Name": "八喜",
+  "team2Goal": 2,
+  "team2Name": "首医融创队",
+  "time": "2026-10-22T17:00"
+}

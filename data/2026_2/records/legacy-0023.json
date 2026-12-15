@@ -1,0 +1,56 @@
+{
+  "events": [
+    {
+      "note": "进球⚽️",
+      "playerId": "79",
+      "teamAbbr": "DPG",
+      "time": "47",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "79",
+      "teamAbbr": "DPG",
+      "time": "41",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "79",
+      "teamAbbr": "DPG",
+      "time": "18",
+      "type": "进球"
+    },
+    {
+      "note": "黄牌🟨",
+      "playerId": "66",
+      "teamAbbr": "DPG",
+      "time": "16",
+      "type": "黄牌"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "7",
+      "teamAbbr": "DPG",
+      "time": "4",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0023",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0023",
+    "refFee": 30,
+    "referee": "张兴源",
+    "score": "4:1",
+    "team1": "DPG",
+    "team2": "MDQ",
+    "time": "2026-10-26T17:00",
+    "upcoming": false
+  },
+  "team1Goal": 4,
+  "team1Name": "东单公园巡游者",
+  "team2Goal": 1,
+  "team2Name": "蒙的全队",
+  "time": "2026-10-26T17:00"
+}

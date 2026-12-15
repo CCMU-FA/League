@@ -1,0 +1,56 @@
+{
+  "events": [
+    {
+      "note": "进球⚽️",
+      "playerId": "7",
+      "teamAbbr": "BGT",
+      "time": "37",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "17",
+      "teamAbbr": "XJ",
+      "time": "31",
+      "type": "进球"
+    },
+    {
+      "note": "黄牌🟨",
+      "playerId": "21",
+      "teamAbbr": "XJ",
+      "time": "27",
+      "type": "黄牌"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "7",
+      "teamAbbr": "BGT",
+      "time": "18",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "17",
+      "teamAbbr": "XJ",
+      "time": "15",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0027",
+  "summary": {
+    "assistRefs": "都熠桐",
+    "id": "legacy-0027",
+    "refFee": 150,
+    "referee": "张兴源",
+    "score": "2:2",
+    "team1": "XJ",
+    "team2": "BGT",
+    "time": "2026-10-28T18:00",
+    "upcoming": false
+  },
+  "team1Goal": 2,
+  "team1Name": "足球小酱",
+  "team2Goal": 2,
+  "team2Name": "黑山羊",
+  "time": "2026-10-28T18:00"
+}

@@ -1,0 +1,45 @@
+{
+  "events": [
+    {
+      "goalTeamAbbr": "JGD",
+      "note": "",
+      "playerId": "3",
+      "teamAbbr": "JGD",
+      "time": "3:48",
+      "type": "进球"
+    },
+    {
+      "goalTeamAbbr": "XWM",
+      "note": "",
+      "playerId": "10",
+      "teamAbbr": "XWM",
+      "time": "26:36",
+      "type": "进球"
+    },
+    {
+      "goalTeamAbbr": "XWM",
+      "note": "",
+      "playerId": "10",
+      "teamAbbr": "XWM",
+      "time": "39:49",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0016",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0016",
+    "refFee": 30,
+    "referee": "张兴源",
+    "score": "2:1",
+    "team1": "XWM",
+    "team2": "JGD",
+    "time": "2026-10-12T17:22",
+    "upcoming": false
+  },
+  "team1Goal": 2,
+  "team1Name": "宣武医院梦之队",
+  "team2Goal": 1,
+  "team2Name": "首医融创队",
+  "time": "2026-10-12T17:22"
+}

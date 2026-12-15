@@ -1,0 +1,28 @@
+{
+  "events": [
+    {
+      "note": "",
+      "playerId": "6",
+      "teamAbbr": "DSM",
+      "time": "1:37",
+      "type": "乌龙"
+    }
+  ],
+  "id": "legacy-0005",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0005",
+    "refFee": 40,
+    "referee": "张家齐",
+    "score": "1:0",
+    "team1": "XWM",
+    "team2": "DSM",
+    "time": "2026-09-17T18:59",
+    "upcoming": false
+  },
+  "team1Goal": 1,
+  "team1Name": "宣武医院梦之队",
+  "team2Goal": 0,
+  "team2Name": "对什么队",
+  "time": "2026-09-17T18:59"
+}

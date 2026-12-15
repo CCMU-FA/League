@@ -1,0 +1,35 @@
+{
+  "events": [
+    {
+      "note": "进球⚽️",
+      "playerId": "14",
+      "teamAbbr": "DSM",
+      "time": "12",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "12",
+      "teamAbbr": "DPG",
+      "time": "6",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0033",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0033",
+    "refFee": 150,
+    "referee": "张兴源",
+    "score": "1:1",
+    "team1": "DPG",
+    "team2": "DSM",
+    "time": "",
+    "upcoming": false
+  },
+  "team1Goal": 1,
+  "team1Name": "东单公园巡游者",
+  "team2Goal": 1,
+  "team2Name": "对什么队",
+  "time": ""
+}

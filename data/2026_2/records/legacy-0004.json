@@ -1,0 +1,105 @@
+{
+  "events": [
+    {
+      "note": "",
+      "playerId": "15",
+      "teamAbbr": "BQB",
+      "time": "6:07",
+      "type": "红牌"
+    },
+    {
+      "note": "",
+      "playerId": "10",
+      "teamAbbr": "BGT",
+      "time": "16:00",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "21",
+      "teamAbbr": "BGT",
+      "time": "20:06",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "16",
+      "teamAbbr": "BQB",
+      "time": "27:15",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "10",
+      "teamAbbr": "BGT",
+      "time": "27:20",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "7",
+      "teamAbbr": "BGT",
+      "time": "27:56",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "6",
+      "teamAbbr": "BQB",
+      "time": "30:17",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "17",
+      "teamAbbr": "BGT",
+      "time": "30:30",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "11",
+      "teamAbbr": "BGT",
+      "time": "30:35",
+      "type": "黄牌"
+    },
+    {
+      "note": "",
+      "playerId": "30",
+      "teamAbbr": "BQB",
+      "time": "33:35",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "11",
+      "teamAbbr": "BGT",
+      "time": "53:18",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "11",
+      "teamAbbr": "BGT",
+      "time": "55:16",
+      "type": "红牌"
+    }
+  ],
+  "id": "legacy-0004",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0004",
+    "refFee": 40,
+    "referee": "陈舒简",
+    "score": "3:1",
+    "team1": "BGT",
+    "team2": "BQB",
+    "time": "2026-09-17T17:51",
+    "upcoming": false
+  },
+  "team1Goal": 3,
+  "team1Name": "黑山羊",
+  "team2Goal": 1,
+  "team2Name": "比奇堡联",
+  "time": "2026-09-17T17:51"
+}

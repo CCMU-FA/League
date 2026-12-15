@@ -1,0 +1,63 @@
+{
+  "events": [
+    {
+      "note": "",
+      "playerId": "47",
+      "teamAbbr": "ZDY",
+      "time": "5:29",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "9",
+      "teamAbbr": "ZDY",
+      "time": "13:26",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "47",
+      "teamAbbr": "ZDY",
+      "time": "14:12",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "11",
+      "teamAbbr": "ZDY",
+      "time": "16:25",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "19",
+      "teamAbbr": "ZDY",
+      "time": "41:23",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "11",
+      "teamAbbr": "ZDY",
+      "time": "46:45",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0001",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0001",
+    "refFee": 40,
+    "referee": "赵立强",
+    "score": "6:0",
+    "team1": "ZDY",
+    "team2": "AHZ",
+    "time": "2026-09-08T18:38",
+    "upcoming": false
+  },
+  "team1Goal": 6,
+  "team1Name": "自定义名称138",
+  "team2Goal": 0,
+  "team2Name": "爱好者队",
+  "time": "2026-09-08T18:38"
+}

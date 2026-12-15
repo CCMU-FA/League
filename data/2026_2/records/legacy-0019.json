@@ -1,0 +1,63 @@
+{
+  "events": [
+    {
+      "note": "进球⚽️",
+      "playerId": "7",
+      "teamAbbr": "BGT",
+      "time": "47",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "7",
+      "teamAbbr": "BGT",
+      "time": "38",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "7",
+      "teamAbbr": "BGT",
+      "time": "33",
+      "type": "进球"
+    },
+    {
+      "note": "黄牌🟨",
+      "playerId": "27",
+      "teamAbbr": "XZD",
+      "time": "30",
+      "type": "黄牌"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "7",
+      "teamAbbr": "BGT",
+      "time": "21",
+      "type": "进球"
+    },
+    {
+      "note": "进球⚽️",
+      "playerId": "7",
+      "teamAbbr": "BGT",
+      "time": "16",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0019",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0019",
+    "refFee": 150,
+    "referee": "赵立强",
+    "score": "5:0",
+    "team1": "BGT",
+    "team2": "XZD",
+    "time": "2026-10-22T18:00",
+    "upcoming": false
+  },
+  "team1Goal": 5,
+  "team1Name": "黑山羊",
+  "team2Goal": 0,
+  "team2Name": "海底小纵队",
+  "time": "2026-10-22T18:00"
+}

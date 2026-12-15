@@ -1,0 +1,50 @@
+{
+  "events": [
+    {
+      "note": "",
+      "playerId": "7",
+      "teamAbbr": "JGD",
+      "time": "12:07",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "7",
+      "teamAbbr": "JGD",
+      "time": "19:50",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "5",
+      "teamAbbr": "DSM",
+      "time": "24:14",
+      "type": "进球"
+    },
+    {
+      "goalTeamAbbr": "DSM",
+      "note": "",
+      "playerId": "8",
+      "teamAbbr": "DSM",
+      "time": "25:30",
+      "type": "点球"
+    }
+  ],
+  "id": "legacy-0011",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0011",
+    "refFee": 30,
+    "referee": "都熠桐",
+    "score": "2:2",
+    "team1": "JGD",
+    "team2": "DSM",
+    "time": "2026-09-21T18:16",
+    "upcoming": false
+  },
+  "team1Goal": 2,
+  "team1Name": "首医融创队",
+  "team2Goal": 2,
+  "team2Name": "对什么队",
+  "time": "2026-09-21T18:16"
+}

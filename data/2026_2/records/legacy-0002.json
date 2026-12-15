@@ -1,0 +1,56 @@
+{
+  "events": [
+    {
+      "note": "",
+      "playerId": "47",
+      "teamAbbr": "ZDY",
+      "time": "2:22",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "47",
+      "teamAbbr": "ZDY",
+      "time": "20:43",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "47",
+      "teamAbbr": "ZDY",
+      "time": "28:24",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "11",
+      "teamAbbr": "ZDY",
+      "time": "44:04",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "47",
+      "teamAbbr": "ZDY",
+      "time": "46:02",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0002",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0002",
+    "refFee": 30,
+    "referee": "张兴源",
+    "score": "0:5",
+    "team1": "MDQ",
+    "team2": "ZDY",
+    "time": "2026-09-15T18:24",
+    "upcoming": false
+  },
+  "team1Goal": 0,
+  "team1Name": "蒙的全队",
+  "team2Goal": 5,
+  "team2Name": "自定义名称138",
+  "time": "2026-09-15T18:24"
+}

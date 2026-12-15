@@ -1,0 +1,42 @@
+{
+  "events": [
+    {
+      "note": "",
+      "playerId": "30",
+      "teamAbbr": "BX",
+      "time": "6:20",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "11",
+      "teamAbbr": "ZDY",
+      "time": "9:27",
+      "type": "进球"
+    },
+    {
+      "note": "",
+      "playerId": "77",
+      "teamAbbr": "BX",
+      "time": "16:38",
+      "type": "进球"
+    }
+  ],
+  "id": "legacy-0007",
+  "summary": {
+    "assistRefs": "",
+    "id": "legacy-0007",
+    "refFee": 30,
+    "referee": "张兴源",
+    "score": "2:1",
+    "team1": "BX",
+    "team2": "ZDY",
+    "time": "2026-09-18T19:19",
+    "upcoming": false
+  },
+  "team1Goal": 2,
+  "team1Name": "八喜",
+  "team2Goal": 1,
+  "team2Name": "自定义名称138",
+  "time": "2026-09-18T19:19"
+}
