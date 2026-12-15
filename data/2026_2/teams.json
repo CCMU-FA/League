@@ -621,7 +621,7 @@
         "id": "7",
         "name": "里扎别克·胡斯曼",
         "docId": "",
-        "goals": 7,
+        "goals": 8,
         "redCards": 0,
         "yellowCards": 0,
         "isEligible": true
@@ -639,7 +639,7 @@
         "id": "11",
         "name": "沙木哈尔·也勒波拉提",
         "docId": "",
-        "goals": 1,
+        "goals": 2,
         "redCards": 1,
         "yellowCards": 1,
         "isEligible": true
@@ -792,13 +792,13 @@
     "points": 7,
     "wins": 2,
     "draws": 1,
-    "losses": 0,
-    "goalsFor": 8,
-    "goalsAgainst": 4,
+    "losses": 1,
+    "goalsFor": 10,
+    "goalsAgainst": 7,
     "forfeits": 0,
     "fairPlayPoints": 100,
     "depositBalance": 70,
-    "refFeeBalance": 25
+    "refFeeBalance": -50
   },
   "DSM": {
     "abbr": "DSM",
@@ -2412,7 +2412,7 @@
         "id": "18",
         "name": "薛梓恒",
         "docId": "2311119",
-        "goals": 2,
+        "goals": 3,
         "redCards": 0,
         "yellowCards": 1,
         "isEligible": true
@@ -2466,7 +2466,7 @@
         "id": "50",
         "name": "施喜强",
         "docId": "2431002",
-        "goals": 3,
+        "goals": 5,
         "redCards": 0,
         "yellowCards": 0,
         "isEligible": true
@@ -2517,16 +2517,16 @@
         "isEligible": true
       }
     ],
-    "points": 9,
-    "wins": 3,
+    "points": 12,
+    "wins": 4,
     "draws": 0,
     "losses": 0,
-    "goalsFor": 9,
-    "goalsAgainst": 2,
+    "goalsFor": 12,
+    "goalsAgainst": 4,
     "forfeits": 0,
     "fairPlayPoints": 100,
     "depositBalance": 100,
-    "refFeeBalance": 35
+    "refFeeBalance": -40
   },
   "MDQ": {
     "abbr": "MDQ",
