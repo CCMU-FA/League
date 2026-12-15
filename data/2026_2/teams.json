@@ -1467,7 +1467,7 @@
         "id": "79",
         "name": "吴昱宸",
         "docId": "2618089",
-        "goals": 5,
+        "goals": 6,
         "redCards": 0,
         "yellowCards": 0,
         "isEligible": true
@@ -1608,16 +1608,16 @@
         "isEligible": true
       }
     ],
-    "points": 7,
-    "wins": 2,
+    "points": 10,
+    "wins": 3,
     "draws": 1,
     "losses": 1,
-    "goalsFor": 7,
+    "goalsFor": 8,
     "goalsAgainst": 4,
     "forfeits": 0,
     "fairPlayPoints": 100,
     "depositBalance": 100,
-    "refFeeBalance": 30
+    "refFeeBalance": -45
   },
   "QX": {
     "abbr": "QX",
@@ -1944,13 +1944,13 @@
     "points": 6,
     "wins": 2,
     "draws": 0,
-    "losses": 2,
+    "losses": 3,
     "goalsFor": 6,
-    "goalsAgainst": 5,
+    "goalsAgainst": 6,
     "forfeits": 0,
     "fairPlayPoints": 100,
     "depositBalance": 100,
-    "refFeeBalance": 30
+    "refFeeBalance": -45
   },
   "XZD": {
     "abbr": "XZD",
