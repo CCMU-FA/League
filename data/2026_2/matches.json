@@ -1445,5 +1445,48 @@
         "note": "进球⚽️"
       }
     ]
+  },
+  {
+    "time": "",
+    "referee": "王巍",
+    "assistRefs": "",
+    "score": "0:3",
+    "refFee": 150,
+    "team1": "XZT",
+    "team2": "BQB",
+    "events": [
+      {
+        "type": "进球",
+        "time": "",
+        "playerId": "78",
+        "teamAbbr": "BQB",
+        "goalTeamAbbr": "BQB",
+        "note": ""
+      },
+      {
+        "type": "进球",
+        "time": "",
+        "playerId": "7",
+        "teamAbbr": "BQB",
+        "goalTeamAbbr": "BQB",
+        "note": ""
+      },
+      {
+        "type": "进球",
+        "time": "",
+        "playerId": "7",
+        "teamAbbr": "BQB",
+        "goalTeamAbbr": "BQB",
+        "note": ""
+      },
+      {
+        "type": "红牌",
+        "time": "",
+        "playerId": "47",
+        "teamAbbr": "XZT",
+        "goalTeamAbbr": "XZT",
+        "note": ""
+      }
+    ]
   }
 ]
