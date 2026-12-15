@@ -1292,6 +1292,57 @@
     ]
   },
   {
+    "time": "2026-11-09T19:16",
+    "referee": "王巍",
+    "assistRefs": "",
+    "score": "2:3",
+    "refFee": 150,
+    "team1": "BGT",
+    "team2": "SPR",
+    "events": [
+      {
+        "type": "进球",
+        "time": "",
+        "playerId": "50",
+        "teamAbbr": "SPR",
+        "goalTeamAbbr": "SPR",
+        "note": ""
+      },
+      {
+        "type": "进球",
+        "time": "",
+        "playerId": "7",
+        "teamAbbr": "BGT",
+        "goalTeamAbbr": "BGT",
+        "note": ""
+      },
+      {
+        "type": "进球",
+        "time": "",
+        "playerId": "18",
+        "teamAbbr": "SPR",
+        "goalTeamAbbr": "SPR",
+        "note": ""
+      },
+      {
+        "type": "点球",
+        "time": "",
+        "playerId": "50",
+        "teamAbbr": "SPR",
+        "goalTeamAbbr": "SPR",
+        "note": ""
+      },
+      {
+        "type": "进球",
+        "time": "",
+        "playerId": "11",
+        "teamAbbr": "BGT",
+        "goalTeamAbbr": "BGT",
+        "note": ""
+      }
+    ]
+  },
+  {
     "time": "",
     "referee": "张兴源",
     "assistRefs": "",
