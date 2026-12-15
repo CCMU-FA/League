@@ -100,9 +100,9 @@
         "name": "李炳涵",
         "docId": "2314009",
         "goals": 0,
-        "redCards": 0,
+        "redCards": 1,
         "yellowCards": 0,
-        "isEligible": true
+        "isEligible": false
       },
       {
         "id": "14",
@@ -189,13 +189,13 @@
     "points": 0,
     "wins": 0,
     "draws": 0,
-    "losses": 2,
+    "losses": 3,
     "goalsFor": 1,
-    "goalsAgainst": 6,
+    "goalsAgainst": 9,
     "forfeits": 0,
     "fairPlayPoints": 100,
-    "depositBalance": 100,
-    "refFeeBalance": 60
+    "depositBalance": 70,
+    "refFeeBalance": -15
   },
   "XJ": {
     "abbr": "XJ",
@@ -1098,7 +1098,7 @@
         "id": "7",
         "name": "刘俊程",
         "docId": "2518009",
-        "goals": 0,
+        "goals": 2,
         "redCards": 0,
         "yellowCards": 0,
         "isEligible": true
@@ -1116,7 +1116,7 @@
         "id": "78",
         "name": "曹子元",
         "docId": "2620009",
-        "goals": 0,
+        "goals": 1,
         "redCards": 0,
         "yellowCards": 0,
         "isEligible": true
@@ -1149,16 +1149,16 @@
         "isEligible": true
       }
     ],
-    "points": 0,
-    "wins": 0,
+    "points": 3,
+    "wins": 1,
     "draws": 0,
     "losses": 4,
-    "goalsFor": 4,
+    "goalsFor": 7,
     "goalsAgainst": 15,
     "forfeits": 0,
     "fairPlayPoints": 100,
     "depositBalance": 40,
-    "refFeeBalance": 70
+    "refFeeBalance": -5
   },
   "AHZ": {
     "abbr": "AHZ",
