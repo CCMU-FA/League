@@ -589,7 +589,12 @@
   },
   {
     "assistRefs": "",
-    "change": null,
+    "change": {
+      "teamId": "QX",
+      "time": "2026-12-15T10:29:00.000Z",
+      "note": "",
+      "requester": "78a0cd40645111b76144e50eceb7732e897d9c93c3209ca83a0732a50918adb0"
+    },
     "id": "179002786698917",
     "location": "",
     "notes": "延期至待定时间",
@@ -599,7 +604,7 @@
     "time": "",
     "upcoming": true,
     "venue": "",
-    "version": 5
+    "version": 6
   },
   {
     "assistRefs": "",
