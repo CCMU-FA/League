@@ -1343,6 +1343,25 @@
     ]
   },
   {
+    "time": "2026-11-19T19:11",
+    "referee": "王巍",
+    "assistRefs": "",
+    "score": "0:1",
+    "refFee": 150,
+    "team1": "BX",
+    "team2": "DPG",
+    "events": [
+      {
+        "type": "进球",
+        "time": "",
+        "playerId": "79",
+        "teamAbbr": "DPG",
+        "goalTeamAbbr": "DPG",
+        "note": ""
+      }
+    ]
+  },
+  {
     "time": "",
     "referee": "张兴源",
     "assistRefs": "",
