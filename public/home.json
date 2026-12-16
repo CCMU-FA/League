@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 14,
-  "generatedAt": 1797409016679,
+  "revision": 15,
+  "generatedAt": 1797410029469,
   "teams": [
     {
       "id": "XZT",
@@ -1354,8 +1354,8 @@
     {
       "id": "mxpux3ox-sfvzpf6he4c-pg8l1t56sh",
       "date": "2026-12-16",
-      "updatedAt": "2026-12-16T08:16:54.423Z",
-      "title": "测试",
+      "updatedAt": "2026-12-16T08:33:48.532Z",
+      "title": "测试15",
       "summary": "测试",
       "image": "",
       "content": "##测试"
