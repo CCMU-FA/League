@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 31,
-  "generatedAt": 1798095610325,
+  "revision": 32,
+  "generatedAt": 1798095702839,
   "teams": [
     {
       "id": "XZT",
@@ -10,11 +10,11 @@
       "abbr": "XZT",
       "level": "甲级",
       "wins": 0,
-      "draws": 0,
+      "draws": 1,
       "losses": 2,
       "goalsFor": 1,
       "goalsAgainst": 6,
-      "points": 0,
+      "points": 1,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -24,11 +24,11 @@
       "abbr": "XJ",
       "level": "甲级",
       "wins": 4,
-      "draws": 2,
+      "draws": 3,
       "losses": 0,
       "goalsFor": 20,
       "goalsAgainst": 6,
-      "points": 14,
+      "points": 15,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -230,6 +230,13 @@
     }
   ],
   "scorers": [
+    {
+      "teamId": "XZT",
+      "name": "张家齐",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
+    },
     {
       "teamId": "XZT",
       "name": "张家铭",
@@ -1372,8 +1379,9 @@
       "time": "2026-12-24T06:00:00.000Z",
       "team1": "XZT",
       "team2": "XJ",
-      "upcoming": true,
-      "version": 1,
+      "upcoming": false,
+      "score": "0:0",
+      "version": 2,
       "location": "",
       "venue": "",
       "notes": "",
@@ -1409,16 +1417,16 @@
       "id": "XZT",
       "captain": "张家齐",
       "depositBalance": 100,
-      "refFeeBalance": 60,
-      "rosterVersion": 0,
+      "refFeeBalance": -15,
+      "rosterVersion": 1,
       "rows": []
     },
     {
       "id": "XJ",
       "captain": "周子易",
       "depositBalance": 70,
-      "refFeeBalance": -55,
-      "rosterVersion": 1,
+      "refFeeBalance": -130,
+      "rosterVersion": 2,
       "rows": []
     },
     {

@@ -1,0 +1,48 @@
+{
+  "id": "my17n60k-slf5gb56ihc-88rhn7gjamj",
+  "time": "2026-12-24T06:00:00.000Z",
+  "eventOrder": "time",
+  "team1Name": "选择题对对队",
+  "team1Goal": 0,
+  "team2Name": "足球小酱",
+  "team2Goal": 0,
+  "timeForPlus": null,
+  "accumulated": null,
+  "events": [
+    {
+      "team": "A",
+      "eventType": "进球",
+      "time": "00:00",
+      "content": "",
+      "playerNumber": "27",
+      "type": "进球",
+      "playerName": "张家齐",
+      "note": "",
+      "teamAbbr": "XZT",
+      "goalTeamAbbr": "XZT",
+      "playerId": "27",
+      "playerKey": "56658bf3e4d380839de00c64"
+    }
+  ],
+  "disciplineVersion": 1,
+  "team1Yellow": 0,
+  "team2Yellow": 0,
+  "team1Red": 0,
+  "team2Red": 0,
+  "summary": {
+    "id": "my17n60k-slf5gb56ihc-88rhn7gjamj",
+    "team1": "XZT",
+    "team2": "XJ",
+    "time": "2026-12-24T06:00:00.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": 150,
+    "score": "0:0",
+    "referee": "张家齐",
+    "assistRefs": ""
+  }
+}

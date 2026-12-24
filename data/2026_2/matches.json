@@ -711,13 +711,14 @@
     "team1": "XZT",
     "team2": "XJ",
     "time": "2026-12-24T06:00:00.000Z",
-    "upcoming": true,
-    "version": 1,
+    "upcoming": false,
+    "version": 2,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": 150,
+    "score": "0:0",
     "referee": "张家齐",
     "assistRefs": ""
   }
