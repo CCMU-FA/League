@@ -6,16 +6,16 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 9,
-    "goalsFor": 3,
+    "goalsAgainst": 6,
+    "goalsFor": 1,
     "id": "XZT",
     "level": "甲级",
-    "losses": 3,
+    "losses": 2,
     "name": "选择题对对队",
     "players": [
       {
         "docId": "2301062",
-        "goals": 1,
+        "goals": 0,
         "id": "27",
         "isEligible": true,
         "name": "张家齐",
@@ -115,7 +115,7 @@
       },
       {
         "docId": "2318048",
-        "goals": 1,
+        "goals": 0,
         "id": "5",
         "isEligible": true,
         "name": "郭飞宇",
@@ -237,8 +237,8 @@
       }
     ],
     "points": 0,
-    "refFeeBalance": -15,
-    "rosterVersion": 4,
+    "refFeeBalance": 60,
+    "rosterVersion": 5,
     "wins": 0
   },
   "XJ": {
@@ -248,8 +248,8 @@
     "draws": 2,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 8,
-    "goalsFor": 23,
+    "goalsAgainst": 6,
+    "goalsFor": 20,
     "id": "XJ",
     "level": "甲级",
     "losses": 0,
@@ -259,13 +259,13 @@
         "docId": "",
         "goals": 2,
         "id": "29",
-        "isEligible": true,
+        "isEligible": false,
         "name": "周子意",
         "number": "29",
         "redCards": 1,
         "yellowCards": 1,
         "playerKey": "3e490ac5ab7549080abfb6e9",
-        "cardBan": false
+        "cardBan": true
       },
       {
         "docId": "",
@@ -291,7 +291,7 @@
       },
       {
         "docId": "",
-        "goals": 1,
+        "goals": 0,
         "id": "24",
         "isEligible": true,
         "name": "钱正晔",
@@ -369,7 +369,7 @@
       },
       {
         "docId": "",
-        "goals": 5,
+        "goals": 4,
         "id": "17",
         "isEligible": true,
         "name": "苏绍轩",
@@ -468,10 +468,10 @@
         "cardBan": false
       }
     ],
-    "points": 17,
-    "refFeeBalance": -130,
-    "rosterVersion": 5,
-    "wins": 5
+    "points": 14,
+    "refFeeBalance": -55,
+    "rosterVersion": 6,
+    "wins": 4
   },
   "ZDY": {
     "abbr": "ZDY",
