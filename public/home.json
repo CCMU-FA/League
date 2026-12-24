@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 36,
-  "generatedAt": 1798095808909,
+  "revision": 37,
+  "generatedAt": 1798095814125,
   "teams": [
     {
       "id": "XZT",
@@ -1373,11 +1373,11 @@
       "team1": "XZT",
       "team2": "XJ",
       "upcoming": true,
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
       "notes": "",
-      "referee": "张家齐",
+      "referee": "",
       "assistRefs": "",
       "refFee": 150,
       "change": null,
