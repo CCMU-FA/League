@@ -244,7 +244,7 @@
   "XJ": {
     "abbr": "XJ",
     "captain": "周子易",
-    "depositBalance": 70,
+    "depositBalance": 100,
     "draws": 2,
     "fairPlayPoints": 100,
     "forfeits": 0,
@@ -259,13 +259,13 @@
         "docId": "",
         "goals": 2,
         "id": "29",
-        "isEligible": false,
+        "isEligible": true,
         "name": "周子意",
         "number": "29",
-        "redCards": 1,
+        "redCards": 0,
         "yellowCards": 1,
         "playerKey": "3e490ac5ab7549080abfb6e9",
-        "cardBan": true
+        "cardBan": false
       },
       {
         "docId": "",
@@ -470,7 +470,7 @@
     ],
     "points": 14,
     "refFeeBalance": -55,
-    "rosterVersion": 6,
+    "rosterVersion": 7,
     "wins": 4
   },
   "ZDY": {

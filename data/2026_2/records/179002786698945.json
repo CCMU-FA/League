@@ -8,42 +8,11 @@
   "team2Goal": 0,
   "timeForPlus": null,
   "accumulated": null,
-  "events": [
-    {
-      "team": "A",
-      "eventType": "红牌",
-      "time": "02:00",
-      "absoluteTime": "2026-12-24T18:00:00+08:00",
-      "content": "",
-      "playerNumber": "29",
-      "type": "红牌",
-      "playerName": "周子意",
-      "note": "",
-      "teamAbbr": "XJ",
-      "goalTeamAbbr": "XJ",
-      "playerId": "29",
-      "playerKey": "3e490ac5ab7549080abfb6e9"
-    },
-    {
-      "team": "A",
-      "eventType": "点球不进",
-      "time": "32:00",
-      "absoluteTime": "2026-12-24T18:00:00+08:00",
-      "content": "",
-      "playerNumber": "29",
-      "type": "点球不进",
-      "playerId": "29",
-      "playerName": "周子意",
-      "note": "",
-      "teamAbbr": "XJ",
-      "goalTeamAbbr": "XJ",
-      "playerKey": "3e490ac5ab7549080abfb6e9"
-    }
-  ],
+  "events": [],
   "disciplineVersion": 1,
   "team1Yellow": 0,
   "team2Yellow": 0,
-  "team1Red": 1,
+  "team1Red": 0,
   "team2Red": 0,
   "summary": {
     "assistRefs": "",
@@ -57,7 +26,7 @@
     "time": "2026-11-04T10:00:00.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 2,
+    "version": 3,
     "refFee": 0,
     "score": "0:0"
   }
