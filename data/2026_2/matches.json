@@ -688,5 +688,20 @@
     "upcoming": true,
     "venue": "南",
     "version": 1
+  },
+  {
+    "id": "my178q8c-k8642q1a6xk-qb43ho1pw6q",
+    "team1": "SPR",
+    "team2": "BGT",
+    "time": "2026-12-24T10:00:00.000Z",
+    "upcoming": true,
+    "version": 1,
+    "notes": "",
+    "location": "南操场",
+    "venue": "南操场",
+    "change": null,
+    "refFee": 40,
+    "referee": "王巍",
+    "assistRefs": ""
   }
 ]
