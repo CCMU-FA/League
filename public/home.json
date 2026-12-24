@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 38,
-  "generatedAt": 1798095819651,
+  "revision": 39,
+  "generatedAt": 1798096150088,
   "teams": [
     {
       "id": "XZT",
@@ -11,9 +11,9 @@
       "level": "甲级",
       "wins": 0,
       "draws": 0,
-      "losses": 2,
-      "goalsFor": 1,
-      "goalsAgainst": 6,
+      "losses": 3,
+      "goalsFor": 3,
+      "goalsAgainst": 9,
       "points": 0,
       "forfeits": 0,
       "fairPlayPoints": 100
@@ -23,12 +23,12 @@
       "name": "足球小酱",
       "abbr": "XJ",
       "level": "甲级",
-      "wins": 4,
+      "wins": 5,
       "draws": 2,
       "losses": 0,
-      "goalsFor": 20,
-      "goalsAgainst": 6,
-      "points": 14,
+      "goalsFor": 23,
+      "goalsAgainst": 8,
+      "points": 17,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -232,7 +232,21 @@
   "scorers": [
     {
       "teamId": "XZT",
+      "name": "张家齐",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "XZT",
       "name": "张家铭",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "XZT",
+      "name": "郭飞宇",
       "goals": 1,
       "redCards": 0,
       "yellowCards": 0
@@ -253,6 +267,13 @@
     },
     {
       "teamId": "XJ",
+      "name": "钱正晔",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "XJ",
       "name": "赵立强",
       "goals": 2,
       "redCards": 0,
@@ -268,7 +289,7 @@
     {
       "teamId": "XJ",
       "name": "苏绍轩",
-      "goals": 4,
+      "goals": 5,
       "redCards": 0,
       "yellowCards": 0
     },
@@ -1372,8 +1393,9 @@
       "time": "2026-12-24T10:00:00.000Z",
       "team1": "XZT",
       "team2": "XJ",
-      "upcoming": true,
-      "version": 4,
+      "upcoming": false,
+      "score": "2:3",
+      "version": 5,
       "location": "",
       "venue": "",
       "notes": "",
@@ -1409,17 +1431,117 @@
       "id": "XZT",
       "captain": "张家齐",
       "depositBalance": 100,
-      "refFeeBalance": 60,
-      "rosterVersion": 3,
-      "rows": []
+      "refFeeBalance": -15,
+      "rosterVersion": 4,
+      "rows": [
+        [
+          "27",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ],
+        [
+          "3",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ],
+        [
+          "18",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ],
+        [
+          "28",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ],
+        [
+          "47",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ],
+        [
+          "14",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ],
+        [
+          "15",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ]
+      ]
     },
     {
       "id": "XJ",
       "captain": "周子易",
       "depositBalance": 70,
-      "refFeeBalance": -55,
-      "rosterVersion": 4,
-      "rows": []
+      "refFeeBalance": -130,
+      "rosterVersion": 5,
+      "rows": [
+        [
+          "6",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ],
+        [
+          "26",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ],
+        [
+          "5",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ],
+        [
+          "17",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ],
+        [
+          "24",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ],
+        [
+          "3",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ],
+        [
+          "11",
+          {
+            "games": 1,
+            "seconds": 44
+          }
+        ]
+      ]
     },
     {
       "id": "ZDY",

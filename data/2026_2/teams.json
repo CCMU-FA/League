@@ -6,16 +6,16 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 6,
-    "goalsFor": 1,
+    "goalsAgainst": 9,
+    "goalsFor": 3,
     "id": "XZT",
     "level": "甲级",
-    "losses": 2,
+    "losses": 3,
     "name": "选择题对对队",
     "players": [
       {
         "docId": "2301062",
-        "goals": 0,
+        "goals": 1,
         "id": "27",
         "isEligible": true,
         "name": "张家齐",
@@ -115,14 +115,15 @@
       },
       {
         "docId": "2318048",
-        "goals": 0,
+        "goals": 1,
         "id": "5",
         "isEligible": true,
         "name": "郭飞宇",
         "number": "5",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "1522a57644f04e94ae6de18f"
       },
       {
         "docId": "2314009",
@@ -236,8 +237,8 @@
       }
     ],
     "points": 0,
-    "refFeeBalance": 60,
-    "rosterVersion": 3,
+    "refFeeBalance": -15,
+    "rosterVersion": 4,
     "wins": 0
   },
   "XJ": {
@@ -247,8 +248,8 @@
     "draws": 2,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 6,
-    "goalsFor": 20,
+    "goalsAgainst": 8,
+    "goalsFor": 23,
     "id": "XJ",
     "level": "甲级",
     "losses": 0,
@@ -258,13 +259,13 @@
         "docId": "",
         "goals": 2,
         "id": "29",
-        "isEligible": false,
+        "isEligible": true,
         "name": "周子意",
         "number": "29",
         "redCards": 1,
         "yellowCards": 1,
         "playerKey": "3e490ac5ab7549080abfb6e9",
-        "cardBan": true
+        "cardBan": false
       },
       {
         "docId": "",
@@ -290,14 +291,15 @@
       },
       {
         "docId": "",
-        "goals": 0,
+        "goals": 1,
         "id": "24",
         "isEligible": true,
         "name": "钱正晔",
         "number": "24",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "03c9a737a2661073e39d6711"
       },
       {
         "docId": "",
@@ -367,14 +369,15 @@
       },
       {
         "docId": "",
-        "goals": 4,
+        "goals": 5,
         "id": "17",
         "isEligible": true,
         "name": "苏绍轩",
         "number": "17",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "a2c41bbcea5ce72a48823092"
       },
       {
         "docId": "",
@@ -465,10 +468,10 @@
         "cardBan": false
       }
     ],
-    "points": 14,
-    "refFeeBalance": -55,
-    "rosterVersion": 4,
-    "wins": 4
+    "points": 17,
+    "refFeeBalance": -130,
+    "rosterVersion": 5,
+    "wins": 5
   },
   "ZDY": {
     "abbr": "ZDY",
