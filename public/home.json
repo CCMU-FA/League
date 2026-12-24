@@ -1,20 +1,20 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 33,
-  "generatedAt": 1798095730299,
+  "revision": 34,
+  "generatedAt": 1798095750709,
   "teams": [
     {
       "id": "XZT",
       "name": "选择题对对队",
       "abbr": "XZT",
       "level": "甲级",
-      "wins": 1,
+      "wins": 0,
       "draws": 0,
       "losses": 2,
-      "goalsFor": 5,
+      "goalsFor": 1,
       "goalsAgainst": 6,
-      "points": 3,
+      "points": 0,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -25,9 +25,9 @@
       "level": "甲级",
       "wins": 4,
       "draws": 2,
-      "losses": 1,
+      "losses": 0,
       "goalsFor": 20,
-      "goalsAgainst": 10,
+      "goalsAgainst": 6,
       "points": 14,
       "forfeits": 0,
       "fairPlayPoints": 100
@@ -232,13 +232,6 @@
   "scorers": [
     {
       "teamId": "XZT",
-      "name": "张家齐",
-      "goals": 4,
-      "redCards": 0,
-      "yellowCards": 0
-    },
-    {
-      "teamId": "XZT",
       "name": "张家铭",
       "goals": 1,
       "redCards": 0,
@@ -248,7 +241,7 @@
       "teamId": "XJ",
       "name": "周子意",
       "goals": 2,
-      "redCards": 2,
+      "redCards": 1,
       "yellowCards": 1
     },
     {
@@ -1373,23 +1366,6 @@
       "refFee": 40,
       "change": null,
       "timeHistory": []
-    },
-    {
-      "id": "my17n60k-slf5gb56ihc-88rhn7gjamj",
-      "time": "2026-12-24T06:00:00.000Z",
-      "team1": "XZT",
-      "team2": "XJ",
-      "upcoming": false,
-      "score": "4:0",
-      "version": 3,
-      "location": "",
-      "venue": "",
-      "notes": "",
-      "referee": "张家齐",
-      "assistRefs": "",
-      "refFee": 150,
-      "change": null,
-      "timeHistory": []
     }
   ],
   "announcements": [
@@ -1417,131 +1393,17 @@
       "id": "XZT",
       "captain": "张家齐",
       "depositBalance": 100,
-      "refFeeBalance": -15,
-      "rosterVersion": 2,
-      "rows": [
-        [
-          "27",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "1",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "3",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "18",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "28",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "11",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "12",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "22",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ]
-      ]
+      "refFeeBalance": 60,
+      "rosterVersion": 3,
+      "rows": []
     },
     {
       "id": "XJ",
       "captain": "周子易",
-      "depositBalance": 40,
-      "refFeeBalance": -130,
-      "rosterVersion": 3,
-      "rows": [
-        [
-          "29",
-          {
-            "games": 1,
-            "seconds": 12
-          }
-        ],
-        [
-          "15",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "21",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "24",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "6",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "9",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "8",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ],
-        [
-          "3",
-          {
-            "games": 1,
-            "seconds": 17
-          }
-        ]
-      ]
+      "depositBalance": 70,
+      "refFeeBalance": -55,
+      "rosterVersion": 4,
+      "rows": []
     },
     {
       "id": "ZDY",

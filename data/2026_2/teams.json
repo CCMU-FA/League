@@ -7,7 +7,7 @@
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 6,
-    "goalsFor": 5,
+    "goalsFor": 1,
     "id": "XZT",
     "level": "甲级",
     "losses": 2,
@@ -15,7 +15,7 @@
     "players": [
       {
         "docId": "2301062",
-        "goals": 4,
+        "goals": 0,
         "id": "27",
         "isEligible": true,
         "name": "张家齐",
@@ -235,23 +235,23 @@
         "cardBan": false
       }
     ],
-    "points": 3,
-    "refFeeBalance": -15,
-    "rosterVersion": 2,
-    "wins": 1
+    "points": 0,
+    "refFeeBalance": 60,
+    "rosterVersion": 3,
+    "wins": 0
   },
   "XJ": {
     "abbr": "XJ",
     "captain": "周子易",
-    "depositBalance": 40,
+    "depositBalance": 70,
     "draws": 2,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 10,
+    "goalsAgainst": 6,
     "goalsFor": 20,
     "id": "XJ",
     "level": "甲级",
-    "losses": 1,
+    "losses": 0,
     "name": "足球小酱",
     "players": [
       {
@@ -261,7 +261,7 @@
         "isEligible": false,
         "name": "周子意",
         "number": "29",
-        "redCards": 2,
+        "redCards": 1,
         "yellowCards": 1,
         "playerKey": "3e490ac5ab7549080abfb6e9",
         "cardBan": true
@@ -466,8 +466,8 @@
       }
     ],
     "points": 14,
-    "refFeeBalance": -130,
-    "rosterVersion": 3,
+    "refFeeBalance": -55,
+    "rosterVersion": 4,
     "wins": 4
   },
   "ZDY": {
