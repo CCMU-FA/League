@@ -728,13 +728,13 @@
     "team2": "XJ",
     "time": "",
     "upcoming": true,
-    "version": 1,
+    "version": 2,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": 150,
-    "referee": "",
+    "referee": "张家齐",
     "assistRefs": ""
   }
 ]
