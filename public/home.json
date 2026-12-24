@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 25,
-  "generatedAt": 1798095398103,
+  "revision": 26,
+  "generatedAt": 1798095402889,
   "teams": [
     {
       "id": "XZT",
@@ -24,11 +24,11 @@
       "abbr": "XJ",
       "level": "甲级",
       "wins": 4,
-      "draws": 1,
+      "draws": 2,
       "losses": 0,
       "goalsFor": 20,
       "goalsAgainst": 6,
-      "points": 13,
+      "points": 14,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -192,11 +192,11 @@
       "abbr": "SPR",
       "level": "甲级",
       "wins": 3,
-      "draws": 0,
+      "draws": 1,
       "losses": 0,
       "goalsFor": 9,
       "goalsAgainst": 2,
-      "points": 9,
+      "points": 10,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -241,7 +241,7 @@
       "teamId": "XJ",
       "name": "周子意",
       "goals": 2,
-      "redCards": 0,
+      "redCards": 1,
       "yellowCards": 1
     },
     {
@@ -1107,16 +1107,18 @@
     },
     {
       "id": "179002786698945",
-      "time": "2026-11-04T18:00+08:00",
+      "time": "2026-11-04T10:00:00.000Z",
       "team1": "XJ",
       "team2": "SPR",
-      "upcoming": true,
-      "version": 1,
+      "upcoming": false,
+      "score": "0:0",
+      "version": 2,
       "location": "南",
       "venue": "南",
       "notes": "",
       "referee": "",
       "assistRefs": "",
+      "refFee": 0,
       "change": null,
       "timeHistory": []
     },
@@ -1398,9 +1400,9 @@
     {
       "id": "XJ",
       "captain": "周子易",
-      "depositBalance": 100,
+      "depositBalance": 70,
       "refFeeBalance": -55,
-      "rosterVersion": 0,
+      "rosterVersion": 1,
       "rows": []
     },
     {
@@ -1496,7 +1498,7 @@
       "captain": "王唯一",
       "depositBalance": 100,
       "refFeeBalance": 35,
-      "rosterVersion": 0,
+      "rosterVersion": 1,
       "rows": []
     },
     {

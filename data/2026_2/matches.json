@@ -470,10 +470,12 @@
     "referee": "",
     "team1": "XJ",
     "team2": "SPR",
-    "time": "2026-11-04T18:00+08:00",
-    "upcoming": true,
+    "time": "2026-11-04T10:00:00.000Z",
+    "upcoming": false,
     "venue": "南",
-    "version": 1
+    "version": 2,
+    "refFee": 0,
+    "score": "0:0"
   },
   {
     "assistRefs": "",
