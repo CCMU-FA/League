@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 45,
-  "generatedAt": 1798112464932,
+  "revision": 46,
+  "generatedAt": 1798128004194,
   "teams": [
     {
       "id": "XZT",
@@ -1282,12 +1282,12 @@
       "team1": "BGT",
       "team2": "SPR",
       "upcoming": true,
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
       "notes": "延期至待定时间",
       "referee": "王巍",
-      "assistRefs": "王巍",
+      "assistRefs": "",
       "change": null,
       "timeHistory": []
     },
