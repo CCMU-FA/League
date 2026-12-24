@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 24,
-  "generatedAt": 1798095224836,
+  "revision": 25,
+  "generatedAt": 1798095398103,
   "teams": [
     {
       "id": "XZT",
@@ -1362,22 +1362,6 @@
       "referee": "王巍",
       "assistRefs": "",
       "refFee": 40,
-      "change": null,
-      "timeHistory": []
-    },
-    {
-      "id": "my17c1v3-dbgvmoc2tp6-tyywmdtndq",
-      "time": "2026-12-24T10:00:00.000Z",
-      "team1": "XZT",
-      "team2": "XJ",
-      "upcoming": true,
-      "version": 4,
-      "location": "",
-      "venue": "",
-      "notes": "",
-      "referee": "张家齐",
-      "assistRefs": "",
-      "refFee": 150,
       "change": null,
       "timeHistory": []
     }

@@ -703,20 +703,5 @@
     "refFee": 40,
     "referee": "王巍",
     "assistRefs": ""
-  },
-  {
-    "id": "my17c1v3-dbgvmoc2tp6-tyywmdtndq",
-    "team1": "XZT",
-    "team2": "XJ",
-    "time": "2026-12-24T10:00:00.000Z",
-    "upcoming": true,
-    "version": 4,
-    "notes": "",
-    "location": "",
-    "venue": "",
-    "change": null,
-    "refFee": 150,
-    "referee": "张家齐",
-    "assistRefs": ""
   }
 ]
