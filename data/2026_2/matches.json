@@ -720,5 +720,20 @@
     "refFee": 150,
     "referee": "张家齐",
     "assistRefs": ""
+  },
+  {
+    "id": "my17omhk-5sf0c6b2h8n-ybv6eyt8gx",
+    "team1": "XZT",
+    "team2": "XJ",
+    "time": "2026-12-24T06:00:00.000Z",
+    "upcoming": true,
+    "version": 1,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": 150,
+    "referee": "都熠桐",
+    "assistRefs": ""
   }
 ]
