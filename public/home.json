@@ -1,20 +1,20 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 32,
-  "generatedAt": 1798095702839,
+  "revision": 33,
+  "generatedAt": 1798095730299,
   "teams": [
     {
       "id": "XZT",
       "name": "选择题对对队",
       "abbr": "XZT",
       "level": "甲级",
-      "wins": 0,
-      "draws": 1,
+      "wins": 1,
+      "draws": 0,
       "losses": 2,
-      "goalsFor": 1,
+      "goalsFor": 5,
       "goalsAgainst": 6,
-      "points": 1,
+      "points": 3,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -24,11 +24,11 @@
       "abbr": "XJ",
       "level": "甲级",
       "wins": 4,
-      "draws": 3,
-      "losses": 0,
+      "draws": 2,
+      "losses": 1,
       "goalsFor": 20,
-      "goalsAgainst": 6,
-      "points": 15,
+      "goalsAgainst": 10,
+      "points": 14,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -233,7 +233,7 @@
     {
       "teamId": "XZT",
       "name": "张家齐",
-      "goals": 1,
+      "goals": 4,
       "redCards": 0,
       "yellowCards": 0
     },
@@ -248,7 +248,7 @@
       "teamId": "XJ",
       "name": "周子意",
       "goals": 2,
-      "redCards": 1,
+      "redCards": 2,
       "yellowCards": 1
     },
     {
@@ -1380,8 +1380,8 @@
       "team1": "XZT",
       "team2": "XJ",
       "upcoming": false,
-      "score": "0:0",
-      "version": 2,
+      "score": "4:0",
+      "version": 3,
       "location": "",
       "venue": "",
       "notes": "",
@@ -1418,16 +1418,130 @@
       "captain": "张家齐",
       "depositBalance": 100,
       "refFeeBalance": -15,
-      "rosterVersion": 1,
-      "rows": []
+      "rosterVersion": 2,
+      "rows": [
+        [
+          "27",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "1",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "3",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "18",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "28",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "11",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "12",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "22",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ]
+      ]
     },
     {
       "id": "XJ",
       "captain": "周子易",
-      "depositBalance": 70,
+      "depositBalance": 40,
       "refFeeBalance": -130,
-      "rosterVersion": 2,
-      "rows": []
+      "rosterVersion": 3,
+      "rows": [
+        [
+          "29",
+          {
+            "games": 1,
+            "seconds": 12
+          }
+        ],
+        [
+          "15",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "21",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "24",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "6",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "9",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "8",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ],
+        [
+          "3",
+          {
+            "games": 1,
+            "seconds": 17
+          }
+        ]
+      ]
     },
     {
       "id": "ZDY",
