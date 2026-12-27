@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 56,
-  "generatedAt": 1798377228018,
+  "revision": 57,
+  "generatedAt": 1798377315328,
   "teams": [
     {
       "id": "XZT",
@@ -677,7 +677,7 @@
       "team2": "DSM",
       "upcoming": false,
       "score": "1:0",
-      "version": 2,
+      "version": 3,
       "venue": "",
       "referee": "张家齐",
       "assistRefs": "",

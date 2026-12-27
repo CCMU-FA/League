@@ -10,7 +10,8 @@
       "eventType": "乌龙",
       "goalTeamAbbr": "XWM",
       "playerNumber": "6",
-      "needsPlayerReview": true
+      "playerKey": "7ccef9c467b1044138c56567",
+      "playerName": "林梓恒"
     }
   ],
   "id": "legacy-0005",
@@ -26,7 +27,7 @@
     "time": "2026-09-17T18:59+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3
   },
   "team1Goal": 1,
   "team1Name": "宣武医院梦之队",
