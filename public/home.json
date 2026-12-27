@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 61,
-  "generatedAt": 1798378002333,
+  "revision": 62,
+  "generatedAt": 1798378032836,
   "teams": [
     {
       "id": "XZT",
@@ -812,7 +812,7 @@
       "team2": "PSG",
       "upcoming": false,
       "score": "3:1",
-      "version": 2,
+      "version": 3,
       "venue": "",
       "referee": "周子意",
       "assistRefs": "张兴源、都熠桐",

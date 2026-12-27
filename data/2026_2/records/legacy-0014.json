@@ -32,7 +32,8 @@
       "eventType": "进球",
       "goalTeamAbbr": "BGT",
       "playerNumber": "19",
-      "needsPlayerReview": true
+      "playerKey": "eaa087cd133c7a80c79aab10",
+      "playerName": "约麦尔"
     },
     {
       "note": "",
@@ -136,7 +137,7 @@
     "time": "2026-09-22T18:17+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3
   },
   "team1Goal": 3,
   "team1Name": "黑山羊",
