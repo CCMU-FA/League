@@ -43,7 +43,8 @@
       "eventType": "黄牌",
       "goalTeamAbbr": "DPG",
       "playerNumber": "5",
-      "needsPlayerReview": true
+      "playerKey": "ffe5307f49b9e6c9228a40bc",
+      "playerName": "宋子浩"
     }
   ],
   "id": "legacy-0003",
@@ -59,7 +60,7 @@
     "time": "2026-09-16T19:19+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3
   },
   "team1Goal": 1,
   "team1Name": "首医融创队",
