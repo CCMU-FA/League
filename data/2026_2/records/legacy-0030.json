@@ -5,14 +5,22 @@
       "playerId": "18",
       "teamAbbr": "BQB",
       "time": "34",
-      "type": "黄牌"
+      "type": "黄牌",
+      "team": "B",
+      "eventType": "黄牌",
+      "goalTeamAbbr": "BQB",
+      "playerNumber": "18"
     },
     {
       "note": "进球⚽️",
       "playerId": "30",
       "teamAbbr": "BQB",
       "time": "14",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "BQB",
+      "playerNumber": "30"
     },
     {
       "goalTeamAbbr": "SPR",
@@ -20,7 +28,10 @@
       "playerId": "98",
       "teamAbbr": "SPR",
       "time": "05",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "playerNumber": "98"
     },
     {
       "goalTeamAbbr": "SPR",
@@ -28,7 +39,10 @@
       "playerId": "50",
       "teamAbbr": "SPR",
       "time": "17",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "playerNumber": "50"
     },
     {
       "goalTeamAbbr": "SPR",
@@ -36,24 +50,31 @@
       "playerId": "50",
       "teamAbbr": "SPR",
       "time": "45",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "playerNumber": "50"
     }
   ],
   "id": "legacy-0030",
   "summary": {
     "assistRefs": "",
+    "change": null,
     "id": "legacy-0030",
     "refFee": 40,
     "referee": "赵立强",
     "score": "3:1",
     "team1": "SPR",
     "team2": "BQB",
-    "time": "2026-11-02T17:00",
-    "upcoming": false
+    "time": "2026-11-02T17:00+08:00",
+    "upcoming": false,
+    "venue": "",
+    "version": 2
   },
   "team1Goal": 3,
   "team1Name": "SPIRIT",
   "team2Goal": 1,
   "team2Name": "比奇堡联",
-  "time": "2026-11-02T17:00"
+  "time": "2026-11-02T17:00+08:00",
+  "eventSchema": 2
 }

@@ -5,45 +5,66 @@
       "playerId": "18",
       "teamAbbr": "XZT",
       "time": "45",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "XZT",
+      "playerNumber": "18"
     },
     {
       "note": "黄牌🟨",
       "playerId": "19",
       "teamAbbr": "XZT",
       "time": "25",
-      "type": "黄牌"
+      "type": "黄牌",
+      "team": "B",
+      "eventType": "黄牌",
+      "goalTeamAbbr": "XZT",
+      "playerNumber": "19",
+      "needsPlayerReview": true
     },
     {
       "note": "进球⚽️",
       "playerId": "10",
       "teamAbbr": "XZD",
       "time": "24",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "goalTeamAbbr": "XZD",
+      "playerNumber": "10"
     },
     {
       "note": "进球⚽️",
       "playerId": "61",
       "teamAbbr": "XZD",
       "time": "24",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "goalTeamAbbr": "XZD",
+      "playerNumber": "61"
     }
   ],
   "id": "legacy-0029",
   "summary": {
     "assistRefs": "",
+    "change": null,
     "id": "legacy-0029",
     "refFee": 150,
     "referee": "张兴源",
     "score": "2:1",
     "team1": "XZD",
     "team2": "XZT",
-    "time": "2026-11-02T17:00",
-    "upcoming": false
+    "time": "2026-11-02T17:00+08:00",
+    "upcoming": false,
+    "venue": "",
+    "version": 2
   },
   "team1Goal": 2,
   "team1Name": "海底小纵队",
   "team2Goal": 1,
   "team2Name": "选择题对对队",
-  "time": "2026-11-02T17:00"
+  "time": "2026-11-02T17:00+08:00",
+  "eventSchema": 2
 }

@@ -6,7 +6,10 @@
       "playerId": "15",
       "teamAbbr": "BQB",
       "time": "8:28",
-      "type": "红牌"
+      "type": "红牌",
+      "team": "B",
+      "eventType": "红牌",
+      "playerNumber": "15"
     },
     {
       "goalTeamAbbr": "QX",
@@ -14,14 +17,21 @@
       "playerId": "10",
       "teamAbbr": "QX",
       "time": "10:27",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "playerNumber": "10"
     },
     {
       "note": "",
       "playerId": "18",
       "teamAbbr": "BQB",
       "time": "18:22",
-      "type": "乌龙"
+      "type": "乌龙",
+      "team": "B",
+      "eventType": "乌龙",
+      "goalTeamAbbr": "QX",
+      "playerNumber": "18"
     },
     {
       "goalTeamAbbr": "QX",
@@ -29,7 +39,10 @@
       "playerId": "20",
       "teamAbbr": "QX",
       "time": "24:40",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "playerNumber": "20"
     },
     {
       "goalTeamAbbr": "QX",
@@ -37,7 +50,10 @@
       "playerId": "10",
       "teamAbbr": "QX",
       "time": "38:19",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "playerNumber": "10"
     },
     {
       "goalTeamAbbr": "QX",
@@ -45,7 +61,10 @@
       "playerId": "2",
       "teamAbbr": "QX",
       "time": "41:36",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "playerNumber": "2"
     },
     {
       "goalTeamAbbr": "BQB",
@@ -53,7 +72,10 @@
       "playerId": "42",
       "teamAbbr": "BQB",
       "time": "43:26",
-      "type": "黄牌"
+      "type": "黄牌",
+      "team": "B",
+      "eventType": "黄牌",
+      "playerNumber": "42"
     },
     {
       "goalTeamAbbr": "BQB",
@@ -61,24 +83,31 @@
       "playerId": "69",
       "teamAbbr": "BQB",
       "time": "44:17",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "playerNumber": "69"
     }
   ],
   "id": "legacy-0021",
   "summary": {
     "assistRefs": "",
+    "change": null,
     "id": "legacy-0021",
     "refFee": 40,
     "referee": "张家齐",
     "score": "5:1",
     "team1": "QX",
     "team2": "BQB",
-    "time": "2026-10-23T17:00",
-    "upcoming": false
+    "time": "2026-10-23T17:00+08:00",
+    "upcoming": false,
+    "venue": "",
+    "version": 2
   },
   "team1Goal": 5,
   "team1Name": "七喜",
   "team2Goal": 1,
   "team2Name": "比奇堡联",
-  "time": "2026-10-23T17:00"
+  "time": "2026-10-23T17:00+08:00",
+  "eventSchema": 2
 }

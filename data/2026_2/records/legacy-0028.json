@@ -3,18 +3,22 @@
   "id": "legacy-0028",
   "summary": {
     "assistRefs": "",
+    "change": null,
     "id": "legacy-0028",
     "refFee": 0,
     "referee": "肖天时",
     "score": "3:0",
     "team1": "DSM",
     "team2": "AHZ",
-    "time": "2026-10-29T18:00",
-    "upcoming": false
+    "time": "2026-10-29T18:00+08:00",
+    "upcoming": false,
+    "venue": "",
+    "version": 2
   },
   "team1Goal": 3,
   "team1Name": "对什么队",
   "team2Goal": 0,
   "team2Name": "爱好者队",
-  "time": "2026-10-29T18:00"
+  "time": "2026-10-29T18:00+08:00",
+  "eventSchema": 2
 }

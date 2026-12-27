@@ -263,7 +263,7 @@
     "time": "2026-10-22T18:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -277,7 +277,7 @@
     "time": "2026-10-23T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -291,7 +291,7 @@
     "time": "2026-10-23T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -305,7 +305,7 @@
     "time": "2026-10-25T11:27+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -319,7 +319,7 @@
     "time": "2026-10-26T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -333,7 +333,7 @@
     "time": "2026-10-26T18:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -347,7 +347,7 @@
     "time": "2026-10-28T16:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -361,7 +361,7 @@
     "time": "2026-10-28T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "都熠桐",
@@ -375,7 +375,7 @@
     "time": "2026-10-28T18:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -389,7 +389,7 @@
     "time": "2026-10-29T18:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -403,7 +403,7 @@
     "time": "2026-11-02T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -417,7 +417,7 @@
     "time": "2026-11-02T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -431,7 +431,7 @@
     "time": "2026-11-02T18:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -445,7 +445,7 @@
     "time": "",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -459,7 +459,7 @@
     "time": "",
     "upcoming": false,
     "venue": "",
-    "version": 1
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -473,7 +473,7 @@
     "time": "2026-11-04T10:00:00.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 3,
+    "version": 4,
     "refFee": 0,
     "score": "0:0"
   },

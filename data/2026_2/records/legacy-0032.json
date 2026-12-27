@@ -5,54 +5,84 @@
       "playerId": "16",
       "teamAbbr": "XJ",
       "time": "48",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "XJ",
+      "playerNumber": "16",
+      "needsPlayerReview": true
     },
     {
       "note": "进球⚽️",
       "playerId": "10",
       "teamAbbr": "XJ",
       "time": "37",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "XJ",
+      "playerNumber": "10"
     },
     {
       "note": "黄牌🟨",
       "playerId": "10",
       "teamAbbr": "XJ",
       "time": "34",
-      "type": "黄牌"
+      "type": "黄牌",
+      "team": "B",
+      "eventType": "黄牌",
+      "goalTeamAbbr": "XJ",
+      "playerNumber": "10"
     },
     {
       "note": "黄牌🟨",
       "playerId": "27",
       "teamAbbr": "XZD",
       "time": "30",
-      "type": "黄牌"
+      "type": "黄牌",
+      "team": "A",
+      "eventType": "黄牌",
+      "goalTeamAbbr": "XZD",
+      "playerNumber": "27"
     },
     {
       "note": "进球⚽️",
       "playerId": "26",
       "teamAbbr": "XJ",
       "time": "28",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "XJ",
+      "playerNumber": "26"
     },
     {
       "note": "黄牌🟨",
       "playerId": "10",
       "teamAbbr": "XZD",
       "time": "23",
-      "type": "黄牌"
+      "type": "黄牌",
+      "team": "A",
+      "eventType": "黄牌",
+      "goalTeamAbbr": "XZD",
+      "playerNumber": "10"
     },
     {
       "note": "进球⚽️",
       "playerId": "10",
       "teamAbbr": "XJ",
       "time": "14",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "XJ",
+      "playerNumber": "10"
     }
   ],
   "id": "legacy-0032",
   "summary": {
     "assistRefs": "",
+    "change": null,
     "id": "legacy-0032",
     "refFee": 150,
     "referee": "张兴源",
@@ -60,11 +90,14 @@
     "team1": "XZD",
     "team2": "XJ",
     "time": "",
-    "upcoming": false
+    "upcoming": false,
+    "venue": "",
+    "version": 2
   },
   "team1Goal": 0,
   "team1Name": "海底小纵队",
   "team2Goal": 4,
   "team2Name": "足球小酱",
-  "time": ""
+  "time": "",
+  "eventSchema": 2
 }
