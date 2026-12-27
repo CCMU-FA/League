@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 54,
-  "generatedAt": 1798356394937,
+  "revision": 55,
+  "generatedAt": 1798357922757,
   "teams": [
     {
       "id": "XZT",
@@ -902,7 +902,7 @@
       "team2": "AHZ",
       "upcoming": false,
       "score": "12:0",
-      "version": 2,
+      "version": 3,
       "venue": "",
       "referee": "佧米力江",
       "assistRefs": "",
