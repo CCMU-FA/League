@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 58,
-  "generatedAt": 1798377845343,
+  "revision": 59,
+  "generatedAt": 1798377875603,
   "teams": [
     {
       "id": "XZT",
@@ -752,7 +752,7 @@
       "team2": "XWM",
       "upcoming": false,
       "score": "0:1",
-      "version": 2,
+      "version": 3,
       "venue": "",
       "referee": "张兴源",
       "assistRefs": "",

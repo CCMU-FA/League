@@ -10,7 +10,8 @@
       "eventType": "黄牌",
       "goalTeamAbbr": "DPG",
       "playerNumber": "5",
-      "needsPlayerReview": true
+      "playerKey": "ffe5307f49b9e6c9228a40bc",
+      "playerName": "宋子浩"
     },
     {
       "note": "",
@@ -49,7 +50,7 @@
     "time": "2026-09-21T18:12+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3
   },
   "team1Goal": 0,
   "team1Name": "东单公园巡游者",
