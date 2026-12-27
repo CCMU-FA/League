@@ -5,52 +5,76 @@
       "playerId": "21",
       "teamAbbr": "XJ",
       "time": "6:20",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "goalTeamAbbr": "XJ",
+      "playerNumber": "21"
     },
     {
       "note": "",
       "playerId": "21",
       "teamAbbr": "XJ",
       "time": "26:13",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "goalTeamAbbr": "XJ",
+      "playerNumber": "21"
     },
     {
       "note": "",
       "playerId": "37",
       "teamAbbr": "BQB",
       "time": "40:45",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "BQB",
+      "playerNumber": "37"
     },
     {
       "note": "",
       "playerId": "6",
       "teamAbbr": "BQB",
       "time": "49:36",
-      "type": "乌龙"
+      "type": "乌龙",
+      "team": "B",
+      "eventType": "乌龙",
+      "goalTeamAbbr": "XJ",
+      "playerNumber": "6"
     },
     {
       "note": "",
       "playerId": "6",
       "teamAbbr": "XJ",
       "time": "54:55",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "goalTeamAbbr": "XJ",
+      "playerNumber": "6"
     }
   ],
   "id": "legacy-0012",
   "summary": {
     "assistRefs": "",
+    "change": null,
     "id": "legacy-0012",
     "refFee": 40,
     "referee": "杨恒",
     "score": "4:1",
     "team1": "XJ",
     "team2": "BQB",
-    "time": "2026-09-21T18:18",
-    "upcoming": false
+    "time": "2026-09-21T18:18+08:00",
+    "upcoming": false,
+    "venue": "",
+    "version": 2
   },
   "team1Goal": 4,
   "team1Name": "足球小酱",
   "team2Goal": 1,
   "team2Name": "比奇堡联",
-  "time": "2026-09-21T18:18"
+  "time": "2026-09-21T18:18+08:00",
+  "eventSchema": 2
 }

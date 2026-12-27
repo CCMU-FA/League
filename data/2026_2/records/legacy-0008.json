@@ -3,18 +3,22 @@
   "id": "legacy-0008",
   "summary": {
     "assistRefs": "",
+    "change": null,
     "id": "legacy-0008",
     "refFee": 0,
     "referee": "周子意",
     "score": "3:0",
     "team1": "XZD",
     "team2": "PSG",
-    "time": "2026-09-20T15:45",
-    "upcoming": false
+    "time": "2026-09-20T15:45+08:00",
+    "upcoming": false,
+    "venue": "",
+    "version": 2
   },
   "team1Goal": 3,
   "team1Name": "海底小纵队",
   "team2Goal": 0,
   "team2Name": "PASARGAD",
-  "time": "2026-09-20T15:45"
+  "time": "2026-09-20T15:45+08:00",
+  "eventSchema": 2
 }
