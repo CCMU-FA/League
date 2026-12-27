@@ -5,45 +5,66 @@
       "playerId": "12",
       "teamAbbr": "JGD",
       "time": "10:22",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "goalTeamAbbr": "JGD",
+      "playerNumber": "12"
     },
     {
       "note": "",
       "playerId": "79",
       "teamAbbr": "DPG",
       "time": "17:30",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "DPG",
+      "playerNumber": "79"
     },
     {
       "note": "",
       "playerId": "79",
       "teamAbbr": "DPG",
       "time": "18:25",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "DPG",
+      "playerNumber": "79"
     },
     {
       "note": "",
       "playerId": "5",
       "teamAbbr": "DPG",
       "time": "40:14",
-      "type": "黄牌"
+      "type": "黄牌",
+      "team": "B",
+      "eventType": "黄牌",
+      "goalTeamAbbr": "DPG",
+      "playerNumber": "5",
+      "needsPlayerReview": true
     }
   ],
   "id": "legacy-0003",
   "summary": {
     "assistRefs": "",
+    "change": null,
     "id": "legacy-0003",
     "refFee": 30,
     "referee": "王唯一",
     "score": "1:2",
     "team1": "JGD",
     "team2": "DPG",
-    "time": "2026-09-16T19:19",
-    "upcoming": false
+    "time": "2026-09-16T19:19+08:00",
+    "upcoming": false,
+    "venue": "",
+    "version": 2
   },
   "team1Goal": 1,
   "team1Name": "首医融创队",
   "team2Goal": 2,
   "team2Name": "东单公园巡游者",
-  "time": "2026-09-16T19:19"
+  "time": "2026-09-16T19:19+08:00",
+  "eventSchema": 2
 }

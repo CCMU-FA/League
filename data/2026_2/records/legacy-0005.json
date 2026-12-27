@@ -5,24 +5,33 @@
       "playerId": "6",
       "teamAbbr": "DSM",
       "time": "1:37",
-      "type": "乌龙"
+      "type": "乌龙",
+      "team": "B",
+      "eventType": "乌龙",
+      "goalTeamAbbr": "XWM",
+      "playerNumber": "6",
+      "needsPlayerReview": true
     }
   ],
   "id": "legacy-0005",
   "summary": {
     "assistRefs": "",
+    "change": null,
     "id": "legacy-0005",
     "refFee": 40,
     "referee": "张家齐",
     "score": "1:0",
     "team1": "XWM",
     "team2": "DSM",
-    "time": "2026-09-17T18:59",
-    "upcoming": false
+    "time": "2026-09-17T18:59+08:00",
+    "upcoming": false,
+    "venue": "",
+    "version": 2
   },
   "team1Goal": 1,
   "team1Name": "宣武医院梦之队",
   "team2Goal": 0,
   "team2Name": "对什么队",
-  "time": "2026-09-17T18:59"
+  "time": "2026-09-17T18:59+08:00",
+  "eventSchema": 2
 }
