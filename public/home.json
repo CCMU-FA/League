@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 57,
-  "generatedAt": 1798377315328,
+  "revision": 58,
+  "generatedAt": 1798377845343,
   "teams": [
     {
       "id": "XZT",
@@ -662,7 +662,7 @@
       "team2": "BQB",
       "upcoming": false,
       "score": "3:1",
-      "version": 2,
+      "version": 3,
       "venue": "",
       "referee": "陈舒简",
       "assistRefs": "",

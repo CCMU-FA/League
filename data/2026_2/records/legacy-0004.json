@@ -32,7 +32,8 @@
       "eventType": "黄牌",
       "goalTeamAbbr": "BGT",
       "playerNumber": "21",
-      "needsPlayerReview": true
+      "playerKey": "0a4967b9b01130eaefbc4c09",
+      "playerName": "玉苏普江·麦麦提阿卜杜拉"
     },
     {
       "note": "",
@@ -147,7 +148,7 @@
     "time": "2026-09-17T17:51+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3
   },
   "team1Goal": 3,
   "team1Name": "黑山羊",
