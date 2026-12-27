@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 62,
-  "generatedAt": 1798378032836,
+  "revision": 63,
+  "generatedAt": 1798381918026,
   "teams": [
     {
       "id": "XZT",
@@ -647,7 +647,7 @@
       "team2": "DPG",
       "upcoming": false,
       "score": "1:2",
-      "version": 3,
+      "version": 4,
       "venue": "",
       "referee": "王唯一",
       "assistRefs": "",
