@@ -5,38 +5,54 @@
       "playerId": "5",
       "teamAbbr": "DSM",
       "time": "23:49",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "goalTeamAbbr": "DSM",
+      "playerNumber": "5"
     },
     {
       "note": "",
       "playerId": "14",
       "teamAbbr": "DSM",
       "time": "32:26",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "goalTeamAbbr": "DSM",
+      "playerNumber": "14"
     },
     {
       "note": "",
       "playerId": "14",
       "teamAbbr": "MDQ",
       "time": "32:26",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "MDQ",
+      "playerNumber": "14"
     }
   ],
   "id": "legacy-0015",
   "summary": {
     "assistRefs": "",
+    "change": null,
     "id": "legacy-0015",
     "refFee": 30,
     "referee": "肖天时",
     "score": "2:1",
     "team1": "DSM",
     "team2": "MDQ",
-    "time": "2026-09-24T19:35",
-    "upcoming": false
+    "time": "2026-09-24T19:35+08:00",
+    "upcoming": false,
+    "venue": "",
+    "version": 2
   },
   "team1Goal": 2,
   "team1Name": "对什么队",
   "team2Goal": 1,
   "team2Name": "蒙的全队",
-  "time": "2026-09-24T19:35"
+  "time": "2026-09-24T19:35+08:00",
+  "eventSchema": 2
 }

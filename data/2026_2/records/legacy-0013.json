@@ -5,59 +5,87 @@
       "playerId": "7",
       "teamAbbr": "QX",
       "time": "10:54",
-      "type": "乌龙"
+      "type": "乌龙",
+      "team": "A",
+      "eventType": "乌龙",
+      "goalTeamAbbr": "SPR",
+      "playerNumber": "7"
     },
     {
       "note": "",
       "playerId": "18",
       "teamAbbr": "SPR",
       "time": "14:17",
-      "type": "黄牌"
+      "type": "黄牌",
+      "team": "B",
+      "eventType": "黄牌",
+      "goalTeamAbbr": "SPR",
+      "playerNumber": "18"
     },
     {
       "note": "",
       "playerId": "50",
       "teamAbbr": "SPR",
       "time": "26:06",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "SPR",
+      "playerNumber": "50"
     },
     {
       "note": "",
       "playerId": "18",
       "teamAbbr": "SPR",
       "time": "47:36",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "SPR",
+      "playerNumber": "18"
     },
     {
       "note": "",
       "playerId": "1",
       "teamAbbr": "QX",
       "time": "53:04",
-      "type": "黄牌"
+      "type": "黄牌",
+      "team": "A",
+      "eventType": "黄牌",
+      "goalTeamAbbr": "QX",
+      "playerNumber": "1"
     },
     {
       "note": "点球",
       "playerId": "18",
       "teamAbbr": "SPR",
       "time": "53:19",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "goalTeamAbbr": "SPR",
+      "playerNumber": "18"
     }
   ],
   "id": "legacy-0013",
   "summary": {
     "assistRefs": "",
+    "change": null,
     "id": "legacy-0013",
     "refFee": 40,
     "referee": "杨恒",
     "score": "0:4",
     "team1": "QX",
     "team2": "SPR",
-    "time": "2026-09-21T18:23",
-    "upcoming": false
+    "time": "2026-09-21T18:23+08:00",
+    "upcoming": false,
+    "venue": "",
+    "version": 2
   },
   "team1Goal": 0,
   "team1Name": "七喜",
   "team2Goal": 4,
   "team2Name": "SPIRIT",
-  "time": "2026-09-21T18:23"
+  "time": "2026-09-21T18:23+08:00",
+  "eventSchema": 2
 }

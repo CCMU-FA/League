@@ -6,7 +6,10 @@
       "playerId": "3",
       "teamAbbr": "JGD",
       "time": "3:48",
-      "type": "进球"
+      "type": "进球",
+      "team": "B",
+      "eventType": "进球",
+      "playerNumber": "3"
     },
     {
       "goalTeamAbbr": "XWM",
@@ -14,7 +17,10 @@
       "playerId": "10",
       "teamAbbr": "XWM",
       "time": "26:36",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "playerNumber": "10"
     },
     {
       "goalTeamAbbr": "XWM",
@@ -22,24 +28,31 @@
       "playerId": "10",
       "teamAbbr": "XWM",
       "time": "39:49",
-      "type": "进球"
+      "type": "进球",
+      "team": "A",
+      "eventType": "进球",
+      "playerNumber": "10"
     }
   ],
   "id": "legacy-0016",
   "summary": {
     "assistRefs": "",
+    "change": null,
     "id": "legacy-0016",
     "refFee": 30,
     "referee": "张兴源",
     "score": "2:1",
     "team1": "XWM",
     "team2": "JGD",
-    "time": "2026-10-12T17:22",
-    "upcoming": false
+    "time": "2026-10-12T17:22+08:00",
+    "upcoming": false,
+    "venue": "",
+    "version": 2
   },
   "team1Goal": 2,
   "team1Name": "宣武医院梦之队",
   "team2Goal": 1,
   "team2Name": "首医融创队",
-  "time": "2026-10-12T17:22"
+  "time": "2026-10-12T17:22+08:00",
+  "eventSchema": 2
 }
