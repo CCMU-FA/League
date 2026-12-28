@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 66,
-  "generatedAt": 1798430402817,
+  "revision": 67,
+  "generatedAt": 1798446664028,
   "teams": [
     {
       "id": "XZT",
@@ -1569,6 +1569,22 @@
       "version": 2,
       "location": "",
       "venue": "",
+      "notes": "",
+      "referee": "",
+      "assistRefs": "",
+      "refFee": null,
+      "change": null,
+      "timeHistory": []
+    },
+    {
+      "id": "my70p5i5-snl3wcwrp0m-1rugdl5b3f3",
+      "time": "2026-12-28T10:00:00.000Z",
+      "team1": "SPR",
+      "team2": "XJ",
+      "upcoming": true,
+      "version": 1,
+      "location": "南操场",
+      "venue": "南操场",
       "notes": "",
       "referee": "",
       "assistRefs": "",
