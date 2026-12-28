@@ -1,0 +1,159 @@
+{
+  "eventSchema": 2,
+  "id": "179002786698926",
+  "time": "2026-11-15T10:17:16.000Z",
+  "eventOrder": "time",
+  "team1Name": "选择题对对队",
+  "team1Goal": 0,
+  "team2Name": "黑山羊",
+  "team2Goal": 3,
+  "timeForPlus": null,
+  "accumulated": null,
+  "events": [
+    {
+      "team": "C",
+      "eventType": "开场🏁",
+      "type": "开场🏁",
+      "id": 1,
+      "time": "0:00",
+      "duration": "0:00",
+      "editTime": "18:17:16",
+      "content": "",
+      "playerNumber": ""
+    },
+    {
+      "team": "C",
+      "eventType": "停止🚩",
+      "type": "停止🚩",
+      "id": 2,
+      "time": "28:48",
+      "duration": "28:48",
+      "editTime": "18:46:05",
+      "content": "",
+      "playerNumber": ""
+    },
+    {
+      "team": "C",
+      "eventType": "开场🏁",
+      "type": "开场🏁",
+      "id": 3,
+      "time": "25:00",
+      "duration": "25:00",
+      "editTime": "18:54:07",
+      "content": "",
+      "playerNumber": ""
+    },
+    {
+      "team": "B",
+      "eventType": "进球",
+      "id": 4,
+      "time": "42:59",
+      "duration": "42:59",
+      "editTime": "19:12:07",
+      "content": "",
+      "playerNumber": "35",
+      "playerName": "乃吉米丁",
+      "type": "进球",
+      "teamAbbr": "BGT",
+      "goalTeamAbbr": "BGT",
+      "playerId": "35",
+      "playerKey": "cc4565d023baeb607f0e7c11"
+    },
+    {
+      "team": "C",
+      "eventType": "停止🚩",
+      "type": "停止🚩",
+      "id": 5,
+      "time": "53:18",
+      "duration": "53:18",
+      "editTime": "19:22:25",
+      "content": "选择题违规上人，赛后判黑山羊 3:0 胜，保留原进球。",
+      "playerNumber": ""
+    }
+  ],
+  "disciplineVersion": 1,
+  "team1Yellow": 0,
+  "team2Yellow": 0,
+  "team1Red": 0,
+  "team2Red": 0,
+  "originalImport": {
+    "team1Name": "选择题对对队",
+    "team2Name": "黑山羊",
+    "events": [
+      {
+        "id": 1,
+        "time": "0:00",
+        "duration": "0:00",
+        "team": "C",
+        "eventType": "开场🏁",
+        "editTime": "18:17:16",
+        "content": "",
+        "playerNumber": ""
+      },
+      {
+        "id": 2,
+        "time": "28:48",
+        "duration": "28:48",
+        "team": "C",
+        "eventType": "停止🚩",
+        "editTime": "18:46:05",
+        "content": "",
+        "playerNumber": ""
+      },
+      {
+        "id": 3,
+        "time": "25:00",
+        "duration": "25:00",
+        "team": "C",
+        "eventType": "开场🏁",
+        "editTime": "18:54:07",
+        "content": "",
+        "playerNumber": ""
+      },
+      {
+        "id": 4,
+        "time": "42:59",
+        "duration": "42:59",
+        "team": "B",
+        "eventType": "进球⚽️",
+        "editTime": "19:12:07",
+        "content": "",
+        "playerNumber": "35"
+      },
+      {
+        "id": 5,
+        "time": "53:18",
+        "duration": "53:18",
+        "team": "C",
+        "eventType": "停止🚩",
+        "editTime": "19:22:25",
+        "content": "",
+        "playerNumber": ""
+      }
+    ],
+    "timeForPlus": null,
+    "accumulated": null,
+    "team1Goal": 0,
+    "team2Goal": 1,
+    "team1Yellow": 0,
+    "team2Yellow": 0,
+    "team1Red": 0,
+    "team2Red": 0
+  },
+  "summary": {
+    "assistRefs": "",
+    "change": null,
+    "id": "179002786698926",
+    "location": "南",
+    "notes": "延期至待定时间",
+    "referee": "",
+    "team1": "XZT",
+    "team2": "BGT",
+    "time": "2026-11-15T10:17:16.000Z",
+    "upcoming": false,
+    "venue": "南",
+    "version": 2,
+    "refFee": null,
+    "score": "0:3"
+  }
+}

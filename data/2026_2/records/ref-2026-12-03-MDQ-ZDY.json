@@ -1,0 +1,117 @@
+{
+  "eventSchema": 2,
+  "id": "ref-2026-12-03-MDQ-ZDY",
+  "time": "2026-12-03T09:59:29.000Z",
+  "eventOrder": "time",
+  "team1Name": "蒙的全队",
+  "team1Goal": 3,
+  "team2Name": "自定义名称138",
+  "team2Goal": 0,
+  "timeForPlus": null,
+  "accumulated": null,
+  "events": [
+    {
+      "team": "C",
+      "eventType": "开场🏁",
+      "type": "开场🏁",
+      "id": 1,
+      "time": "0:00",
+      "duration": "0:00",
+      "editTime": "17:59:29",
+      "content": "",
+      "playerNumber": ""
+    },
+    {
+      "team": "A",
+      "eventType": "进球",
+      "id": 2,
+      "time": "02:30",
+      "duration": "02:30",
+      "editTime": "18:02:00",
+      "content": "",
+      "playerNumber": "19",
+      "playerName": "李圣珏",
+      "type": "进球",
+      "teamAbbr": "MDQ",
+      "goalTeamAbbr": "MDQ",
+      "playerId": "19",
+      "playerKey": "f8999cc29eac435543807232"
+    },
+    {
+      "team": "C",
+      "eventType": "停止🚩",
+      "type": "停止🚩",
+      "id": 3,
+      "time": "10:52",
+      "duration": "10:52",
+      "editTime": "18:10:22",
+      "content": "自定义名称138弃赛，判蒙的全队 3:0 胜，保留原进球。",
+      "playerNumber": ""
+    }
+  ],
+  "disciplineVersion": 1,
+  "team1Yellow": 0,
+  "team2Yellow": 0,
+  "team1Red": 0,
+  "team2Red": 0,
+  "originalImport": {
+    "team1Name": "蒙的全队",
+    "team2Name": "自定义名称138",
+    "events": [
+      {
+        "id": 1,
+        "time": "0:00",
+        "duration": "0:00",
+        "team": "C",
+        "eventType": "开场🏁",
+        "editTime": "17:59:29",
+        "content": "",
+        "playerNumber": ""
+      },
+      {
+        "id": 2,
+        "time": "02:30",
+        "duration": "02:30",
+        "team": "A",
+        "eventType": "进球⚽️",
+        "editTime": "18:02:00",
+        "content": "",
+        "playerNumber": "19"
+      },
+      {
+        "id": 3,
+        "time": "10:52",
+        "duration": "10:52",
+        "team": "C",
+        "eventType": "停止🚩",
+        "editTime": "18:10:22",
+        "content": "",
+        "playerNumber": ""
+      }
+    ],
+    "timeForPlus": null,
+    "accumulated": null,
+    "team1Goal": 1,
+    "team2Goal": 0,
+    "team1Yellow": 0,
+    "team2Yellow": 0,
+    "team1Red": 0,
+    "team2Red": 0
+  },
+  "summary": {
+    "id": "ref-2026-12-03-MDQ-ZDY",
+    "team1": "MDQ",
+    "team2": "ZDY",
+    "time": "2026-12-03T09:59:29.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "score": "3:0",
+    "referee": "",
+    "assistRefs": ""
+  }
+}

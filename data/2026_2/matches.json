@@ -81,7 +81,7 @@
     "time": "2026-09-18T17:16+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -95,7 +95,7 @@
     "time": "2026-09-18T19:19+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -319,7 +319,7 @@
     "time": "2026-10-26T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -355,13 +355,13 @@
     "id": "legacy-0026",
     "refFee": 40,
     "referee": "赵立强",
-    "score": "0:0",
+    "score": "0:1",
     "team1": "MDQ",
     "team2": "XWM",
     "time": "2026-10-28T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3
   },
   {
     "assistRefs": "都熠桐",
@@ -375,7 +375,7 @@
     "time": "2026-10-28T18:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -417,7 +417,7 @@
     "time": "2026-11-02T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -456,10 +456,10 @@
     "score": "1:1",
     "team1": "DPG",
     "team2": "DSM",
-    "time": "",
+    "time": "2026-11-22T09:24:03.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -556,10 +556,12 @@
     "referee": "",
     "team1": "BQB",
     "team2": "PSG",
-    "time": "2026-11-08T15:00+08:00",
-    "upcoming": true,
+    "time": "2026-11-08T09:12:29.000Z",
+    "upcoming": false,
     "venue": "南",
-    "version": 1
+    "version": 2,
+    "refFee": null,
+    "score": "2:3"
   },
   {
     "assistRefs": "",
@@ -570,10 +572,12 @@
     "referee": "",
     "team1": "QX",
     "team2": "BGT",
-    "time": "2026-11-08T18:00+08:00",
-    "upcoming": true,
+    "time": "2026-11-08T10:28:00.000Z",
+    "upcoming": false,
     "venue": "南",
-    "version": 1
+    "version": 2,
+    "refFee": null,
+    "score": "3:3"
   },
   {
     "assistRefs": "",
@@ -644,10 +648,12 @@
     "referee": "",
     "team1": "XZT",
     "team2": "BGT",
-    "time": "",
-    "upcoming": true,
+    "time": "2026-11-15T10:17:16.000Z",
+    "upcoming": false,
     "venue": "南",
-    "version": 1
+    "version": 2,
+    "refFee": null,
+    "score": "0:3"
   },
   {
     "assistRefs": "",
@@ -704,6 +710,118 @@
     "change": null,
     "refFee": 40,
     "referee": "王巍",
+    "assistRefs": ""
+  },
+  {
+    "id": "ref-2026-11-01-XJ-QX",
+    "team1": "XJ",
+    "team2": "QX",
+    "time": "2026-11-01T10:31:15.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "score": "3:1",
+    "referee": "",
+    "assistRefs": ""
+  },
+  {
+    "id": "ref-2026-11-11-PSG-QX",
+    "team1": "PSG",
+    "team2": "QX",
+    "time": "2026-11-11T09:14:18.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "score": "6:3",
+    "referee": "",
+    "assistRefs": ""
+  },
+  {
+    "id": "ref-2026-11-11-XZD-SPR",
+    "team1": "XZD",
+    "team2": "SPR",
+    "time": "2026-11-11T10:31:44.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "score": "0:2",
+    "referee": "",
+    "assistRefs": ""
+  },
+  {
+    "id": "ref-2026-11-25-ZDY-AHZ",
+    "team1": "ZDY",
+    "team2": "AHZ",
+    "time": "2026-11-25T09:23:49.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "score": "7:0",
+    "referee": "",
+    "assistRefs": ""
+  },
+  {
+    "id": "ref-2026-11-29-DSM-ZDY",
+    "team1": "DSM",
+    "team2": "ZDY",
+    "time": "2026-11-29T09:16:10.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "score": "7:1",
+    "referee": "",
+    "assistRefs": ""
+  },
+  {
+    "id": "ref-2026-12-03-MDQ-ZDY",
+    "team1": "MDQ",
+    "team2": "ZDY",
+    "time": "2026-12-03T09:59:29.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "score": "3:0",
+    "referee": "",
+    "assistRefs": ""
+  },
+  {
+    "id": "ref-2026-12-24-PSG-BQB",
+    "team1": "PSG",
+    "team2": "BQB",
+    "time": "2026-12-24T10:26:58.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "score": "3:1",
+    "referee": "",
     "assistRefs": ""
   }
 ]
