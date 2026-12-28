@@ -830,13 +830,13 @@
     "team2": "XJ",
     "time": "2026-12-28T10:00:00.000Z",
     "upcoming": true,
-    "version": 2,
+    "version": 3,
     "notes": "",
     "location": "南操场",
     "venue": "南操场",
     "change": null,
-    "refFee": 30,
+    "refFee": 40,
     "referee": "张兴源",
-    "assistRefs": ""
+    "assistRefs": "都熠桐"
   }
 ]
