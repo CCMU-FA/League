@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 67,
-  "generatedAt": 1798446664028,
+  "revision": 68,
+  "generatedAt": 1798446786922,
   "teams": [
     {
       "id": "XZT",
@@ -1582,13 +1582,13 @@
       "team1": "SPR",
       "team2": "XJ",
       "upcoming": true,
-      "version": 1,
+      "version": 2,
       "location": "南操场",
       "venue": "南操场",
       "notes": "",
-      "referee": "",
+      "referee": "张兴源",
       "assistRefs": "",
-      "refFee": null,
+      "refFee": 30,
       "change": null,
       "timeHistory": []
     }
