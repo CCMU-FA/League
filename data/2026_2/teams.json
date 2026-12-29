@@ -2,15 +2,15 @@
   "XZT": {
     "abbr": "XZT",
     "captain": "张家齐",
-    "depositBalance": 100,
+    "depositBalance": 70,
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 9,
+    "goalsAgainst": 12,
     "goalsFor": 1,
     "id": "XZT",
     "level": "甲级",
-    "losses": 3,
+    "losses": 4,
     "name": "选择题对对队",
     "players": [
       {
@@ -132,9 +132,10 @@
         "isEligible": true,
         "name": "李炳涵",
         "number": "47",
-        "redCards": 0,
+        "redCards": 1,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "f7ddb6e0953329c930cdcd6f"
       },
       {
         "docId": "2511108",
@@ -238,18 +239,18 @@
     ],
     "points": 0,
     "refFeeBalance": 60,
-    "rosterVersion": 5,
+    "rosterVersion": 6,
     "wins": 0
   },
   "XJ": {
     "abbr": "XJ",
     "captain": "周子易",
     "depositBalance": 100,
-    "draws": 2,
+    "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 7,
-    "goalsFor": 23,
+    "goalsAgainst": 8,
+    "goalsFor": 25,
     "id": "XJ",
     "level": "甲级",
     "losses": 0,
@@ -257,13 +258,13 @@
     "players": [
       {
         "docId": "",
-        "goals": 2,
+        "goals": 3,
         "id": "29",
         "isEligible": true,
         "name": "周子意",
         "number": "29",
         "redCards": 0,
-        "yellowCards": 1,
+        "yellowCards": 2,
         "playerKey": "3e490ac5ab7549080abfb6e9",
         "cardBan": false
       },
@@ -376,7 +377,7 @@
         "name": "苏绍轩",
         "number": "17",
         "redCards": 0,
-        "yellowCards": 0,
+        "yellowCards": 1,
         "cardBan": false,
         "playerKey": "a2c41bbcea5ce72a48823092"
       },
@@ -415,7 +416,7 @@
       },
       {
         "docId": "",
-        "goals": 4,
+        "goals": 5,
         "id": "10",
         "isEligible": true,
         "name": "孙铭远",
@@ -470,10 +471,10 @@
         "cardBan": false
       }
     ],
-    "points": 17,
+    "points": 19,
     "refFeeBalance": -55,
-    "rosterVersion": 8,
-    "wins": 5
+    "rosterVersion": 9,
+    "wins": 6
   },
   "ZDY": {
     "abbr": "ZDY",
@@ -482,11 +483,11 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 18,
+    "goalsAgainst": 25,
     "goalsFor": 20,
     "id": "ZDY",
     "level": "乙级",
-    "losses": 4,
+    "losses": 5,
     "name": "自定义名称138",
     "players": [
       {
@@ -993,7 +994,7 @@
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 6,
-    "goalsFor": 15,
+    "goalsFor": 22,
     "id": "DSM",
     "level": "乙级",
     "losses": 1,
@@ -1001,7 +1002,7 @@
     "players": [
       {
         "docId": "2401026",
-        "goals": 3,
+        "goals": 4,
         "id": "14",
         "isEligible": true,
         "name": "何嘉泽",
@@ -1013,7 +1014,7 @@
       },
       {
         "docId": "2401028",
-        "goals": 4,
+        "goals": 5,
         "id": "5",
         "isEligible": true,
         "name": "程星策",
@@ -1099,7 +1100,8 @@
         "number": "29",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "11e0bca3917f005c12ca3cad"
       },
       {
         "docId": "2601219",
@@ -1110,7 +1112,8 @@
         "number": "2",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "b90fd9c35555dadcbb3282c4"
       },
       {
         "docId": "2401014",
@@ -1133,7 +1136,8 @@
         "number": "18",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "7d677c8366d8ee617f03846b"
       },
       {
         "docId": "2401077",
@@ -1155,7 +1159,8 @@
         "number": "30",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "6636e089005bb0a83e7dff01"
       },
       {
         "docId": "2501029",
@@ -1170,25 +1175,27 @@
       },
       {
         "docId": "2501021",
-        "goals": 0,
+        "goals": 1,
         "id": "6",
         "isEligible": true,
         "name": "徐浩予",
         "number": "6",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "0c77566064e7f394d1d5e84f"
       },
       {
         "docId": "2501007",
-        "goals": 0,
+        "goals": 4,
         "id": "4",
         "isEligible": true,
         "name": "林悦泽",
         "number": "4",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "a3646b02a4f26888442bc9cc"
       },
       {
         "docId": "2601029",
@@ -1214,20 +1221,20 @@
         "playerKey": "b3056de1c06c37067377391d"
       }
     ],
-    "points": 11,
+    "points": 14,
     "refFeeBalance": 25,
-    "rosterVersion": 2,
-    "wins": 3
+    "rosterVersion": 3,
+    "wins": 4
   },
   "BQB": {
     "abbr": "BQB",
     "captain": "申沛文",
     "depositBalance": 40,
-    "draws": 0,
+    "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 21,
-    "goalsFor": 7,
+    "goalsAgainst": 23,
+    "goalsFor": 12,
     "id": "BQB",
     "level": "甲级",
     "losses": 6,
@@ -1291,13 +1298,13 @@
       },
       {
         "docId": "2514006",
-        "goals": 3,
+        "goals": 5,
         "id": "30",
         "isEligible": true,
         "name": "刘俊辉",
         "number": "30",
         "redCards": 0,
-        "yellowCards": 0,
+        "yellowCards": 1,
         "playerKey": "5520f1e84a84c35e5a218423",
         "cardBan": false
       },
@@ -1359,14 +1366,15 @@
       },
       {
         "docId": "2518009",
-        "goals": 0,
+        "goals": 2,
         "id": "7",
         "isEligible": true,
         "name": "刘俊程",
         "number": "7",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "b69e7100a1c6f4bdfa79c548"
       },
       {
         "docId": "2618040",
@@ -1381,14 +1389,15 @@
       },
       {
         "docId": "2620009",
-        "goals": 0,
+        "goals": 1,
         "id": "78",
         "isEligible": true,
         "name": "曹子元",
         "number": "78",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "ff6e48aa34e8c61dffea71fe"
       },
       {
         "docId": "2501194",
@@ -1420,14 +1429,15 @@
         "name": "官子栋",
         "number": "42",
         "redCards": 0,
-        "yellowCards": 1,
-        "cardBan": false
+        "yellowCards": 2,
+        "cardBan": false,
+        "playerKey": "4a7b97945fe6894aa0edba58"
       }
     ],
-    "points": 0,
+    "points": 4,
     "refFeeBalance": 70,
-    "rosterVersion": 3,
-    "wins": 0
+    "rosterVersion": 5,
+    "wins": 1
   },
   "AHZ": {
     "abbr": "AHZ",
@@ -1436,23 +1446,24 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 28,
-    "goalsFor": 0,
+    "goalsAgainst": 41,
+    "goalsFor": 3,
     "id": "AHZ",
     "level": "乙级",
-    "losses": 4,
+    "losses": 5,
     "name": "爱好者队",
     "players": [
       {
         "docId": "",
-        "goals": 0,
+        "goals": 1,
         "id": "5",
         "isEligible": true,
         "name": "闫舒睿",
         "number": "5",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "3b9851322ddd1fc6e92b58ce"
       },
       {
         "docId": "",
@@ -1478,14 +1489,15 @@
       },
       {
         "docId": "",
-        "goals": 0,
+        "goals": 1,
         "id": "42",
         "isEligible": true,
         "name": "覃翊宸",
         "number": "42",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "8b7b5a7a0bb29013ce1972dd"
       },
       {
         "docId": "",
@@ -1500,14 +1512,15 @@
       },
       {
         "docId": "",
-        "goals": 0,
+        "goals": 1,
         "id": "29",
         "isEligible": true,
         "name": "王铭宇",
         "number": "29",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "f2b972b36aacf7b739a60f3e"
       },
       {
         "docId": "",
@@ -1518,7 +1531,8 @@
         "number": "44",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "f71e331b3cee329ea35a01df"
       },
       {
         "docId": "",
@@ -1556,18 +1570,18 @@
     ],
     "points": 0,
     "refFeeBalance": 110,
-    "rosterVersion": 1,
+    "rosterVersion": 2,
     "wins": 0
   },
   "JGD": {
     "abbr": "JGD",
     "captain": "彭志刚",
-    "depositBalance": 100,
+    "depositBalance": 70,
     "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 6,
-    "goalsFor": 6,
+    "goalsAgainst": 7,
+    "goalsFor": 8,
     "id": "JGD",
     "level": "乙级",
     "losses": 2,
@@ -1575,23 +1589,27 @@
     "players": [
       {
         "docId": "",
-        "goals": 1,
+        "goals": 2,
         "id": "18",
         "isEligible": true,
         "name": "彭志刚",
         "number": "18",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "playerKey": "a7618707d131439f934d854d",
+        "cardBan": false
       },
       {
         "docId": "",
         "goals": 0,
         "id": "5",
-        "isEligible": true,
+        "isEligible": false,
         "name": "焦昆",
         "number": "5",
-        "redCards": 0,
-        "yellowCards": 0
+        "redCards": 1,
+        "yellowCards": 0,
+        "playerKey": "67ef10a022235503ad35ca2d",
+        "cardBan": true
       },
       {
         "docId": "",
@@ -1601,7 +1619,8 @@
         "name": "黄韦臻",
         "number": "16",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1611,7 +1630,8 @@
         "name": "韩洋",
         "number": "7",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1621,7 +1641,8 @@
         "name": "王战京",
         "number": "2",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1631,7 +1652,8 @@
         "name": "田野",
         "number": "6",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1641,7 +1663,8 @@
         "name": "李华",
         "number": "20",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1651,7 +1674,8 @@
         "name": "高利旺",
         "number": "12",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1661,7 +1685,8 @@
         "name": " 仵毅",
         "number": "23",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1671,17 +1696,20 @@
         "name": "胡子净",
         "number": "3",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
-        "goals": 0,
+        "goals": 1,
         "id": "15",
         "isEligible": true,
         "name": "毕京东",
         "number": "15",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "playerKey": "eaa9dd42424fd2dafdf73fb4",
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1691,7 +1719,8 @@
         "name": "马俊",
         "number": "9",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1701,7 +1730,8 @@
         "name": "高昊然",
         "number": "11",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1711,7 +1741,8 @@
         "name": "张顺利",
         "number": "17",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1721,7 +1752,8 @@
         "name": "宋宇",
         "number": "19",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1731,7 +1763,8 @@
         "name": "杨菲",
         "number": "10",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       },
       {
         "docId": "",
@@ -1741,13 +1774,14 @@
         "name": "司马汉",
         "number": "8",
         "redCards": 0,
-        "yellowCards": 0
+        "yellowCards": 0,
+        "cardBan": false
       }
     ],
-    "points": 4,
+    "points": 7,
     "refFeeBalance": 90,
-    "rosterVersion": 0,
-    "wins": 1
+    "rosterVersion": 1,
+    "wins": 2
   },
   "DPG": {
     "abbr": "DPG",
@@ -1757,7 +1791,7 @@
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 4,
-    "goalsFor": 7,
+    "goalsFor": 8,
     "id": "DPG",
     "level": "乙级",
     "losses": 1,
@@ -1787,7 +1821,7 @@
       },
       {
         "docId": "2618089",
-        "goals": 5,
+        "goals": 6,
         "id": "79",
         "isEligible": true,
         "name": "吴昱宸",
@@ -1967,10 +2001,10 @@
         "cardBan": false
       }
     ],
-    "points": 7,
+    "points": 10,
     "refFeeBalance": 30,
-    "rosterVersion": 1,
-    "wins": 2
+    "rosterVersion": 2,
+    "wins": 3
   },
   "QX": {
     "abbr": "QX",
@@ -2202,23 +2236,24 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 5,
-    "goalsFor": 6,
+    "goalsAgainst": 9,
+    "goalsFor": 19,
     "id": "BX",
     "level": "乙级",
-    "losses": 2,
+    "losses": 3,
     "name": "八喜",
     "players": [
       {
         "docId": "2401138",
-        "goals": 0,
+        "goals": 4,
         "id": "9",
         "isEligible": true,
         "name": "殷浩源",
         "number": "9",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "9eb7043b702095326ee3960a"
       },
       {
         "docId": "2511164",
@@ -2233,14 +2268,15 @@
       },
       {
         "docId": "2401126",
-        "goals": 3,
+        "goals": 7,
         "id": "39",
         "isEligible": true,
         "name": "胡佳涵",
         "number": "39",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "69d63da6ab79a17c22c108dd"
       },
       {
         "docId": "2401124",
@@ -2255,7 +2291,7 @@
       },
       {
         "docId": "2401095",
-        "goals": 1,
+        "goals": 4,
         "id": "77",
         "isEligible": true,
         "name": "邓奕涵",
@@ -2350,12 +2386,13 @@
         "name": "陈宸",
         "number": "23",
         "redCards": 0,
-        "yellowCards": 0,
-        "cardBan": false
+        "yellowCards": 1,
+        "cardBan": false,
+        "playerKey": "e1f06a0c0c1fe8b1787c296e"
       },
       {
         "docId": "2414029",
-        "goals": 1,
+        "goals": 3,
         "id": "30",
         "isEligible": true,
         "name": "蒋一川",
@@ -2377,20 +2414,20 @@
         "cardBan": false
       }
     ],
-    "points": 6,
+    "points": 9,
     "refFeeBalance": 30,
-    "rosterVersion": 1,
-    "wins": 2
+    "rosterVersion": 3,
+    "wins": 3
   },
   "XZD": {
     "abbr": "XZD",
     "captain": "宋有光",
     "depositBalance": 100,
-    "draws": 0,
+    "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 12,
-    "goalsFor": 6,
+    "goalsAgainst": 14,
+    "goalsFor": 8,
     "id": "XZD",
     "level": "甲级",
     "losses": 3,
@@ -2498,14 +2535,15 @@
       },
       {
         "docId": "",
-        "goals": 0,
+        "goals": 1,
         "id": "6",
         "isEligible": true,
         "name": "沈未泽",
         "number": "6",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "72afae96ef2cf7a5ff647399"
       },
       {
         "docId": "",
@@ -2597,19 +2635,20 @@
       },
       {
         "docId": "",
-        "goals": 0,
+        "goals": 1,
         "id": "37",
         "isEligible": true,
         "name": "姚旭阳",
         "number": "37",
         "redCards": 0,
-        "yellowCards": 0,
-        "cardBan": false
+        "yellowCards": 1,
+        "cardBan": false,
+        "playerKey": "c0a06f695261292e5868a0f4"
       }
     ],
-    "points": 6,
+    "points": 7,
     "refFeeBalance": -20,
-    "rosterVersion": 1,
+    "rosterVersion": 2,
     "wins": 2
   },
   "PSG": {
@@ -2840,14 +2879,14 @@
     "abbr": "SPR",
     "captain": "王唯一",
     "depositBalance": 100,
-    "draws": 1,
+    "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 2,
-    "goalsFor": 11,
+    "goalsAgainst": 4,
+    "goalsFor": 12,
     "id": "SPR",
     "level": "甲级",
-    "losses": 0,
+    "losses": 1,
     "name": "SPIRIT",
     "players": [
       {
@@ -2952,14 +2991,15 @@
       },
       {
         "docId": "2311119",
-        "goals": 2,
+        "goals": 3,
         "id": "18",
         "isEligible": true,
         "name": "薛梓恒",
         "number": "18",
         "redCards": 0,
-        "yellowCards": 1,
-        "cardBan": false
+        "yellowCards": 2,
+        "cardBan": false,
+        "playerKey": "58cf7ea1faa0b8a86fedc86c"
       },
       {
         "docId": "2429003",
@@ -3024,7 +3064,7 @@
         "name": "施喜强",
         "number": "50",
         "redCards": 0,
-        "yellowCards": 0,
+        "yellowCards": 1,
         "cardBan": false,
         "playerKey": "8a667fe03353cb56896d3cc7"
       },
@@ -3058,8 +3098,9 @@
         "name": "曹旭晨",
         "number": "24",
         "redCards": 0,
-        "yellowCards": 0,
-        "cardBan": false
+        "yellowCards": 1,
+        "cardBan": false,
+        "playerKey": "a01df0beabf84af645115899"
       },
       {
         "docId": "122024011503",
@@ -3085,9 +3126,9 @@
         "playerKey": "5481cabdc37b9e5d043c3194"
       }
     ],
-    "points": 13,
+    "points": 12,
     "refFeeBalance": 35,
-    "rosterVersion": 2,
+    "rosterVersion": 3,
     "wins": 4
   },
   "MDQ": {
@@ -3097,11 +3138,11 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 15,
-    "goalsFor": 17,
+    "goalsAgainst": 17,
+    "goalsFor": 18,
     "id": "MDQ",
     "level": "乙级",
-    "losses": 5,
+    "losses": 6,
     "name": "蒙的全队",
     "players": [
       {
@@ -3219,14 +3260,15 @@
       },
       {
         "docId": "2615042",
-        "goals": 0,
+        "goals": 1,
         "id": "3",
         "isEligible": true,
         "name": "叶梓皓",
         "number": "3",
         "redCards": 0,
         "yellowCards": 0,
-        "cardBan": false
+        "cardBan": false,
+        "playerKey": "0aa2c41d73262636f21d8c74"
       },
       {
         "docId": "2601229",
@@ -3319,7 +3361,7 @@
     ],
     "points": 6,
     "refFeeBalance": 50,
-    "rosterVersion": 2,
+    "rosterVersion": 3,
     "wins": 2
   },
   "XWM": {

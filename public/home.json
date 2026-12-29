@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 70,
-  "generatedAt": 1798448925659,
+  "revision": 71,
+  "generatedAt": 1798562587177,
   "teams": [
     {
       "id": "XZT",
@@ -11,9 +11,9 @@
       "level": "甲级",
       "wins": 0,
       "draws": 0,
-      "losses": 3,
+      "losses": 4,
       "goalsFor": 1,
-      "goalsAgainst": 9,
+      "goalsAgainst": 12,
       "points": 0,
       "forfeits": 0,
       "fairPlayPoints": 100
@@ -23,12 +23,12 @@
       "name": "足球小酱",
       "abbr": "XJ",
       "level": "甲级",
-      "wins": 5,
-      "draws": 2,
+      "wins": 6,
+      "draws": 1,
       "losses": 0,
-      "goalsFor": 23,
-      "goalsAgainst": 7,
-      "points": 17,
+      "goalsFor": 25,
+      "goalsAgainst": 8,
+      "points": 19,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -39,9 +39,9 @@
       "level": "乙级",
       "wins": 3,
       "draws": 0,
-      "losses": 4,
+      "losses": 5,
       "goalsFor": 20,
-      "goalsAgainst": 18,
+      "goalsAgainst": 25,
       "points": 9,
       "forfeits": 0,
       "fairPlayPoints": 100
@@ -65,12 +65,12 @@
       "name": "对什么队",
       "abbr": "DSM",
       "level": "乙级",
-      "wins": 3,
+      "wins": 4,
       "draws": 2,
       "losses": 1,
-      "goalsFor": 15,
+      "goalsFor": 22,
       "goalsAgainst": 6,
-      "points": 11,
+      "points": 14,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -79,12 +79,12 @@
       "name": "比奇堡联",
       "abbr": "BQB",
       "level": "甲级",
-      "wins": 0,
-      "draws": 0,
+      "wins": 1,
+      "draws": 1,
       "losses": 6,
-      "goalsFor": 7,
-      "goalsAgainst": 21,
-      "points": 0,
+      "goalsFor": 12,
+      "goalsAgainst": 23,
+      "points": 4,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -95,9 +95,9 @@
       "level": "乙级",
       "wins": 0,
       "draws": 0,
-      "losses": 4,
-      "goalsFor": 0,
-      "goalsAgainst": 28,
+      "losses": 5,
+      "goalsFor": 3,
+      "goalsAgainst": 41,
       "points": 0,
       "forfeits": 0,
       "fairPlayPoints": 100
@@ -107,12 +107,12 @@
       "name": "首医融创队",
       "abbr": "JGD",
       "level": "乙级",
-      "wins": 1,
+      "wins": 2,
       "draws": 1,
       "losses": 2,
-      "goalsFor": 6,
-      "goalsAgainst": 6,
-      "points": 4,
+      "goalsFor": 8,
+      "goalsAgainst": 7,
+      "points": 7,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -121,12 +121,12 @@
       "name": "东单公园巡游者",
       "abbr": "DPG",
       "level": "乙级",
-      "wins": 2,
+      "wins": 3,
       "draws": 1,
       "losses": 1,
-      "goalsFor": 7,
+      "goalsFor": 8,
       "goalsAgainst": 4,
-      "points": 7,
+      "points": 10,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -149,12 +149,12 @@
       "name": "八喜",
       "abbr": "BX",
       "level": "乙级",
-      "wins": 2,
+      "wins": 3,
       "draws": 0,
-      "losses": 2,
-      "goalsFor": 6,
-      "goalsAgainst": 5,
-      "points": 6,
+      "losses": 3,
+      "goalsFor": 19,
+      "goalsAgainst": 9,
+      "points": 9,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -164,11 +164,11 @@
       "abbr": "XZD",
       "level": "甲级",
       "wins": 2,
-      "draws": 0,
+      "draws": 1,
       "losses": 3,
-      "goalsFor": 6,
-      "goalsAgainst": 12,
-      "points": 6,
+      "goalsFor": 8,
+      "goalsAgainst": 14,
+      "points": 7,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -192,11 +192,11 @@
       "abbr": "SPR",
       "level": "甲级",
       "wins": 4,
-      "draws": 1,
-      "losses": 0,
-      "goalsFor": 11,
-      "goalsAgainst": 2,
-      "points": 13,
+      "draws": 0,
+      "losses": 1,
+      "goalsFor": 12,
+      "goalsAgainst": 4,
+      "points": 12,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -207,9 +207,9 @@
       "level": "乙级",
       "wins": 2,
       "draws": 0,
-      "losses": 5,
-      "goalsFor": 17,
-      "goalsAgainst": 15,
+      "losses": 6,
+      "goalsFor": 18,
+      "goalsAgainst": 17,
       "points": 6,
       "forfeits": 0,
       "fairPlayPoints": 100
@@ -240,9 +240,9 @@
     {
       "teamId": "XJ",
       "name": "周子意",
-      "goals": 2,
+      "goals": 3,
       "redCards": 0,
-      "yellowCards": 1
+      "yellowCards": 2
     },
     {
       "teamId": "XJ",
@@ -270,7 +270,7 @@
       "name": "苏绍轩",
       "goals": 6,
       "redCards": 0,
-      "yellowCards": 0
+      "yellowCards": 1
     },
     {
       "teamId": "XJ",
@@ -289,7 +289,7 @@
     {
       "teamId": "XJ",
       "name": "孙铭远",
-      "goals": 4,
+      "goals": 5,
       "redCards": 0,
       "yellowCards": 1
     },
@@ -380,14 +380,14 @@
     {
       "teamId": "DSM",
       "name": "何嘉泽",
-      "goals": 3,
+      "goals": 4,
       "redCards": 0,
       "yellowCards": 0
     },
     {
       "teamId": "DSM",
       "name": "程星策",
-      "goals": 4,
+      "goals": 5,
       "redCards": 0,
       "yellowCards": 0
     },
@@ -395,6 +395,20 @@
       "teamId": "DSM",
       "name": "齐彦霖",
       "goals": 2,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "DSM",
+      "name": "徐浩予",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "DSM",
+      "name": "林悦泽",
+      "goals": 4,
       "redCards": 0,
       "yellowCards": 0
     },
@@ -422,9 +436,9 @@
     {
       "teamId": "BQB",
       "name": "刘俊辉",
-      "goals": 3,
+      "goals": 5,
       "redCards": 0,
-      "yellowCards": 0
+      "yellowCards": 1
     },
     {
       "teamId": "BQB",
@@ -435,7 +449,42 @@
     },
     {
       "teamId": "BQB",
+      "name": "刘俊程",
+      "goals": 2,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "BQB",
+      "name": "曹子元",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "BQB",
       "name": "汤硕",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "AHZ",
+      "name": "闫舒睿",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "AHZ",
+      "name": "覃翊宸",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "AHZ",
+      "name": "王铭宇",
       "goals": 1,
       "redCards": 0,
       "yellowCards": 0
@@ -443,7 +492,7 @@
     {
       "teamId": "JGD",
       "name": "彭志刚",
-      "goals": 1,
+      "goals": 2,
       "redCards": 0,
       "yellowCards": 0
     },
@@ -476,9 +525,16 @@
       "yellowCards": 0
     },
     {
+      "teamId": "JGD",
+      "name": "毕京东",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
       "teamId": "DPG",
       "name": "吴昱宸",
-      "goals": 5,
+      "goals": 6,
       "redCards": 0,
       "yellowCards": 0
     },
@@ -540,15 +596,22 @@
     },
     {
       "teamId": "BX",
+      "name": "殷浩源",
+      "goals": 4,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "BX",
       "name": "胡佳涵",
-      "goals": 3,
+      "goals": 7,
       "redCards": 0,
       "yellowCards": 0
     },
     {
       "teamId": "BX",
       "name": "邓奕涵",
-      "goals": 1,
+      "goals": 4,
       "redCards": 0,
       "yellowCards": 0
     },
@@ -562,7 +625,7 @@
     {
       "teamId": "BX",
       "name": "蒋一川",
-      "goals": 1,
+      "goals": 3,
       "redCards": 0,
       "yellowCards": 0
     },
@@ -575,10 +638,24 @@
     },
     {
       "teamId": "XZD",
+      "name": "沈未泽",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "XZD",
       "name": "王巍",
       "goals": 1,
       "redCards": 0,
       "yellowCards": 0
+    },
+    {
+      "teamId": "XZD",
+      "name": "姚旭阳",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 1
     },
     {
       "teamId": "PSG",
@@ -632,16 +709,16 @@
     {
       "teamId": "SPR",
       "name": "薛梓恒",
-      "goals": 2,
+      "goals": 3,
       "redCards": 0,
-      "yellowCards": 1
+      "yellowCards": 2
     },
     {
       "teamId": "SPR",
       "name": "施喜强",
       "goals": 4,
       "redCards": 0,
-      "yellowCards": 0
+      "yellowCards": 1
     },
     {
       "teamId": "SPR",
@@ -661,6 +738,13 @@
       "teamId": "MDQ",
       "name": "高晨洋",
       "goals": 2,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "MDQ",
+      "name": "叶梓皓",
+      "goals": 1,
       "redCards": 0,
       "yellowCards": 0
     },
@@ -1195,8 +1279,8 @@
       "team1": "XJ",
       "team2": "SPR",
       "upcoming": false,
-      "score": "0:0",
-      "version": 4,
+      "score": "2:1",
+      "version": 5,
       "location": "南",
       "venue": "南",
       "notes": "",
@@ -1268,16 +1352,18 @@
     },
     {
       "id": "179002786698950",
-      "time": "2026-11-08T15:00+08:00",
+      "time": "2026-11-09T09:16:19.000Z",
       "team1": "MDQ",
       "team2": "JGD",
-      "upcoming": true,
-      "version": 1,
+      "upcoming": false,
+      "score": "1:2",
+      "version": 2,
       "location": "北",
       "venue": "北",
       "notes": "",
       "referee": "",
       "assistRefs": "",
+      "refFee": null,
       "change": null,
       "timeHistory": []
     },
@@ -1413,31 +1499,35 @@
     },
     {
       "id": "179002786698936",
-      "time": "",
+      "time": "2026-11-19T09:08:18.000Z",
       "team1": "BX",
       "team2": "DPG",
-      "upcoming": true,
-      "version": 1,
+      "upcoming": false,
+      "score": "0:1",
+      "version": 2,
       "location": "北",
       "venue": "北",
-      "notes": "延期至待定时间",
+      "notes": "",
       "referee": "王巍",
       "assistRefs": "",
+      "refFee": null,
       "change": null,
       "timeHistory": []
     },
     {
       "id": "179002786698937",
-      "time": "",
+      "time": "2026-11-11T09:24:09.000Z",
       "team1": "XZT",
       "team2": "BQB",
-      "upcoming": true,
-      "version": 1,
+      "upcoming": false,
+      "score": "0:3",
+      "version": 2,
       "location": "南",
       "venue": "南",
-      "notes": "延期至待定时间",
+      "notes": "",
       "referee": "王巍",
       "assistRefs": "",
+      "refFee": null,
       "change": null,
       "timeHistory": []
     },
@@ -1591,6 +1681,57 @@
       "refFee": 50,
       "change": null,
       "timeHistory": []
+    },
+    {
+      "id": "ref-2026-10-26-XZD-BQB",
+      "time": "2026-10-26T09:13:21.000Z",
+      "team1": "XZD",
+      "team2": "BQB",
+      "upcoming": false,
+      "score": "2:2",
+      "version": 2,
+      "location": "",
+      "venue": "",
+      "notes": "",
+      "referee": "",
+      "assistRefs": "",
+      "refFee": null,
+      "change": null,
+      "timeHistory": []
+    },
+    {
+      "id": "ref-2026-10-29-BX-AHZ",
+      "time": "2026-10-29T10:18:53.000Z",
+      "team1": "BX",
+      "team2": "AHZ",
+      "upcoming": false,
+      "score": "13:3",
+      "version": 2,
+      "location": "",
+      "venue": "",
+      "notes": "",
+      "referee": "",
+      "assistRefs": "",
+      "refFee": null,
+      "change": null,
+      "timeHistory": []
+    },
+    {
+      "id": "ref-2026-11-01-DSM-ZDY",
+      "time": "2026-11-01T09:27:54.000Z",
+      "team1": "DSM",
+      "team2": "ZDY",
+      "upcoming": false,
+      "score": "7:0",
+      "version": 2,
+      "location": "",
+      "venue": "",
+      "notes": "",
+      "referee": "",
+      "assistRefs": "",
+      "refFee": null,
+      "change": null,
+      "timeHistory": []
     }
   ],
   "announcements": [
@@ -1617,9 +1758,9 @@
     {
       "id": "XZT",
       "captain": "张家齐",
-      "depositBalance": 100,
+      "depositBalance": 70,
       "refFeeBalance": 60,
-      "rosterVersion": 5,
+      "rosterVersion": 6,
       "rows": []
     },
     {
@@ -1627,7 +1768,7 @@
       "captain": "周子易",
       "depositBalance": 100,
       "refFeeBalance": -55,
-      "rosterVersion": 8,
+      "rosterVersion": 9,
       "rows": []
     },
     {
@@ -1651,15 +1792,44 @@
       "captain": "何嘉泽",
       "depositBalance": 100,
       "refFeeBalance": 25,
-      "rosterVersion": 2,
-      "rows": []
+      "rosterVersion": 3,
+      "rows": [
+        [
+          "30",
+          {
+            "games": 1,
+            "seconds": null
+          }
+        ],
+        [
+          "29",
+          {
+            "games": 1,
+            "seconds": 1425
+          }
+        ],
+        [
+          "18",
+          {
+            "games": 1,
+            "seconds": null
+          }
+        ],
+        [
+          "2",
+          {
+            "games": 1,
+            "seconds": 492
+          }
+        ]
+      ]
     },
     {
       "id": "BQB",
       "captain": "申沛文",
       "depositBalance": 40,
       "refFeeBalance": 70,
-      "rosterVersion": 3,
+      "rosterVersion": 5,
       "rows": []
     },
     {
@@ -1667,15 +1837,30 @@
       "captain": "闫舒睿",
       "depositBalance": 100,
       "refFeeBalance": 110,
-      "rosterVersion": 1,
-      "rows": []
+      "rosterVersion": 2,
+      "rows": [
+        [
+          "44",
+          {
+            "games": 1,
+            "seconds": null
+          }
+        ],
+        [
+          "42",
+          {
+            "games": 1,
+            "seconds": 2657
+          }
+        ]
+      ]
     },
     {
       "id": "JGD",
       "captain": "彭志刚",
-      "depositBalance": 100,
+      "depositBalance": 70,
       "refFeeBalance": 90,
-      "rosterVersion": 0,
+      "rosterVersion": 1,
       "rows": []
     },
     {
@@ -1683,7 +1868,7 @@
       "captain": "郭沈亮",
       "depositBalance": 100,
       "refFeeBalance": 30,
-      "rosterVersion": 1,
+      "rosterVersion": 2,
       "rows": [
         [
           "6",
@@ -1742,7 +1927,7 @@
       "captain": "殷浩源",
       "depositBalance": 100,
       "refFeeBalance": 30,
-      "rosterVersion": 1,
+      "rosterVersion": 3,
       "rows": [
         [
           "39",
@@ -1765,7 +1950,7 @@
       "captain": "宋有光",
       "depositBalance": 100,
       "refFeeBalance": -20,
-      "rosterVersion": 1,
+      "rosterVersion": 2,
       "rows": []
     },
     {
@@ -1781,7 +1966,7 @@
       "captain": "王唯一",
       "depositBalance": 100,
       "refFeeBalance": 35,
-      "rosterVersion": 2,
+      "rosterVersion": 3,
       "rows": []
     },
     {
@@ -1789,7 +1974,7 @@
       "captain": "方俣畅",
       "depositBalance": 100,
       "refFeeBalance": 50,
-      "rosterVersion": 2,
+      "rosterVersion": 3,
       "rows": [
         [
           "19",

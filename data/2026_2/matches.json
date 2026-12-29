@@ -473,9 +473,9 @@
     "time": "2026-11-04T10:00:00.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 4,
+    "version": 5,
     "refFee": 0,
-    "score": "0:0"
+    "score": "2:1"
   },
   {
     "assistRefs": "",
@@ -542,10 +542,12 @@
     "referee": "",
     "team1": "MDQ",
     "team2": "JGD",
-    "time": "2026-11-08T15:00+08:00",
-    "upcoming": true,
+    "time": "2026-11-09T09:16:19.000Z",
+    "upcoming": false,
     "venue": "北",
-    "version": 1
+    "version": 2,
+    "refFee": null,
+    "score": "1:2"
   },
   {
     "assistRefs": "",
@@ -674,28 +676,32 @@
     "change": null,
     "id": "179002786698936",
     "location": "北",
-    "notes": "延期至待定时间",
+    "notes": "",
     "referee": "王巍",
     "team1": "BX",
     "team2": "DPG",
-    "time": "",
-    "upcoming": true,
+    "time": "2026-11-19T09:08:18.000Z",
+    "upcoming": false,
     "venue": "北",
-    "version": 1
+    "version": 2,
+    "refFee": null,
+    "score": "0:1"
   },
   {
     "assistRefs": "",
     "change": null,
     "id": "179002786698937",
     "location": "南",
-    "notes": "延期至待定时间",
+    "notes": "",
     "referee": "王巍",
     "team1": "XZT",
     "team2": "BQB",
-    "time": "",
-    "upcoming": true,
+    "time": "2026-11-11T09:24:09.000Z",
+    "upcoming": false,
     "venue": "南",
-    "version": 1
+    "version": 2,
+    "refFee": null,
+    "score": "0:3"
   },
   {
     "id": "my178q8c-k8642q1a6xk-qb43ho1pw6q",
@@ -838,5 +844,53 @@
     "refFee": 50,
     "referee": "张兴源",
     "assistRefs": "都熠桐、王巍"
+  },
+  {
+    "id": "ref-2026-10-26-XZD-BQB",
+    "team1": "XZD",
+    "team2": "BQB",
+    "time": "2026-10-26T09:13:21.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "score": "2:2",
+    "referee": "",
+    "assistRefs": ""
+  },
+  {
+    "id": "ref-2026-10-29-BX-AHZ",
+    "team1": "BX",
+    "team2": "AHZ",
+    "time": "2026-10-29T10:18:53.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "score": "13:3",
+    "referee": "",
+    "assistRefs": ""
+  },
+  {
+    "id": "ref-2026-11-01-DSM-ZDY",
+    "team1": "DSM",
+    "team2": "ZDY",
+    "time": "2026-11-01T09:27:54.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "score": "7:0",
+    "referee": "",
+    "assistRefs": ""
   }
 ]
