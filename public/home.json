@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 151,
-  "generatedAt": 1798653214206,
+  "revision": 152,
+  "generatedAt": 1798653244205,
   "teams": [
     {
       "id": "XZT",
@@ -24,7 +24,7 @@
       "name": "足球小酱",
       "abbr": "XJ",
       "level": "甲级",
-      "wins": 9,
+      "wins": 13,
       "draws": 1,
       "losses": 0,
       "goalsFor": 35,
