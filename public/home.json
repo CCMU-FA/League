@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 92,
-  "generatedAt": 1798617018611,
+  "revision": 93,
+  "generatedAt": 1798617583655,
   "teams": [
     {
       "id": "XZT",
@@ -1203,13 +1203,13 @@
       "team2": "BGT",
       "upcoming": false,
       "score": "2:2",
-      "version": 4,
+      "version": 5,
       "location": "",
       "venue": "",
       "notes": "",
       "referee": "张兴源",
       "assistRefs": "都熠桐",
-      "refFee": 150,
+      "refFee": 50,
       "manualFee": true,
       "change": null,
       "timeHistory": []
@@ -1841,7 +1841,7 @@
       "id": "XJ",
       "captain": "周子易",
       "depositBalance": 100,
-      "refFeeBalance": -55,
+      "refFeeBalance": -5,
       "rosterVersion": 12,
       "rows": []
     },
@@ -1857,7 +1857,7 @@
       "id": "BGT",
       "captain": "佧米力江·图尔迪",
       "depositBalance": 70,
-      "refFeeBalance": 25,
+      "refFeeBalance": 75,
       "rosterVersion": 4,
       "rows": []
     },
