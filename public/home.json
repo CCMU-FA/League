@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 146,
-  "generatedAt": 1798644930953,
+  "revision": 147,
+  "generatedAt": 1798645607723,
   "teams": [
     {
       "id": "XZT",
@@ -2541,14 +2541,14 @@
     },
     {
       "id": "legacy-0025",
-      "round": 3,
+      "round": 1,
       "resultKind": "normal",
       "time": "2026-10-28T08:00:00.000Z",
       "team1": "PSG",
       "team2": "SPR",
       "upcoming": false,
       "score": "1:2",
-      "version": 6,
+      "version": 7,
       "location": "",
       "venue": "",
       "notes": "",
