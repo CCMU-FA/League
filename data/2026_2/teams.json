@@ -1224,7 +1224,7 @@
       },
       {
         "docId": "",
-        "goals": 0,
+        "goals": 1,
         "id": "14",
         "isEligible": true,
         "name": "陆辰",
@@ -1241,7 +1241,7 @@
           "XJ": {
             "games": 0,
             "seconds": 0,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -1255,8 +1255,8 @@
       }
     ],
     "points": 22,
-    "refFeeBalance": -100,
-    "rosterVersion": 10,
+    "refFeeBalance": -40,
+    "rosterVersion": 11,
     "wins": 7,
     "formerPlayers": []
   },
@@ -6931,7 +6931,7 @@
       }
     ],
     "points": 7,
-    "refFeeBalance": -20,
+    "refFeeBalance": 40,
     "rosterVersion": 3,
     "wins": 2,
     "formerPlayers": []

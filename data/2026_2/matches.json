@@ -464,15 +464,17 @@
     "assistRefs": "",
     "change": null,
     "id": "legacy-0032",
-    "refFee": 150,
+    "refFee": 30,
     "referee": "张兴源",
     "score": "0:4",
     "team1": "XZD",
     "team2": "XJ",
-    "time": "",
+    "time": "2026-11-09T09:18:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "manualFee": true,
+    "resultKind": "normal"
   },
   {
     "assistRefs": "",

@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 84,
-  "generatedAt": 1798616018197,
+  "revision": 85,
+  "generatedAt": 1798616121263,
   "teams": [
     {
       "id": "XZT",
@@ -292,6 +292,13 @@
       "goals": 5,
       "redCards": 0,
       "yellowCards": 1
+    },
+    {
+      "teamId": "XJ",
+      "name": "陆辰",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
     },
     {
       "teamId": "ZDY",
@@ -792,7 +799,6 @@
       "referee": "赵立强",
       "assistRefs": "",
       "refFee": 40,
-      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -962,7 +968,6 @@
       "referee": "杨恒",
       "assistRefs": "",
       "refFee": 40,
-      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1115,7 +1120,6 @@
       "referee": "张家齐",
       "assistRefs": "",
       "refFee": 40,
-      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1148,7 +1152,6 @@
       "referee": "刘俊辉",
       "assistRefs": "",
       "refFee": 30,
-      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1196,7 +1199,6 @@
       "referee": "张兴源",
       "assistRefs": "都熠桐",
       "refFee": 150,
-      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1262,16 +1264,16 @@
     },
     {
       "id": "legacy-0032",
-      "time": "",
+      "time": "2026-11-09T09:18:00.000Z",
       "team1": "XZD",
       "team2": "XJ",
       "upcoming": false,
       "score": "0:4",
-      "version": 2,
+      "version": 3,
       "venue": "",
       "referee": "张兴源",
       "assistRefs": "",
-      "refFee": 150,
+      "refFee": 30,
       "change": null,
       "timeHistory": []
     },
@@ -1304,7 +1306,6 @@
       "referee": "佧米力江",
       "assistRefs": "",
       "refFee": 40,
-      "manualFee": false,
       "change": null,
       "timeHistory": []
     },
@@ -1579,7 +1580,6 @@
       "referee": "",
       "assistRefs": "",
       "refFee": null,
-      "manualFee": false,
       "change": null,
       "timeHistory": []
     },
@@ -1699,7 +1699,6 @@
       "referee": "张兴源",
       "assistRefs": "都熠桐、王巍",
       "refFee": 50,
-      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1788,8 +1787,8 @@
       "id": "XJ",
       "captain": "周子易",
       "depositBalance": 100,
-      "refFeeBalance": -100,
-      "rosterVersion": 10,
+      "refFeeBalance": -40,
+      "rosterVersion": 11,
       "rows": []
     },
     {
@@ -1970,7 +1969,7 @@
       "id": "XZD",
       "captain": "宋有光",
       "depositBalance": 100,
-      "refFeeBalance": -20,
+      "refFeeBalance": 40,
       "rosterVersion": 3,
       "rows": []
     },
