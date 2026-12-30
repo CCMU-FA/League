@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 145,
-  "generatedAt": 1798644900981,
+  "revision": 146,
+  "generatedAt": 1798644930953,
   "teams": [
     {
       "id": "XZT",
@@ -2986,14 +2986,14 @@
     },
     {
       "id": "ref-2026-11-11-PSG-QX",
-      "round": 4,
+      "round": 5,
       "resultKind": "normal",
       "time": "2026-11-11T09:14:18.000Z",
       "team1": "PSG",
       "team2": "QX",
       "upcoming": false,
       "score": "0:3",
-      "version": 6,
+      "version": 7,
       "location": "",
       "venue": "",
       "notes": "PASARGAD违规上人，记七喜3：0胜，所有进球不计入射手榜",
