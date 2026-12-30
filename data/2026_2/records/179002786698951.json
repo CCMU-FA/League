@@ -328,8 +328,12 @@
     "time": "2026-11-08T09:12:29.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 2,
+    "version": 3,
     "refFee": null,
-    "score": "2:3"
-  }
+    "score": "2:3",
+    "round": 7,
+    "resultKind": "normal",
+    "manualFee": false
+  },
+  "round": 7
 }

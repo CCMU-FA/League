@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 148,
-  "generatedAt": 1798645637683,
+  "revision": 149,
+  "generatedAt": 1798645667742,
   "teams": [
     {
       "id": "XZT",
@@ -2770,18 +2770,21 @@
     },
     {
       "id": "179002786698951",
+      "round": 7,
+      "resultKind": "normal",
       "time": "2026-11-08T09:12:29.000Z",
       "team1": "BQB",
       "team2": "PSG",
       "upcoming": false,
       "score": "2:3",
-      "version": 2,
+      "version": 3,
       "location": "南",
       "venue": "南",
       "notes": "",
       "referee": "",
       "assistRefs": "",
       "refFee": null,
+      "manualFee": false,
       "change": null,
       "timeHistory": []
     },
