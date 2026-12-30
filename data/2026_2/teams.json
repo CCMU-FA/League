@@ -3642,7 +3642,7 @@
         "servedBans": [
           {
             "matchId": "legacy-0012",
-            "round": null,
+            "round": 1,
             "teamId": "BQB",
             "extra": false,
             "extraSince": null,
@@ -3787,7 +3787,7 @@
     ],
     "points": 4,
     "refFeeBalance": 70,
-    "rosterVersion": 6,
+    "rosterVersion": 7,
     "wins": 1,
     "formerPlayers": []
   },
@@ -6982,7 +6982,7 @@
         "servedBans": [
           {
             "matchId": "legacy-0022",
-            "round": null,
+            "round": 2,
             "teamId": "PSG",
             "extra": false,
             "extraSince": null,
@@ -7521,7 +7521,7 @@
     ],
     "points": 9,
     "refFeeBalance": -40,
-    "rosterVersion": 4,
+    "rosterVersion": 5,
     "wins": 3,
     "formerPlayers": []
   },
