@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 105,
-  "generatedAt": 1798642843168,
+  "revision": 106,
+  "generatedAt": 1798642873121,
   "teams": [
     {
       "id": "XZT",
@@ -1687,13 +1687,14 @@
       "team2": "BGT",
       "upcoming": false,
       "score": "3:0",
-      "version": 2,
+      "version": 3,
       "location": "南操场",
       "venue": "南操场",
       "notes": "黑山羊违规上人，判 SPIRIT 3:0 胜。保留现场事件和牌，现场入球不计射手榜。",
       "referee": "王巍",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },

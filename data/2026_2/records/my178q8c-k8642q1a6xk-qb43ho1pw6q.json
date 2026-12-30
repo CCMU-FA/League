@@ -257,7 +257,7 @@
     "team2": "BGT",
     "time": "2026-12-24T10:18:49.000Z",
     "upcoming": false,
-    "version": 2,
+    "version": 3,
     "notes": "黑山羊违规上人，判 SPIRIT 3:0 胜。保留现场事件和牌，现场入球不计射手榜。",
     "location": "南操场",
     "venue": "南操场",
@@ -265,7 +265,10 @@
     "refFee": 40,
     "resultKind": "normal",
     "score": "3:0",
+    "round": 9,
+    "manualFee": true,
     "referee": "王巍",
     "assistRefs": ""
-  }
+  },
+  "round": 9
 }
