@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 126,
-  "generatedAt": 1798644153599,
+  "revision": 127,
+  "generatedAt": 1798644195568,
   "teams": [
     {
       "id": "XZT",
@@ -3028,20 +3028,21 @@
     },
     {
       "id": "ref-2026-11-11-PSG-QX",
+      "round": 4,
       "resultKind": "normal",
       "time": "2026-11-11T09:14:18.000Z",
       "team1": "PSG",
       "team2": "QX",
       "upcoming": false,
       "score": "6:3",
-      "version": 3,
+      "version": 4,
       "location": "",
       "venue": "",
       "notes": "",
       "referee": "赵立强",
       "assistRefs": "",
       "refFee": 40,
-      "manualFee": false,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
