@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 104,
-  "generatedAt": 1798642590973,
+  "revision": 105,
+  "generatedAt": 1798642843168,
   "teams": [
     {
       "id": "XZT",
@@ -1947,13 +1947,14 @@
       "team2": "SPR",
       "upcoming": false,
       "score": "1:2",
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
       "notes": "",
-      "referee": "",
+      "referee": "赵立强",
       "assistRefs": "",
-      "refFee": null,
+      "refFee": 40,
+      "manualFee": false,
       "change": null,
       "timeHistory": []
     },
@@ -2194,7 +2195,7 @@
       "id": "QX",
       "captain": "杨轹文",
       "depositBalance": 100,
-      "refFeeBalance": 50,
+      "refFeeBalance": 30,
       "rosterVersion": 8,
       "rows": [
         [
@@ -2270,7 +2271,7 @@
       "id": "SPR",
       "captain": "王唯一",
       "depositBalance": 100,
-      "refFeeBalance": 10,
+      "refFeeBalance": -10,
       "rosterVersion": 12,
       "rows": [
         [

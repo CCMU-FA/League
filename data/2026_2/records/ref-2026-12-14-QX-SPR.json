@@ -244,15 +244,18 @@
     "team2": "SPR",
     "time": "2026-12-14T10:17:48.000Z",
     "upcoming": false,
-    "version": 2,
+    "version": 3,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
-    "refFee": null,
+    "refFee": 40,
     "resultKind": "normal",
     "score": "1:2",
-    "referee": "",
+    "round": 8,
+    "manualFee": false,
+    "referee": "赵立强",
     "assistRefs": ""
-  }
+  },
+  "round": 8
 }
