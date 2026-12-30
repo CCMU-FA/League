@@ -134,15 +134,21 @@
     "score": "3:1",
     "team1": "BGT",
     "team2": "PSG",
-    "time": "2026-09-22T18:17+08:00",
+    "time": "2026-09-22T10:17:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3
+    "version": 4,
+    "round": 3,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
   },
   "team1Goal": 3,
   "team1Name": "黑山羊",
   "team2Goal": 1,
   "team2Name": "PASARGAD",
-  "time": "2026-09-22T18:17+08:00",
-  "eventSchema": 2
+  "time": "2026-09-22T10:17:00.000Z",
+  "eventSchema": 2,
+  "round": 3
 }

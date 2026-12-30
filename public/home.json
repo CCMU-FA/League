@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 114,
-  "generatedAt": 1798643646454,
+  "revision": 115,
+  "generatedAt": 1798643676533,
   "teams": [
     {
       "id": "XZT",
@@ -771,9 +771,9 @@
     {
       "teamId": "BGT",
       "name": "木热地力·木塔力甫",
-      "goals": 2,
+      "goals": 3,
       "redCards": 0,
-      "yellowCards": 1,
+      "yellowCards": 2,
       "teamHistory": [
         "BGT"
       ],
@@ -781,9 +781,9 @@
         "BGT": {
           "games": 0,
           "seconds": 0,
-          "goals": 2,
+          "goals": 3,
           "redCards": 0,
-          "yellowCards": 1
+          "yellowCards": 2
         }
       }
     },
@@ -811,7 +811,7 @@
       "name": "巴合波力",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 3,
+      "yellowCards": 4,
       "teamHistory": [
         "BGT"
       ],
@@ -821,7 +821,7 @@
           "seconds": 0,
           "goals": 2,
           "redCards": 0,
-          "yellowCards": 3
+          "yellowCards": 4
         }
       }
     },
@@ -847,7 +847,7 @@
     {
       "teamId": "BGT",
       "name": "迪力扎提",
-      "goals": 1,
+      "goals": 2,
       "redCards": 0,
       "yellowCards": 0,
       "teamHistory": [
@@ -857,7 +857,7 @@
         "BGT": {
           "games": 0,
           "seconds": 0,
-          "goals": 1,
+          "goals": 2,
           "redCards": 0,
           "yellowCards": 0
         }
@@ -1761,7 +1761,7 @@
       "name": "NASIR",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 1,
+      "yellowCards": 2,
       "teamHistory": [
         "PSG"
       ],
@@ -1771,7 +1771,7 @@
           "seconds": 0,
           "goals": 1,
           "redCards": 0,
-          "yellowCards": 1
+          "yellowCards": 2
         }
       }
     },
@@ -1818,7 +1818,7 @@
       "name": "KHALED",
       "goals": 3,
       "redCards": 0,
-      "yellowCards": 1,
+      "yellowCards": 2,
       "teamHistory": [
         "PSG"
       ],
@@ -1828,7 +1828,7 @@
           "seconds": 0,
           "goals": 3,
           "redCards": 0,
-          "yellowCards": 1
+          "yellowCards": 2
         }
       }
     },
@@ -1854,7 +1854,7 @@
     {
       "teamId": "PSG",
       "name": "AHMED TETA OMAR EDRIS",
-      "goals": 3,
+      "goals": 4,
       "redCards": 0,
       "yellowCards": 1,
       "teamHistory": [
@@ -1864,7 +1864,7 @@
         "PSG": {
           "games": 0,
           "seconds": 0,
-          "goals": 3,
+          "goals": 4,
           "redCards": 0,
           "yellowCards": 1
         }
@@ -2346,16 +2346,21 @@
     },
     {
       "id": "legacy-0014",
-      "time": "2026-09-22T18:17+08:00",
+      "round": 3,
+      "resultKind": "normal",
+      "time": "2026-09-22T10:17:00.000Z",
       "team1": "BGT",
       "team2": "PSG",
       "upcoming": false,
       "score": "3:1",
-      "version": 3,
+      "version": 4,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "周子意",
       "assistRefs": "张兴源、都熠桐",
       "refFee": 60,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -3322,7 +3327,7 @@
       "captain": "佧米力江·图尔迪",
       "depositBalance": 70,
       "refFeeBalance": 35,
-      "rosterVersion": 8,
+      "rosterVersion": 9,
       "rows": []
     },
     {
@@ -3560,7 +3565,7 @@
       "captain": "NIMA",
       "depositBalance": 70,
       "refFeeBalance": 15,
-      "rosterVersion": 7,
+      "rosterVersion": 8,
       "rows": []
     },
     {

@@ -212,10 +212,15 @@
     "score": "3:1",
     "team1": "BGT",
     "team2": "PSG",
-    "time": "2026-09-22T18:17+08:00",
+    "time": "2026-09-22T10:17:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3
+    "version": 4,
+    "round": 3,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
   },
   {
     "assistRefs": "",
