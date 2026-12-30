@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 94,
-  "generatedAt": 1798617714277,
+  "revision": 95,
+  "generatedAt": 1798624915470,
   "teams": [
     {
       "id": "XZT",
@@ -1834,7 +1834,7 @@
       "captain": "张家齐",
       "depositBalance": 70,
       "refFeeBalance": 60,
-      "rosterVersion": 7,
+      "rosterVersion": 8,
       "rows": []
     },
     {
@@ -1858,7 +1858,7 @@
       "captain": "佧米力江·图尔迪",
       "depositBalance": 70,
       "refFeeBalance": 75,
-      "rosterVersion": 4,
+      "rosterVersion": 5,
       "rows": []
     },
     {
@@ -1903,7 +1903,7 @@
       "captain": "申沛文",
       "depositBalance": 40,
       "refFeeBalance": 70,
-      "rosterVersion": 7,
+      "rosterVersion": 8,
       "rows": []
     },
     {
@@ -1942,7 +1942,7 @@
       "captain": "郭沈亮",
       "depositBalance": 100,
       "refFeeBalance": 30,
-      "rosterVersion": 3,
+      "rosterVersion": 4,
       "rows": [
         [
           "6",

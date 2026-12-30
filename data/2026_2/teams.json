@@ -327,12 +327,12 @@
         "docId": "2314009",
         "goals": 0,
         "id": "47",
-        "isEligible": true,
+        "isEligible": false,
         "name": "李炳涵",
         "number": "47",
         "redCards": 1,
         "yellowCards": 0,
-        "cardBan": false,
+        "cardBan": true,
         "playerKey": "f7ddb6e0953329c930cdcd6f",
         "banConflicts": [],
         "teamHistory": [
@@ -350,19 +350,11 @@
         "moves": [],
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "cardSources": [],
-        "cardRemaining": 0,
-        "servedBans": [
-          {
-            "matchId": "179002786698926",
-            "round": null,
-            "teamId": "XZT",
-            "extra": false,
-            "extraSince": null,
-            "card": true,
-            "cardMatch": "179002786698937"
-          }
-        ]
+        "cardSources": [
+          "179002786698937"
+        ],
+        "cardRemaining": 1,
+        "servedBans": []
       },
       {
         "docId": "2511108",
@@ -646,7 +638,7 @@
     ],
     "points": 0,
     "refFeeBalance": 60,
-    "rosterVersion": 7,
+    "rosterVersion": 8,
     "wins": 0,
     "formerPlayers": []
   },
@@ -2101,8 +2093,8 @@
         "cardRemaining": 0,
         "servedBans": [
           {
-            "matchId": "legacy-0014",
-            "round": null,
+            "matchId": "legacy-0027",
+            "round": 4,
             "teamId": "BGT",
             "extra": false,
             "extraSince": null,
@@ -2610,7 +2602,7 @@
     ],
     "points": 11,
     "refFeeBalance": 75,
-    "rosterVersion": 4,
+    "rosterVersion": 5,
     "wins": 3,
     "formerPlayers": []
   },
@@ -3614,12 +3606,12 @@
         "docId": "2618040",
         "goals": 0,
         "id": "15",
-        "isEligible": true,
+        "isEligible": false,
         "name": "承茂森",
         "number": "15",
         "redCards": 2,
         "yellowCards": 0,
-        "cardBan": false,
+        "cardBan": true,
         "playerKey": "9a4141c89ac69dc1c1c8bdeb",
         "banConflicts": [],
         "teamHistory": [
@@ -3637,8 +3629,10 @@
         "moves": [],
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "cardSources": [],
-        "cardRemaining": 0,
+        "cardSources": [
+          "legacy-0021"
+        ],
+        "cardRemaining": 1,
         "servedBans": [
           {
             "matchId": "legacy-0012",
@@ -3648,15 +3642,6 @@
             "extraSince": null,
             "card": true,
             "cardMatch": "legacy-0004"
-          },
-          {
-            "matchId": "ref-2026-10-26-XZD-BQB",
-            "round": null,
-            "teamId": "BQB",
-            "extra": false,
-            "extraSince": null,
-            "card": true,
-            "cardMatch": "legacy-0021"
           }
         ]
       },
@@ -3787,7 +3772,7 @@
     ],
     "points": 4,
     "refFeeBalance": 70,
-    "rosterVersion": 7,
+    "rosterVersion": 8,
     "wins": 1,
     "formerPlayers": []
   },
@@ -5000,13 +4985,13 @@
         "docId": "2611067",
         "goals": 0,
         "id": "5",
-        "isEligible": true,
+        "isEligible": false,
         "name": "宋子浩",
         "number": "5",
         "redCards": 0,
         "yellowCards": 0,
         "playerKey": "ffe5307f49b9e6c9228a40bc",
-        "cardBan": false,
+        "cardBan": true,
         "banConflicts": [],
         "teamHistory": [
           "DPG"
@@ -5023,19 +5008,11 @@
         "moves": [],
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "cardSources": [],
-        "cardRemaining": 0,
-        "servedBans": [
-          {
-            "matchId": "legacy-0023",
-            "round": null,
-            "teamId": "DPG",
-            "extra": false,
-            "extraSince": null,
-            "card": true,
-            "cardMatch": "legacy-0010"
-          }
-        ]
+        "cardSources": [
+          "legacy-0010"
+        ],
+        "cardRemaining": 1,
+        "servedBans": []
       },
       {
         "docId": "2601009",
@@ -5257,7 +5234,7 @@
     ],
     "points": 10,
     "refFeeBalance": 30,
-    "rosterVersion": 3,
+    "rosterVersion": 4,
     "wins": 3,
     "formerPlayers": []
   },
