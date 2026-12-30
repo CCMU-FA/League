@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 128,
-  "generatedAt": 1798644225180,
+  "revision": 129,
+  "generatedAt": 1798644255252,
   "teams": [
     {
       "id": "XZT",
@@ -3035,10 +3035,10 @@
       "team2": "QX",
       "upcoming": false,
       "score": "0:3",
-      "version": 5,
+      "version": 6,
       "location": "",
       "venue": "",
-      "notes": "",
+      "notes": "PASARGAD违规上人，记七喜3：0胜，所有进球不计入射手榜",
       "referee": "赵立强",
       "assistRefs": "",
       "refFee": 40,
