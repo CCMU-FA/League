@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 77,
-  "generatedAt": 1798615828673,
+  "revision": 79,
+  "generatedAt": 1798615858701,
   "teams": [
     {
       "id": "XZT",
@@ -23,12 +23,12 @@
       "name": "足球小酱",
       "abbr": "XJ",
       "level": "甲级",
-      "wins": 6,
+      "wins": 7,
       "draws": 1,
       "losses": 0,
-      "goalsFor": 25,
+      "goalsFor": 28,
       "goalsAgainst": 8,
-      "points": 19,
+      "points": 22,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -193,9 +193,9 @@
       "level": "甲级",
       "wins": 4,
       "draws": 0,
-      "losses": 1,
+      "losses": 2,
       "goalsFor": 12,
-      "goalsAgainst": 4,
+      "goalsAgainst": 7,
       "points": 12,
       "forfeits": 0,
       "fairPlayPoints": 100
@@ -792,6 +792,7 @@
       "referee": "赵立强",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -961,6 +962,7 @@
       "referee": "杨恒",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1113,6 +1115,7 @@
       "referee": "张家齐",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1192,6 +1195,7 @@
       "referee": "张兴源",
       "assistRefs": "都熠桐",
       "refFee": 150,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1683,14 +1687,16 @@
       "time": "2026-12-28T10:00:00.000Z",
       "team1": "SPR",
       "team2": "XJ",
-      "upcoming": true,
-      "version": 4,
+      "upcoming": false,
+      "score": "0:3",
+      "version": 6,
       "location": "南操场",
       "venue": "南操场",
       "notes": "",
       "referee": "张兴源",
       "assistRefs": "都熠桐、王巍",
       "refFee": 50,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1779,7 +1785,7 @@
       "id": "XJ",
       "captain": "周子易",
       "depositBalance": 100,
-      "refFeeBalance": -55,
+      "refFeeBalance": -80,
       "rosterVersion": 10,
       "rows": []
     },
@@ -1977,7 +1983,7 @@
       "id": "SPR",
       "captain": "王唯一",
       "depositBalance": 100,
-      "refFeeBalance": 35,
+      "refFeeBalance": 10,
       "rosterVersion": 4,
       "rows": []
     },
