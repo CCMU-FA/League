@@ -658,7 +658,7 @@
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 8,
-    "goalsFor": 31,
+    "goalsFor": 35,
     "id": "XJ",
     "level": "甲级",
     "losses": 0,
@@ -914,7 +914,7 @@
       },
       {
         "docId": "",
-        "goals": 0,
+        "goals": 1,
         "id": "11",
         "isEligible": true,
         "name": "张历延",
@@ -931,7 +931,7 @@
           "XJ": {
             "games": 0,
             "seconds": 0,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -976,7 +976,7 @@
       },
       {
         "docId": "",
-        "goals": 6,
+        "goals": 7,
         "id": "17",
         "isEligible": true,
         "name": "苏绍轩",
@@ -993,7 +993,7 @@
           "XJ": {
             "games": 0,
             "seconds": 0,
-            "goals": 6,
+            "goals": 7,
             "redCards": 0,
             "yellowCards": 1
           }
@@ -1100,7 +1100,7 @@
       },
       {
         "docId": "",
-        "goals": 5,
+        "goals": 6,
         "id": "10",
         "isEligible": true,
         "name": "孙铭远",
@@ -1117,7 +1117,7 @@
           "XJ": {
             "games": 0,
             "seconds": 0,
-            "goals": 5,
+            "goals": 6,
             "redCards": 0,
             "yellowCards": 1
           }
@@ -1224,7 +1224,7 @@
       },
       {
         "docId": "",
-        "goals": 1,
+        "goals": 2,
         "id": "14",
         "isEligible": true,
         "name": "陆辰",
@@ -1241,7 +1241,7 @@
           "XJ": {
             "games": 0,
             "seconds": 0,
-            "goals": 1,
+            "goals": 2,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -1254,10 +1254,10 @@
         "servedBans": []
       }
     ],
-    "points": 25,
-    "refFeeBalance": -40,
-    "rosterVersion": 11,
-    "wins": 8,
+    "points": 28,
+    "refFeeBalance": -60,
+    "rosterVersion": 12,
+    "wins": 9,
     "formerPlayers": []
   },
   "ZDY": {
@@ -5268,11 +5268,11 @@
     "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 18,
+    "goalsAgainst": 22,
     "goalsFor": 14,
     "id": "QX",
     "level": "甲级",
-    "losses": 3,
+    "losses": 4,
     "name": "七喜",
     "players": [
       {
@@ -5835,7 +5835,7 @@
       }
     ],
     "points": 7,
-    "refFeeBalance": 90,
+    "refFeeBalance": 70,
     "rosterVersion": 5,
     "wins": 2,
     "formerPlayers": []

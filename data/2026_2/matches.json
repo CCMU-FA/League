@@ -953,5 +953,24 @@
     "score": "0:3",
     "referee": "",
     "assistRefs": ""
+  },
+  {
+    "id": "my9tpy05-ymtjfqdud3n-8xpgit5dwm7",
+    "resultKind": "normal",
+    "round": 8,
+    "team1": "XJ",
+    "team2": "QX",
+    "time": "2026-12-02T09:24:00.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": 40,
+    "manualFee": false,
+    "score": "4:0",
+    "referee": "张家齐",
+    "assistRefs": ""
   }
 ]

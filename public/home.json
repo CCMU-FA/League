@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 89,
-  "generatedAt": 1798616250229,
+  "revision": 90,
+  "generatedAt": 1798616697328,
   "teams": [
     {
       "id": "XZT",
@@ -23,12 +23,12 @@
       "name": "足球小酱",
       "abbr": "XJ",
       "level": "甲级",
-      "wins": 8,
+      "wins": 9,
       "draws": 1,
       "losses": 0,
-      "goalsFor": 31,
+      "goalsFor": 35,
       "goalsAgainst": 8,
-      "points": 25,
+      "points": 28,
       "forfeits": 0,
       "fairPlayPoints": 100
     },
@@ -137,9 +137,9 @@
       "level": "甲级",
       "wins": 2,
       "draws": 1,
-      "losses": 3,
+      "losses": 4,
       "goalsFor": 14,
-      "goalsAgainst": 18,
+      "goalsAgainst": 22,
       "points": 7,
       "forfeits": 0,
       "fairPlayPoints": 100
@@ -267,8 +267,15 @@
     },
     {
       "teamId": "XJ",
+      "name": "张历延",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 0
+    },
+    {
+      "teamId": "XJ",
       "name": "苏绍轩",
-      "goals": 6,
+      "goals": 7,
       "redCards": 0,
       "yellowCards": 1
     },
@@ -289,14 +296,14 @@
     {
       "teamId": "XJ",
       "name": "孙铭远",
-      "goals": 5,
+      "goals": 6,
       "redCards": 0,
       "yellowCards": 1
     },
     {
       "teamId": "XJ",
       "name": "陆辰",
-      "goals": 1,
+      "goals": 2,
       "redCards": 0,
       "yellowCards": 0
     },
@@ -1781,6 +1788,24 @@
       "manualFee": false,
       "change": null,
       "timeHistory": []
+    },
+    {
+      "id": "my9tpy05-ymtjfqdud3n-8xpgit5dwm7",
+      "time": "2026-12-02T09:24:00.000Z",
+      "team1": "XJ",
+      "team2": "QX",
+      "upcoming": false,
+      "score": "4:0",
+      "version": 2,
+      "location": "",
+      "venue": "",
+      "notes": "",
+      "referee": "张家齐",
+      "assistRefs": "",
+      "refFee": 40,
+      "manualFee": false,
+      "change": null,
+      "timeHistory": []
     }
   ],
   "announcements": [
@@ -1816,8 +1841,8 @@
       "id": "XJ",
       "captain": "周子易",
       "depositBalance": 100,
-      "refFeeBalance": -40,
-      "rosterVersion": 11,
+      "refFeeBalance": -60,
+      "rosterVersion": 12,
       "rows": []
     },
     {
@@ -1967,7 +1992,7 @@
       "id": "QX",
       "captain": "杨轹文",
       "depositBalance": 100,
-      "refFeeBalance": 90,
+      "refFeeBalance": 70,
       "rosterVersion": 5,
       "rows": []
     },
