@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 113,
-  "generatedAt": 1798643609432,
+  "revision": 114,
+  "generatedAt": 1798643646454,
   "teams": [
     {
       "id": "XZT",
@@ -54,12 +54,12 @@
       "name": "黑山羊",
       "abbr": "BGT",
       "level": "甲级",
-      "wins": 3,
+      "wins": 4,
       "draws": 2,
       "losses": 3,
       "goalsFor": 16,
       "goalsAgainst": 16,
-      "points": 11,
+      "points": 14,
       "forfeits": 0,
       "fairPlayPoints": 100,
       "formerPlayers": []
