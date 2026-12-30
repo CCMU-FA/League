@@ -59,12 +59,14 @@
     "time": "2026-11-02T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 7
   },
   "team1Goal": 2,
   "team1Name": "海底小纵队",
   "team2Goal": 1,
   "team2Name": "选择题对对队",
   "time": "2026-11-02T17:00+08:00",
-  "eventSchema": 2
+  "eventSchema": 2,
+  "round": 7
 }

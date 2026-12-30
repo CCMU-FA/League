@@ -58,12 +58,14 @@
     "time": "2026-09-21T18:16+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 2
   },
   "team1Goal": 2,
   "team1Name": "首医融创队",
   "team2Goal": 2,
   "team2Name": "对什么队",
   "time": "2026-09-21T18:16+08:00",
-  "eventSchema": 2
+  "eventSchema": 2,
+  "round": 2
 }

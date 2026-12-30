@@ -69,29 +69,16 @@
     "time": "2026-09-15T10:24:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "personFacts": [
-      {},
-      {
-        "8f903e397f3de76760f28e96": {
-          "goals": 4,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "a1f459625b2e6777390333ad": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ],
+    "version": 4,
     "location": "",
-    "notes": ""
+    "notes": "",
+    "round": 5
   },
   "team1Goal": 0,
   "team1Name": "蒙的全队",
   "team2Goal": 5,
   "team2Name": "自定义名称138",
   "time": "2026-09-15T10:24:00.000Z",
-  "eventSchema": 2
+  "eventSchema": 2,
+  "round": 5
 }

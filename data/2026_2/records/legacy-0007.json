@@ -228,6 +228,8 @@
     "time": "2026-09-18T19:19+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3
-  }
+    "version": 4,
+    "round": 2
+  },
+  "round": 2
 }

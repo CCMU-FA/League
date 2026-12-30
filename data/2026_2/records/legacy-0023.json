@@ -483,6 +483,8 @@
     "time": "2026-10-26T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3
-  }
+    "version": 4,
+    "round": 6
+  },
+  "round": 6
 }

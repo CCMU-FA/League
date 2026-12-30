@@ -315,7 +315,8 @@
     "time": "2026-10-23T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3
+    "version": 4,
+    "round": 4
   },
   "team1Goal": 12,
   "team1Name": "蒙的全队",
@@ -326,5 +327,6 @@
   "team1Yellow": 0,
   "team2Yellow": 1,
   "team1Red": 0,
-  "team2Red": 0
+  "team2Red": 0,
+  "round": 4
 }

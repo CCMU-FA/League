@@ -1,5 +1,5 @@
 {
-  "round": 5,
+  "round": 6,
   "eventSchema": 2,
   "id": "ref-2026-11-11-PSG-QX",
   "time": "2026-11-11T09:14:18.000Z",
@@ -498,7 +498,7 @@
     "team2": "QX",
     "time": "2026-11-11T09:14:18.000Z",
     "upcoming": false,
-    "version": 7,
+    "version": 8,
     "notes": "PASARGAD违规上人，记七喜3：0胜，所有进球不计入射手榜",
     "location": "",
     "venue": "",
@@ -507,7 +507,7 @@
     "score": "0:3",
     "resultKind": "normal",
     "manualFee": true,
-    "round": 5,
+    "round": 6,
     "referee": "赵立强",
     "assistRefs": ""
   }

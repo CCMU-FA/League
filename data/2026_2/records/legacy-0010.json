@@ -51,12 +51,14 @@
     "time": "2026-09-21T18:12+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 4
+    "version": 5,
+    "round": 3
   },
   "team1Goal": 0,
   "team1Name": "东单公园巡游者",
   "team2Goal": 1,
   "team2Name": "宣武医院梦之队",
   "time": "2026-09-21T18:12+08:00",
-  "eventSchema": 2
+  "eventSchema": 2,
+  "round": 3
 }

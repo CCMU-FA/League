@@ -13,12 +13,14 @@
     "time": "2026-09-20T15:45+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 1
   },
   "team1Goal": 3,
   "team1Name": "海底小纵队",
   "team2Goal": 0,
   "team2Name": "PASARGAD",
   "time": "2026-09-20T15:45+08:00",
-  "eventSchema": 2
+  "eventSchema": 2,
+  "round": 1
 }

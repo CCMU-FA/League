@@ -301,12 +301,12 @@
     "time": "2026-10-28T10:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 5,
-    "round": 4,
+    "version": 6,
+    "round": 6,
     "resultKind": "normal",
     "location": "",
     "notes": "",
     "manualFee": true
   },
-  "round": 4
+  "round": 6
 }

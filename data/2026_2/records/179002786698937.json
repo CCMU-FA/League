@@ -256,8 +256,10 @@
     "time": "2026-11-11T09:24:09.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 2,
+    "version": 3,
     "refFee": null,
-    "score": "0:3"
-  }
+    "score": "0:3",
+    "round": 6
+  },
+  "round": 6
 }

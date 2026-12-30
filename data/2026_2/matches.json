@@ -30,9 +30,10 @@
     "time": "2026-09-15T10:24:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3,
+    "version": 4,
     "location": "",
-    "notes": ""
+    "notes": "",
+    "round": 5
   },
   {
     "assistRefs": "",
@@ -46,7 +47,8 @@
     "time": "2026-09-16T19:19+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 4
+    "version": 5,
+    "round": 1
   },
   {
     "assistRefs": "",
@@ -79,7 +81,8 @@
     "time": "2026-09-17T18:59+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3
+    "version": 4,
+    "round": 1
   },
   {
     "assistRefs": "",
@@ -112,7 +115,8 @@
     "time": "2026-09-18T19:19+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3
+    "version": 4,
+    "round": 2
   },
   {
     "assistRefs": "",
@@ -126,7 +130,8 @@
     "time": "2026-09-20T15:45+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 1
   },
   {
     "assistRefs": "",
@@ -140,7 +145,8 @@
     "time": "2026-09-20T15:46+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 1
   },
   {
     "assistRefs": "",
@@ -154,7 +160,8 @@
     "time": "2026-09-21T18:12+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 4
+    "version": 5,
+    "round": 3
   },
   {
     "assistRefs": "",
@@ -168,7 +175,8 @@
     "time": "2026-09-21T18:16+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 2
   },
   {
     "assistRefs": "",
@@ -182,8 +190,8 @@
     "time": "2026-09-21T10:18:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "round": 1,
+    "version": 4,
+    "round": 2,
     "resultKind": "normal",
     "location": "",
     "notes": "",
@@ -239,7 +247,8 @@
     "time": "2026-09-24T19:35+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 3
   },
   {
     "assistRefs": "",
@@ -253,7 +262,8 @@
     "time": "2026-10-12T17:22+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 5
   },
   {
     "assistRefs": "",
@@ -267,7 +277,8 @@
     "time": "2026-10-16T17:32+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 4
   },
   {
     "assistRefs": "",
@@ -281,7 +292,8 @@
     "time": "2026-10-22T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 4
   },
   {
     "assistRefs": "",
@@ -314,7 +326,8 @@
     "time": "2026-10-23T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3
+    "version": 4,
+    "round": 4
   },
   {
     "assistRefs": "",
@@ -347,8 +360,8 @@
     "time": "2026-10-25T03:27:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "round": 2,
+    "version": 4,
+    "round": 4,
     "resultKind": "normal",
     "location": "",
     "notes": "",
@@ -366,7 +379,8 @@
     "time": "2026-10-26T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3
+    "version": 4,
+    "round": 6
   },
   {
     "assistRefs": "",
@@ -380,10 +394,10 @@
     "time": "2026-10-26T10:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 5,
+    "version": 6,
     "location": "",
     "notes": "",
-    "round": 5,
+    "round": 1,
     "resultKind": "normal",
     "manualFee": true
   },
@@ -399,8 +413,8 @@
     "time": "2026-10-28T08:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 7,
-    "round": 1,
+    "version": 8,
+    "round": 2,
     "resultKind": "normal",
     "location": "",
     "notes": "",
@@ -418,7 +432,8 @@
     "time": "2026-10-28T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3
+    "version": 4,
+    "round": 2
   },
   {
     "assistRefs": "都熠桐",
@@ -432,8 +447,8 @@
     "time": "2026-10-28T10:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 5,
-    "round": 4,
+    "version": 6,
+    "round": 6,
     "resultKind": "normal",
     "location": "",
     "notes": "",
@@ -451,7 +466,8 @@
     "time": "2026-10-29T18:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 5
   },
   {
     "assistRefs": "",
@@ -465,7 +481,8 @@
     "time": "2026-11-02T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 7
   },
   {
     "assistRefs": "",
@@ -479,8 +496,8 @@
     "time": "2026-11-02T09:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 5,
-    "round": 3,
+    "version": 6,
+    "round": 5,
     "resultKind": "normal",
     "location": "",
     "notes": "",
@@ -498,7 +515,8 @@
     "time": "2026-11-02T18:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 6
   },
   {
     "assistRefs": "",
@@ -531,7 +549,8 @@
     "time": "2026-11-22T09:24:03.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3
+    "version": 4,
+    "round": 4
   },
   {
     "assistRefs": "",
@@ -545,10 +564,10 @@
     "time": "2026-11-04T10:00:00.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 6,
+    "version": 7,
     "refFee": 40,
     "score": "2:1",
-    "round": 6,
+    "round": 7,
     "resultKind": "normal",
     "manualFee": false
   },
@@ -564,9 +583,10 @@
     "time": "2026-11-20T09:18:39.000Z",
     "upcoming": false,
     "venue": "北",
-    "version": 2,
+    "version": 3,
     "resultKind": "normal",
-    "score": "0:5"
+    "score": "0:5",
+    "round": 7
   },
   {
     "assistRefs": "",
@@ -599,9 +619,10 @@
     "time": "2026-11-09T09:16:19.000Z",
     "upcoming": false,
     "venue": "北",
-    "version": 2,
+    "version": 3,
     "refFee": null,
-    "score": "1:2"
+    "score": "1:2",
+    "round": 7
   },
   {
     "assistRefs": "",
@@ -634,12 +655,12 @@
     "time": "2026-11-08T10:28:00.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 6,
+    "version": 7,
     "refFee": 40,
     "score": "3:3",
     "manualFee": true,
     "resultKind": "normal",
-    "round": 6
+    "round": 7
   },
   {
     "assistRefs": "",
@@ -653,9 +674,10 @@
     "time": "2026-11-12T09:25:14.000Z",
     "upcoming": false,
     "venue": "北",
-    "version": 2,
+    "version": 3,
     "resultKind": "normal",
-    "score": "11:1"
+    "score": "11:1",
+    "round": 2
   },
   {
     "assistRefs": "",
@@ -670,15 +692,6 @@
     "upcoming": false,
     "venue": "",
     "version": 18,
-    "timeHistory": [
-      {
-        "teamId": "QX",
-        "time": "2026-12-15T10:29:00.000Z",
-        "note": "",
-        "oldTime": "",
-        "status": "已按11月20日实际完赛时间结案"
-      }
-    ],
     "resultKind": "normal",
     "score": "2:1",
     "round": 4,
@@ -697,10 +710,10 @@
     "time": "2026-11-19T10:27:22.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 6,
+    "version": 7,
     "resultKind": "normal",
     "score": "2:3",
-    "round": 2,
+    "round": 4,
     "refFee": null,
     "manualFee": false
   },
@@ -716,10 +729,10 @@
     "time": "2026-11-15T10:17:16.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 5,
+    "version": 6,
     "refFee": 40,
     "score": "0:3",
-    "round": 7,
+    "round": 2,
     "resultKind": "normal",
     "manualFee": true
   },
@@ -735,10 +748,10 @@
     "time": "2026-12-01T09:54:09.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3,
+    "version": 4,
     "resultKind": "normal",
     "score": "0:5",
-    "round": 4,
+    "round": 3,
     "refFee": 40,
     "manualFee": false
   },
@@ -754,9 +767,10 @@
     "time": "2026-11-19T09:08:18.000Z",
     "upcoming": false,
     "venue": "北",
-    "version": 2,
+    "version": 3,
     "refFee": null,
-    "score": "0:1"
+    "score": "0:1",
+    "round": 5
   },
   {
     "assistRefs": "",
@@ -770,9 +784,10 @@
     "time": "2026-11-11T09:24:09.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 2,
+    "version": 3,
     "refFee": null,
-    "score": "0:3"
+    "score": "0:3",
+    "round": 6
   },
   {
     "id": "my178q8c-k8642q1a6xk-qb43ho1pw6q",
@@ -799,14 +814,14 @@
     "team2": "QX",
     "time": "2026-11-01T10:31:15.000Z",
     "upcoming": false,
-    "version": 8,
+    "version": 9,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": 40,
     "score": "3:1",
-    "round": 7,
+    "round": 5,
     "resultKind": "normal",
     "manualFee": true,
     "referee": "佧米力江",
@@ -818,7 +833,7 @@
     "team2": "QX",
     "time": "2026-11-11T09:14:18.000Z",
     "upcoming": false,
-    "version": 7,
+    "version": 8,
     "notes": "PASARGAD违规上人，记七喜3：0胜，所有进球不计入射手榜",
     "location": "",
     "venue": "",
@@ -827,7 +842,7 @@
     "score": "0:3",
     "resultKind": "normal",
     "manualFee": true,
-    "round": 5,
+    "round": 6,
     "referee": "赵立强",
     "assistRefs": ""
   },
@@ -837,14 +852,14 @@
     "team2": "SPR",
     "time": "2026-11-11T10:31:44.000Z",
     "upcoming": false,
-    "version": 3,
+    "version": 4,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": 40,
     "score": "0:2",
-    "round": 7,
+    "round": 6,
     "resultKind": "normal",
     "manualFee": false,
     "referee": "赵立强",
@@ -939,13 +954,14 @@
     "team2": "BQB",
     "time": "2026-10-26T09:13:21.000Z",
     "upcoming": false,
-    "version": 2,
+    "version": 3,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": null,
     "score": "2:2",
+    "round": 4,
     "referee": "",
     "assistRefs": ""
   },
@@ -955,13 +971,14 @@
     "team2": "AHZ",
     "time": "2026-10-29T10:18:53.000Z",
     "upcoming": false,
-    "version": 2,
+    "version": 3,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": null,
     "score": "13:3",
+    "round": 3,
     "referee": "",
     "assistRefs": ""
   },
@@ -971,13 +988,14 @@
     "team2": "ZDY",
     "time": "2026-11-01T09:27:54.000Z",
     "upcoming": false,
-    "version": 2,
+    "version": 3,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": null,
     "score": "7:0",
+    "round": 6,
     "referee": "",
     "assistRefs": ""
   },
@@ -1088,6 +1106,74 @@
     "refFee": null,
     "manualFee": false,
     "score": "3:0",
+    "referee": "",
+    "assistRefs": ""
+  },
+  {
+    "id": "orig-2026-0929-ZDY-JGD",
+    "team1": "ZDY",
+    "team2": "JGD",
+    "time": "2026-09-29T10:00:00.000Z",
+    "round": 3,
+    "upcoming": true,
+    "version": 1,
+    "venue": "北",
+    "location": "北",
+    "notes": "",
+    "resultKind": "normal",
+    "refFee": null,
+    "change": null,
+    "referee": "",
+    "assistRefs": ""
+  },
+  {
+    "id": "orig-2026-1101-JGD-AHZ",
+    "team1": "JGD",
+    "team2": "AHZ",
+    "time": "2026-11-01T09:00:00.000Z",
+    "round": 6,
+    "upcoming": true,
+    "version": 1,
+    "venue": "南",
+    "location": "南",
+    "notes": "",
+    "resultKind": "normal",
+    "refFee": null,
+    "change": null,
+    "referee": "",
+    "assistRefs": ""
+  },
+  {
+    "id": "orig-2026-1105-BX-DSM",
+    "team1": "BX",
+    "team2": "DSM",
+    "time": "2026-11-05T10:00:00.000Z",
+    "round": 7,
+    "upcoming": true,
+    "version": 1,
+    "venue": "南",
+    "location": "南",
+    "notes": "",
+    "resultKind": "normal",
+    "refFee": null,
+    "change": null,
+    "referee": "",
+    "assistRefs": ""
+  },
+  {
+    "id": "orig-2026-1106-XWM-AHZ",
+    "team1": "XWM",
+    "team2": "AHZ",
+    "time": "2026-11-06T10:00:00.000Z",
+    "round": 7,
+    "upcoming": true,
+    "version": 1,
+    "venue": "南",
+    "location": "南",
+    "notes": "",
+    "resultKind": "normal",
+    "refFee": null,
+    "change": null,
     "referee": "",
     "assistRefs": ""
   }

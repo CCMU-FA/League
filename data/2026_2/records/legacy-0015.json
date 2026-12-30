@@ -47,12 +47,14 @@
     "time": "2026-09-24T19:35+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 3
   },
   "team1Goal": 2,
   "team1Name": "对什么队",
   "team2Goal": 1,
   "team2Name": "蒙的全队",
   "time": "2026-09-24T19:35+08:00",
-  "eventSchema": 2
+  "eventSchema": 2,
+  "round": 3
 }

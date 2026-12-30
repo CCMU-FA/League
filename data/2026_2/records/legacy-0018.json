@@ -36,12 +36,14 @@
     "time": "2026-10-22T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 4
   },
   "team1Goal": 0,
   "team1Name": "八喜",
   "team2Goal": 2,
   "team2Name": "首医融创队",
   "time": "2026-10-22T17:00+08:00",
-  "eventSchema": 2
+  "eventSchema": 2,
+  "round": 4
 }

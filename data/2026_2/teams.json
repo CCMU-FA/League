@@ -355,7 +355,7 @@
         "servedBans": [
           {
             "matchId": "179002786698926",
-            "round": 7,
+            "round": 2,
             "teamId": "XZT",
             "extra": false,
             "extraSince": null,
@@ -646,7 +646,7 @@
     ],
     "points": 9,
     "refFeeBalance": 20,
-    "rosterVersion": 15,
+    "rosterVersion": 16,
     "wins": 3,
     "formerPlayers": [],
     "transferRound": 8,
@@ -1405,7 +1405,7 @@
         "servedBans": [
           {
             "matchId": "ref-2026-11-11-XZD-SPR",
-            "round": 7,
+            "round": 6,
             "teamId": "SPR",
             "extra": false,
             "extraSince": null,
@@ -1417,7 +1417,7 @@
     ],
     "points": 28,
     "refFeeBalance": -5,
-    "rosterVersion": 31,
+    "rosterVersion": 32,
     "wins": 9,
     "formerPlayers": [],
     "transferRound": 8,
@@ -4227,7 +4227,7 @@
         "servedBans": [
           {
             "matchId": "legacy-0012",
-            "round": 1,
+            "round": 2,
             "teamId": "BQB",
             "extra": false,
             "extraSince": null,
@@ -4235,8 +4235,8 @@
             "cardMatch": "legacy-0004"
           },
           {
-            "matchId": "legacy-0030",
-            "round": 3,
+            "matchId": "ref-2026-10-26-XZD-BQB",
+            "round": 4,
             "teamId": "BQB",
             "extra": false,
             "extraSince": null,
@@ -4374,7 +4374,7 @@
     ],
     "points": 4,
     "refFeeBalance": 70,
-    "rosterVersion": 12,
+    "rosterVersion": 13,
     "wins": 1,
     "formerPlayers": [],
     "transferRound": 8,
@@ -5816,13 +5816,13 @@
         "docId": "2611067",
         "goals": 0,
         "id": "5",
-        "isEligible": false,
+        "isEligible": true,
         "name": "宋子浩",
         "number": "5",
         "redCards": 0,
         "yellowCards": 0,
         "playerKey": "ffe5307f49b9e6c9228a40bc",
-        "cardBan": true,
+        "cardBan": false,
         "banConflicts": [],
         "teamHistory": [
           "DPG"
@@ -5839,11 +5839,19 @@
         "moves": [],
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "cardSources": [
-          "legacy-0010"
-        ],
-        "cardRemaining": 1,
-        "servedBans": []
+        "cardSources": [],
+        "cardRemaining": 0,
+        "servedBans": [
+          {
+            "matchId": "legacy-0023",
+            "round": 6,
+            "teamId": "DPG",
+            "extra": false,
+            "extraSince": null,
+            "card": true,
+            "cardMatch": "legacy-0010"
+          }
+        ]
       },
       {
         "docId": "2601009",
@@ -6065,7 +6073,7 @@
     ],
     "points": 16,
     "refFeeBalance": 30,
-    "rosterVersion": 6,
+    "rosterVersion": 7,
     "wins": 5,
     "formerPlayers": [],
     "transferRound": 8,
@@ -7537,7 +7545,7 @@
         "servedBans": [
           {
             "matchId": "ref-2026-11-11-XZD-SPR",
-            "round": 7,
+            "round": 6,
             "teamId": "XZD",
             "extra": false,
             "extraSince": null,
@@ -7983,7 +7991,7 @@
     ],
     "points": 7,
     "refFeeBalance": 75,
-    "rosterVersion": 6,
+    "rosterVersion": 7,
     "wins": 2,
     "formerPlayers": [
       {
@@ -8179,7 +8187,7 @@
         "servedBans": [
           {
             "matchId": "legacy-0022",
-            "round": 2,
+            "round": 4,
             "teamId": "PSG",
             "extra": false,
             "extraSince": null,
@@ -8313,7 +8321,7 @@
         "servedBans": [
           {
             "matchId": "legacy-0022",
-            "round": 2,
+            "round": 4,
             "teamId": "PSG",
             "extra": false,
             "extraSince": null,
@@ -8728,7 +8736,7 @@
     ],
     "points": 6,
     "refFeeBalance": -5,
-    "rosterVersion": 8,
+    "rosterVersion": 9,
     "wins": 2,
     "formerPlayers": [],
     "transferRound": 8,

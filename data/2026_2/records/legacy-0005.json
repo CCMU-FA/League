@@ -27,12 +27,14 @@
     "time": "2026-09-17T18:59+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3
+    "version": 4,
+    "round": 1
   },
   "team1Goal": 1,
   "team1Name": "宣武医院梦之队",
   "team2Goal": 0,
   "team2Name": "对什么队",
   "time": "2026-09-17T18:59+08:00",
-  "eventSchema": 2
+  "eventSchema": 2,
+  "round": 1
 }

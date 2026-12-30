@@ -584,8 +584,10 @@
     "time": "2026-11-12T09:25:14.000Z",
     "upcoming": false,
     "venue": "北",
-    "version": 2,
+    "version": 3,
     "resultKind": "normal",
-    "score": "11:1"
-  }
+    "score": "11:1",
+    "round": 2
+  },
+  "round": 2
 }

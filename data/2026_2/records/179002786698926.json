@@ -152,12 +152,12 @@
     "time": "2026-11-15T10:17:16.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 5,
+    "version": 6,
     "refFee": 40,
     "score": "0:3",
-    "round": 7,
+    "round": 2,
     "resultKind": "normal",
     "manualFee": true
   },
-  "round": 7
+  "round": 2
 }

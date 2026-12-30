@@ -92,12 +92,14 @@
     "time": "2026-10-16T17:32+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 4
   },
   "team1Goal": 0,
   "team1Name": "自定义名称138",
   "team2Goal": 6,
   "team2Name": "宣武医院梦之队",
   "time": "2026-10-16T17:32+08:00",
-  "eventSchema": 2
+  "eventSchema": 2,
+  "round": 4
 }

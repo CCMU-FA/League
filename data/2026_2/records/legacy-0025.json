@@ -1,5 +1,5 @@
 {
-  "round": 1,
+  "round": 2,
   "eventSchema": 2,
   "id": "legacy-0025",
   "time": "2026-10-28T08:00:00.000Z",
@@ -263,8 +263,8 @@
     "time": "2026-10-28T08:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 7,
-    "round": 1,
+    "version": 8,
+    "round": 2,
     "resultKind": "normal",
     "location": "",
     "notes": "",

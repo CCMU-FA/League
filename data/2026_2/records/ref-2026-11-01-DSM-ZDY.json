@@ -364,14 +364,16 @@
     "team2": "ZDY",
     "time": "2026-11-01T09:27:54.000Z",
     "upcoming": false,
-    "version": 2,
+    "version": 3,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": null,
     "score": "7:0",
+    "round": 6,
     "referee": "",
     "assistRefs": ""
-  }
+  },
+  "round": 6
 }

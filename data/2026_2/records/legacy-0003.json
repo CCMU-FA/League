@@ -60,12 +60,14 @@
     "time": "2026-09-16T19:19+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 4
+    "version": 5,
+    "round": 1
   },
   "team1Goal": 1,
   "team1Name": "首医融创队",
   "team2Goal": 2,
   "team2Name": "东单公园巡游者",
   "time": "2026-09-16T19:19+08:00",
-  "eventSchema": 2
+  "eventSchema": 2,
+  "round": 1
 }
