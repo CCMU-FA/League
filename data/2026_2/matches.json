@@ -702,10 +702,10 @@
     "time": "2026-11-19T10:27:22.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 5,
+    "version": 6,
     "resultKind": "normal",
     "score": "2:3",
-    "round": 3,
+    "round": 2,
     "refFee": null,
     "manualFee": false
   },
