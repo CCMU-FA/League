@@ -268,14 +268,18 @@
     "id": "179002786698945",
     "location": "南",
     "notes": "",
-    "referee": "",
+    "referee": "佧米力江",
     "team1": "XJ",
     "team2": "SPR",
     "time": "2026-11-04T10:00:00.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 5,
-    "refFee": 0,
-    "score": "2:1"
-  }
+    "version": 6,
+    "refFee": 40,
+    "score": "2:1",
+    "round": 6,
+    "resultKind": "normal",
+    "manualFee": false
+  },
+  "round": 6
 }
