@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 110,
-  "generatedAt": 1798643286084,
+  "revision": 111,
+  "generatedAt": 1798643422730,
   "teams": [
     {
       "id": "XZT",
@@ -752,7 +752,7 @@
     {
       "teamId": "BGT",
       "name": "里扎别克·胡斯曼",
-      "goals": 8,
+      "goals": 9,
       "redCards": 0,
       "yellowCards": 0,
       "teamHistory": [
@@ -790,8 +790,8 @@
     {
       "teamId": "BGT",
       "name": "沙木哈尔·也勒波拉提",
-      "goals": 2,
-      "redCards": 1,
+      "goals": 3,
+      "redCards": 2,
       "yellowCards": 1,
       "teamHistory": [
         "BGT"
@@ -800,8 +800,8 @@
         "BGT": {
           "games": 0,
           "seconds": 0,
-          "goals": 2,
-          "redCards": 1,
+          "goals": 3,
+          "redCards": 2,
           "yellowCards": 1
         }
       }
@@ -809,9 +809,9 @@
     {
       "teamId": "BGT",
       "name": "巴合波力",
-      "goals": 1,
+      "goals": 2,
       "redCards": 0,
-      "yellowCards": 2,
+      "yellowCards": 3,
       "teamHistory": [
         "BGT"
       ],
@@ -819,9 +819,9 @@
         "BGT": {
           "games": 0,
           "seconds": 0,
-          "goals": 1,
+          "goals": 2,
           "redCards": 0,
-          "yellowCards": 2
+          "yellowCards": 3
         }
       }
     },
@@ -982,7 +982,7 @@
       "name": "申沛文",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 1,
+      "yellowCards": 2,
       "teamHistory": [
         "BQB"
       ],
@@ -992,7 +992,7 @@
           "seconds": 0,
           "goals": 1,
           "redCards": 0,
-          "yellowCards": 1
+          "yellowCards": 2
         }
       }
     },
@@ -1018,7 +1018,7 @@
     {
       "teamId": "BQB",
       "name": "刘俊辉",
-      "goals": 5,
+      "goals": 6,
       "redCards": 0,
       "yellowCards": 1,
       "teamHistory": [
@@ -1028,7 +1028,7 @@
         "BQB": {
           "games": 0,
           "seconds": 0,
-          "goals": 5,
+          "goals": 6,
           "redCards": 0,
           "yellowCards": 1
         }
@@ -2181,16 +2181,18 @@
     },
     {
       "id": "legacy-0004",
-      "time": "2026-09-17T17:51+08:00",
+      "resultKind": "normal",
+      "time": "2026-09-17T09:51:00.000Z",
       "team1": "BGT",
       "team2": "BQB",
       "upcoming": false,
       "score": "3:1",
-      "version": 4,
+      "version": 5,
       "venue": "",
       "referee": "陈舒简",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -3315,7 +3317,7 @@
       "captain": "佧米力江·图尔迪",
       "depositBalance": 70,
       "refFeeBalance": 55,
-      "rosterVersion": 7,
+      "rosterVersion": 8,
       "rows": []
     },
     {
@@ -3381,7 +3383,7 @@
       "captain": "申沛文",
       "depositBalance": 40,
       "refFeeBalance": 70,
-      "rosterVersion": 9,
+      "rosterVersion": 10,
       "rows": []
     },
     {

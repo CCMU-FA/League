@@ -2377,7 +2377,7 @@
       },
       {
         "docId": "",
-        "goals": 8,
+        "goals": 9,
         "id": "7",
         "isEligible": true,
         "name": "里扎别克·胡斯曼",
@@ -2439,12 +2439,12 @@
       },
       {
         "docId": "",
-        "goals": 2,
+        "goals": 3,
         "id": "11",
         "isEligible": true,
         "name": "沙木哈尔·也勒波拉提",
         "number": "11",
-        "redCards": 1,
+        "redCards": 2,
         "yellowCards": 1,
         "cardBan": false,
         "playerKey": "f0abc78b96f03c1451e6d554",
@@ -2456,8 +2456,8 @@
           "BGT": {
             "games": 0,
             "seconds": 0,
-            "goals": 2,
-            "redCards": 1,
+            "goals": 3,
+            "redCards": 2,
             "yellowCards": 1
           }
         },
@@ -2480,13 +2480,13 @@
       },
       {
         "docId": "",
-        "goals": 1,
+        "goals": 2,
         "id": "10",
         "isEligible": true,
         "name": "巴合波力",
         "number": "10",
         "redCards": 0,
-        "yellowCards": 2,
+        "yellowCards": 3,
         "cardBan": false,
         "playerKey": "9767aa5d996a8770070a0a8f",
         "banConflicts": [],
@@ -2497,9 +2497,9 @@
           "BGT": {
             "games": 0,
             "seconds": 0,
-            "goals": 1,
+            "goals": 2,
             "redCards": 0,
-            "yellowCards": 2
+            "yellowCards": 3
           }
         },
         "moves": [],
@@ -2507,7 +2507,17 @@
         "seasonSeconds": 0,
         "cardSources": [],
         "cardRemaining": 0,
-        "servedBans": []
+        "servedBans": [
+          {
+            "matchId": "legacy-0027",
+            "round": 4,
+            "teamId": "BGT",
+            "extra": false,
+            "extraSince": null,
+            "card": true,
+            "cardMatch": "legacy-0014"
+          }
+        ]
       },
       {
         "docId": "",
@@ -2734,7 +2744,7 @@
         "name": "麦尔旦江·麦麦提",
         "number": "17",
         "redCards": 0,
-        "yellowCards": 1,
+        "yellowCards": 2,
         "cardBan": false,
         "playerKey": "b46b20ce5c5e0ac01d32fdd2",
         "banConflicts": [],
@@ -2747,7 +2757,7 @@
             "seconds": 0,
             "goals": 0,
             "redCards": 0,
-            "yellowCards": 1
+            "yellowCards": 2
           }
         },
         "moves": [],
@@ -2977,7 +2987,7 @@
     ],
     "points": 11,
     "refFeeBalance": 55,
-    "rosterVersion": 7,
+    "rosterVersion": 8,
     "wins": 3,
     "formerPlayers": [],
     "transferRound": 8,
@@ -3819,7 +3829,7 @@
         "name": "申沛文",
         "number": "16",
         "redCards": 0,
-        "yellowCards": 1,
+        "yellowCards": 2,
         "cardBan": false,
         "playerKey": "fe445e36ae1d727052568641",
         "banConflicts": [],
@@ -3832,7 +3842,7 @@
             "seconds": 0,
             "goals": 1,
             "redCards": 0,
-            "yellowCards": 1
+            "yellowCards": 2
           }
         },
         "moves": [],
@@ -3912,7 +3922,7 @@
         "name": "肖天时",
         "number": "6",
         "redCards": 0,
-        "yellowCards": 1,
+        "yellowCards": 2,
         "cardBan": false,
         "playerKey": "d6e8a17046136a53aa55824d",
         "banConflicts": [],
@@ -3925,7 +3935,7 @@
             "seconds": 0,
             "goals": 0,
             "redCards": 0,
-            "yellowCards": 1
+            "yellowCards": 2
           }
         },
         "moves": [],
@@ -3968,7 +3978,7 @@
       },
       {
         "docId": "2514006",
-        "goals": 5,
+        "goals": 6,
         "id": "30",
         "isEligible": true,
         "name": "刘俊辉",
@@ -3985,7 +3995,7 @@
           "BQB": {
             "games": 0,
             "seconds": 0,
-            "goals": 5,
+            "goals": 6,
             "redCards": 0,
             "yellowCards": 1
           }
@@ -4190,7 +4200,7 @@
         "isEligible": true,
         "name": "承茂森",
         "number": "15",
-        "redCards": 2,
+        "redCards": 3,
         "yellowCards": 0,
         "cardBan": false,
         "playerKey": "9a4141c89ac69dc1c1c8bdeb",
@@ -4203,7 +4213,7 @@
             "games": 0,
             "seconds": 0,
             "goals": 0,
-            "redCards": 2,
+            "redCards": 3,
             "yellowCards": 0
           }
         },
@@ -4360,7 +4370,7 @@
     ],
     "points": 4,
     "refFeeBalance": 70,
-    "rosterVersion": 9,
+    "rosterVersion": 10,
     "wins": 1,
     "formerPlayers": [],
     "transferRound": 8,
