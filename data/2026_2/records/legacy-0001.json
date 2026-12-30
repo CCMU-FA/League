@@ -77,15 +77,21 @@
     "score": "6:0",
     "team1": "ZDY",
     "team2": "AHZ",
-    "time": "2026-09-08T18:38+08:00",
+    "time": "2026-09-08T10:38:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 1,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
   },
   "team1Goal": 6,
   "team1Name": "自定义名称138",
   "team2Goal": 0,
   "team2Name": "爱好者队",
-  "time": "2026-09-08T18:38+08:00",
-  "eventSchema": 2
+  "time": "2026-09-08T10:38:00.000Z",
+  "eventSchema": 2,
+  "round": 1
 }

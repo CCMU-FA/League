@@ -8,10 +8,15 @@
     "score": "6:0",
     "team1": "ZDY",
     "team2": "AHZ",
-    "time": "2026-09-08T18:38+08:00",
+    "time": "2026-09-08T10:38:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 1,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
   },
   {
     "assistRefs": "",

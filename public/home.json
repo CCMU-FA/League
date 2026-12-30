@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 71,
-  "generatedAt": 1798562587177,
+  "revision": 72,
+  "generatedAt": 1798615604906,
   "teams": [
     {
       "id": "XZT",
@@ -780,16 +780,19 @@
   "matches": [
     {
       "id": "legacy-0001",
-      "time": "2026-09-08T18:38+08:00",
+      "time": "2026-09-08T10:38:00.000Z",
       "team1": "ZDY",
       "team2": "AHZ",
       "upcoming": false,
       "score": "6:0",
-      "version": 2,
+      "version": 3,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "赵立强",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1760,7 +1763,7 @@
       "captain": "张家齐",
       "depositBalance": 70,
       "refFeeBalance": 60,
-      "rosterVersion": 6,
+      "rosterVersion": 7,
       "rows": []
     },
     {
@@ -1768,7 +1771,7 @@
       "captain": "周子易",
       "depositBalance": 100,
       "refFeeBalance": -55,
-      "rosterVersion": 9,
+      "rosterVersion": 10,
       "rows": []
     },
     {
@@ -1776,7 +1779,7 @@
       "captain": "冯允秋",
       "depositBalance": 100,
       "refFeeBalance": 85,
-      "rosterVersion": 3,
+      "rosterVersion": 4,
       "rows": []
     },
     {
@@ -1784,7 +1787,7 @@
       "captain": "佧米力江·图尔迪",
       "depositBalance": 70,
       "refFeeBalance": 25,
-      "rosterVersion": 3,
+      "rosterVersion": 4,
       "rows": []
     },
     {
@@ -1792,7 +1795,7 @@
       "captain": "何嘉泽",
       "depositBalance": 100,
       "refFeeBalance": 25,
-      "rosterVersion": 3,
+      "rosterVersion": 4,
       "rows": [
         [
           "30",
@@ -1829,7 +1832,7 @@
       "captain": "申沛文",
       "depositBalance": 40,
       "refFeeBalance": 70,
-      "rosterVersion": 5,
+      "rosterVersion": 6,
       "rows": []
     },
     {
@@ -1837,7 +1840,7 @@
       "captain": "闫舒睿",
       "depositBalance": 100,
       "refFeeBalance": 110,
-      "rosterVersion": 2,
+      "rosterVersion": 3,
       "rows": [
         [
           "44",
@@ -1860,7 +1863,7 @@
       "captain": "彭志刚",
       "depositBalance": 70,
       "refFeeBalance": 90,
-      "rosterVersion": 1,
+      "rosterVersion": 2,
       "rows": []
     },
     {
@@ -1868,7 +1871,7 @@
       "captain": "郭沈亮",
       "depositBalance": 100,
       "refFeeBalance": 30,
-      "rosterVersion": 2,
+      "rosterVersion": 3,
       "rows": [
         [
           "6",
@@ -1919,7 +1922,7 @@
       "captain": "杨轹文",
       "depositBalance": 100,
       "refFeeBalance": 90,
-      "rosterVersion": 4,
+      "rosterVersion": 5,
       "rows": []
     },
     {
@@ -1927,7 +1930,7 @@
       "captain": "殷浩源",
       "depositBalance": 100,
       "refFeeBalance": 30,
-      "rosterVersion": 3,
+      "rosterVersion": 4,
       "rows": [
         [
           "39",
@@ -1950,7 +1953,7 @@
       "captain": "宋有光",
       "depositBalance": 100,
       "refFeeBalance": -20,
-      "rosterVersion": 2,
+      "rosterVersion": 3,
       "rows": []
     },
     {
@@ -1958,7 +1961,7 @@
       "captain": "NIMA",
       "depositBalance": 70,
       "refFeeBalance": -40,
-      "rosterVersion": 3,
+      "rosterVersion": 4,
       "rows": []
     },
     {
@@ -1966,7 +1969,7 @@
       "captain": "王唯一",
       "depositBalance": 100,
       "refFeeBalance": 35,
-      "rosterVersion": 3,
+      "rosterVersion": 4,
       "rows": []
     },
     {
@@ -1974,7 +1977,7 @@
       "captain": "方俣畅",
       "depositBalance": 100,
       "refFeeBalance": 50,
-      "rosterVersion": 3,
+      "rosterVersion": 4,
       "rows": [
         [
           "19",
@@ -2039,7 +2042,7 @@
       "captain": "徐梓航",
       "depositBalance": 100,
       "refFeeBalance": -10,
-      "rosterVersion": 1,
+      "rosterVersion": 2,
       "rows": []
     }
   ],
