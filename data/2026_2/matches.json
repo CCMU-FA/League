@@ -666,7 +666,7 @@
     "time": "2026-11-20T09:28:35.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 17,
+    "version": 18,
     "timeHistory": [
       {
         "teamId": "QX",
@@ -678,7 +678,7 @@
     ],
     "resultKind": "normal",
     "score": "2:1",
-    "round": 5,
+    "round": 4,
     "refFee": null,
     "manualFee": false
   },

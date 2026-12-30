@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 144,
-  "generatedAt": 1798644870961,
+  "revision": 145,
+  "generatedAt": 1798644900981,
   "teams": [
     {
       "id": "XZT",
@@ -2824,14 +2824,14 @@
     },
     {
       "id": "179002786698917",
-      "round": 5,
+      "round": 4,
       "resultKind": "normal",
       "time": "2026-11-20T09:28:35.000Z",
       "team1": "XZT",
       "team2": "QX",
       "upcoming": false,
       "score": "2:1",
-      "version": 17,
+      "version": 18,
       "location": "",
       "venue": "",
       "notes": "",
