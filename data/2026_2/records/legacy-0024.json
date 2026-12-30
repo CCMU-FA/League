@@ -88,15 +88,53 @@
     "score": "4:0",
     "team1": "XJ",
     "team2": "XZT",
-    "time": "2026-10-26T18:00+08:00",
+    "time": "2026-10-26T10:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "personFacts": [
+      {
+        "63ddb5f7b12f57912fa6ed3a": {
+          "goals": 1,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        "3e490ac5ab7549080abfb6e9": {
+          "goals": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "a2fb5d752e01bd2eac73e986": {
+          "goals": 1,
+          "yellowCards": 1,
+          "redCards": 0
+        },
+        "34beb3c2342afd9aa2e993dd": {
+          "goals": 1,
+          "yellowCards": 0,
+          "redCards": 0
+        },
+        "10388178668f6054356c45cb": {
+          "goals": 1,
+          "yellowCards": 0,
+          "redCards": 0
+        }
+      },
+      {
+        "ad99b04dd9be2c726d56cddf": {
+          "goals": 0,
+          "yellowCards": 1,
+          "redCards": 0
+        }
+      }
+    ],
+    "location": "",
+    "notes": ""
   },
   "team1Goal": 4,
   "team1Name": "足球小酱",
   "team2Goal": 0,
   "team2Name": "选择题对对队",
-  "time": "2026-10-26T18:00+08:00",
+  "time": "2026-10-26T10:00:00.000Z",
   "eventSchema": 2
 }

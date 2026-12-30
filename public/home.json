@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 75,
-  "generatedAt": 1798615758642,
+  "revision": 76,
+  "generatedAt": 1798615798629,
   "teams": [
     {
       "id": "XZT",
@@ -1133,13 +1133,15 @@
     },
     {
       "id": "legacy-0024",
-      "time": "2026-10-26T18:00+08:00",
+      "time": "2026-10-26T10:00:00.000Z",
       "team1": "XJ",
       "team2": "XZT",
       "upcoming": false,
       "score": "4:0",
-      "version": 2,
+      "version": 3,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "刘俊辉",
       "assistRefs": "",
       "refFee": 30,
