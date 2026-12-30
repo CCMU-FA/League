@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 130,
-  "generatedAt": 1798644429044,
+  "revision": 131,
+  "generatedAt": 1798644478204,
   "teams": [
     {
       "id": "XZT",
@@ -2814,14 +2814,14 @@
     },
     {
       "id": "179002786698947",
-      "round": 6,
+      "round": 7,
       "resultKind": "normal",
       "time": "2026-11-08T10:28:00.000Z",
       "team1": "QX",
       "team2": "BGT",
       "upcoming": false,
       "score": "3:3",
-      "version": 4,
+      "version": 5,
       "location": "南",
       "venue": "南",
       "notes": "",
