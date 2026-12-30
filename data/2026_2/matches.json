@@ -874,18 +874,18 @@
     "team2": "XJ",
     "time": "2026-12-28T10:00:00.000Z",
     "upcoming": false,
-    "version": 7,
+    "version": 8,
     "notes": "",
     "location": "南操场",
     "venue": "南操场",
     "change": null,
-    "refFee": 50,
+    "refFee": null,
     "round": 10,
     "resultKind": "forfeit",
-    "manualFee": true,
+    "manualFee": false,
     "score": "0:3",
-    "referee": "张兴源",
-    "assistRefs": "都熠桐、王巍"
+    "referee": "",
+    "assistRefs": ""
   },
   {
     "id": "ref-2026-10-26-XZD-BQB",
