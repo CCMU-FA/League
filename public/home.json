@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 122,
-  "generatedAt": 1798644003788,
+  "revision": 123,
+  "generatedAt": 1798644033806,
   "teams": [
     {
       "id": "XZT",
@@ -3297,10 +3297,10 @@
       "team2": "QX",
       "upcoming": false,
       "score": "3:0",
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
-      "notes": "",
+      "notes": "七喜弃权",
       "referee": "",
       "assistRefs": "",
       "refFee": null,
