@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 132,
-  "generatedAt": 1798644508146,
+  "revision": 133,
+  "generatedAt": 1798644543224,
   "teams": [
     {
       "id": "XZT",
@@ -2733,18 +2733,21 @@
     },
     {
       "id": "179002786698946",
+      "round": 8,
       "resultKind": "normal",
       "time": "2026-11-27T09:30:17.000Z",
       "team1": "XZT",
       "team2": "PSG",
       "upcoming": false,
       "score": "3:0",
-      "version": 2,
+      "version": 3,
       "location": "北",
       "venue": "北",
       "notes": "PASARGAD 违规上人，判选择题对对队 3:0 胜。保留现场事件和牌，现场入球不计射手榜。",
       "referee": "",
       "assistRefs": "",
+      "refFee": null,
+      "manualFee": false,
       "change": null,
       "timeHistory": []
     },

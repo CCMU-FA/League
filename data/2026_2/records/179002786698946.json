@@ -400,8 +400,12 @@
     "time": "2026-11-27T09:30:17.000Z",
     "upcoming": false,
     "venue": "北",
-    "version": 2,
+    "version": 3,
     "resultKind": "normal",
-    "score": "3:0"
-  }
+    "score": "3:0",
+    "round": 8,
+    "refFee": null,
+    "manualFee": false
+  },
+  "round": 8
 }
