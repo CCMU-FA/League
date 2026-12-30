@@ -60,9 +60,12 @@
     "time": "2026-09-17T09:51:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 5,
+    "version": 6,
     "manualFee": true,
-    "resultKind": "normal"
+    "resultKind": "normal",
+    "round": 1,
+    "location": "",
+    "notes": ""
   },
   {
     "assistRefs": "",

@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 111,
-  "generatedAt": 1798643422730,
+  "revision": 112,
+  "generatedAt": 1798643533132,
   "teams": [
     {
       "id": "XZT",
@@ -2181,14 +2181,17 @@
     },
     {
       "id": "legacy-0004",
+      "round": 1,
       "resultKind": "normal",
       "time": "2026-09-17T09:51:00.000Z",
       "team1": "BGT",
       "team2": "BQB",
       "upcoming": false,
       "score": "3:1",
-      "version": 5,
+      "version": 6,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "陈舒简",
       "assistRefs": "",
       "refFee": 40,
