@@ -512,10 +512,10 @@
     "time": "2026-11-09T09:18:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 5,
+    "version": 6,
     "manualFee": true,
     "resultKind": "normal",
-    "round": 7,
+    "round": 5,
     "location": "",
     "notes": ""
   },
@@ -586,20 +586,6 @@
     "round": 8,
     "refFee": null,
     "manualFee": false
-  },
-  {
-    "assistRefs": "",
-    "change": null,
-    "id": "179002786698948",
-    "location": "南",
-    "notes": "",
-    "referee": "",
-    "team1": "BX",
-    "team2": "DSM",
-    "time": "2026-11-06T18:00+08:00",
-    "upcoming": true,
-    "venue": "南",
-    "version": 1
   },
   {
     "assistRefs": "",
