@@ -366,15 +366,20 @@
     "assistRefs": "",
     "change": null,
     "id": "legacy-0025",
-    "refFee": 150,
+    "refFee": 40,
     "referee": "佧米力江",
     "score": "1:2",
     "team1": "PSG",
     "team2": "SPR",
-    "time": "2026-10-28T16:00+08:00",
+    "time": "2026-10-28T08:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 2,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
   },
   {
     "assistRefs": "",

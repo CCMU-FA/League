@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 97,
-  "generatedAt": 1798641789573,
+  "revision": 98,
+  "generatedAt": 1798642108732,
   "teams": [
     {
       "id": "XZT",
@@ -1262,16 +1262,19 @@
     },
     {
       "id": "legacy-0025",
-      "time": "2026-10-28T16:00+08:00",
+      "time": "2026-10-28T08:00:00.000Z",
       "team1": "PSG",
       "team2": "SPR",
       "upcoming": false,
       "score": "1:2",
-      "version": 2,
+      "version": 3,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "佧米力江",
       "assistRefs": "",
-      "refFee": 150,
+      "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -2251,7 +2254,7 @@
       "id": "PSG",
       "captain": "NIMA",
       "depositBalance": 70,
-      "refFeeBalance": -40,
+      "refFeeBalance": 15,
       "rosterVersion": 6,
       "rows": []
     },
@@ -2259,7 +2262,7 @@
       "id": "SPR",
       "captain": "王唯一",
       "depositBalance": 100,
-      "refFeeBalance": -5,
+      "refFeeBalance": 50,
       "rosterVersion": 11,
       "rows": [
         [
