@@ -16,32 +16,7 @@
     "resultKind": "normal",
     "location": "",
     "notes": "",
-    "manualFee": true,
-    "personFacts": [
-      {
-        "8f903e397f3de76760f28e96": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "93353bea00cea40b46e9fd3e": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "a1f459625b2e6777390333ad": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "802c2558f73de790e6fb6bea": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {}
-    ]
+    "manualFee": true
   },
   {
     "assistRefs": "",
@@ -56,21 +31,6 @@
     "upcoming": false,
     "venue": "",
     "version": 3,
-    "personFacts": [
-      {},
-      {
-        "8f903e397f3de76760f28e96": {
-          "goals": 4,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "a1f459625b2e6777390333ad": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ],
     "location": "",
     "notes": ""
   },
@@ -86,28 +46,7 @@
     "time": "2026-09-16T19:19+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 4,
-    "personFacts": [
-      {
-        "d6ff9d466c708f4440740150": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "ee8017b163561dead85c5ac8": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "ffe5307f49b9e6c9228a40bc": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 4
   },
   {
     "assistRefs": "",
@@ -121,58 +60,7 @@
     "time": "2026-09-17T17:51+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 4,
-    "personFacts": [
-      {
-        "9767aa5d996a8770070a0a8f": {
-          "goals": 1,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "0a4967b9b01130eaefbc4c09": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "e83a98fffaf72c0d5333fb4e": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "b46b20ce5c5e0ac01d32fdd2": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "f0abc78b96f03c1451e6d554": {
-          "goals": 1,
-          "yellowCards": 1,
-          "redCards": 1
-        }
-      },
-      {
-        "9a4141c89ac69dc1c1c8bdeb": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 1
-        },
-        "fe445e36ae1d727052568641": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "d6e8a17046136a53aa55824d": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "5520f1e84a84c35e5a218423": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 4
   },
   {
     "assistRefs": "",
@@ -186,11 +74,7 @@
     "time": "2026-09-17T18:59+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "personFacts": [
-      {},
-      {}
-    ]
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -204,28 +88,7 @@
     "time": "2026-09-18T17:16+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "personFacts": [
-      {
-        "4ba82417eeb0c8e167da13af": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "4cd8d71402ee732ca3d0a1df": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "d38aa4b725049a22b4b30225": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -239,40 +102,7 @@
     "time": "2026-09-18T19:19+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "personFacts": [
-      {
-        "69d63da6ab79a17c22c108dd": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": null
-        },
-        "39dd10a77501504bfb6c205c": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": 1562
-        },
-        "c181caa41454b8dfddd2996e": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "719dccb57636c537725532af": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "a1f459625b2e6777390333ad": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -286,11 +116,7 @@
     "time": "2026-09-20T15:45+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {},
-      {}
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -304,22 +130,7 @@
     "time": "2026-09-20T15:46+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {
-        "69d63da6ab79a17c22c108dd": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "39dd10a77501504bfb6c205c": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {}
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -333,23 +144,7 @@
     "time": "2026-09-21T18:12+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 4,
-    "personFacts": [
-      {
-        "ffe5307f49b9e6c9228a40bc": {
-          "goals": 0,
-          "yellowCards": 2,
-          "redCards": 0
-        }
-      },
-      {
-        "65108eb26ab49b4c65fa0724": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 4
   },
   {
     "assistRefs": "",
@@ -363,28 +158,7 @@
     "time": "2026-09-21T18:16+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {
-        "f02e1ac8546bfc16d6993369": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "4af7748492570fbdaf81d503": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "b3056de1c06c37067377391d": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -399,27 +173,6 @@
     "upcoming": false,
     "venue": "",
     "version": 3,
-    "personFacts": [
-      {
-        "faba5a52124d8335ca1367f1": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "10388178668f6054356c45cb": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "0c9f6e84240b4030f17bdead": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ],
     "round": 1,
     "resultKind": "normal",
     "location": "",
@@ -438,28 +191,7 @@
     "time": "2026-09-21T18:23+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {
-        "19feaf2a89c77677341cd12d": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      },
-      {
-        "58cf7ea1faa0b8a86fedc86c": {
-          "goals": 2,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "8a667fe03353cb56896d3cc7": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 2
   },
   {
     "assistRefs": "张兴源、都熠桐",
@@ -473,58 +205,7 @@
     "time": "2026-09-22T18:17+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "personFacts": [
-      {
-        "e919d6c08a67863610f8353f": {
-          "goals": 1,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "eaa087cd133c7a80c79aab10": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "a1033603daf6fd8cc9048b6f": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "9767aa5d996a8770070a0a8f": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      },
-      {
-        "8d985f2c2199d18ff2a43360": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "b8b7e7f4cfc57bcbde7b5b46": {
-          "goals": 0,
-          "yellowCards": 2,
-          "redCards": 0
-        },
-        "57afb7cf50c6936b6006f74f": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "bf5fa185fffa3031bcb1da7d": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "a8eed5d5c5aaf12ff31e1043": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 1
-        }
-      }
-    ]
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -538,28 +219,7 @@
     "time": "2026-09-24T19:35+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {
-        "4af7748492570fbdaf81d503": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "6e7069b3c73e994ed1988aa7": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "9d27e30a876b0e4f16d1b1ef": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -573,23 +233,7 @@
     "time": "2026-10-12T17:22+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {
-        "65108eb26ab49b4c65fa0724": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "a7cfa06208a29ae58e846d1f": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -603,38 +247,7 @@
     "time": "2026-10-16T17:32+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {
-        "802c2558f73de790e6fb6bea": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      },
-      {
-        "9d32e5b826ff3c5b2ff794f2": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "65108eb26ab49b4c65fa0724": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "b40e481f71ca2908bdd2f0f4": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "68a1589834c129df09ae1af7": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -648,22 +261,7 @@
     "time": "2026-10-22T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {},
-      {
-        "a7618707d131439f934d854d": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "29ff3ac54794f62b82c66665": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -677,23 +275,7 @@
     "time": "2026-10-22T18:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {
-        "e83a98fffaf72c0d5333fb4e": {
-          "goals": 5,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "32d13ba0eb7d2699c5b216aa": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -707,32 +289,7 @@
     "time": "2026-10-23T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "personFacts": [
-      {
-        "ee5f562a118ea486054651e6": {
-          "goals": 3,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "9d27e30a876b0e4f16d1b1ef": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "5c3421466927c9d0513d1e4c": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "0aa2c41d73262636f21d8c74": {
-          "goals": 5,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {}
-    ]
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -746,43 +303,7 @@
     "time": "2026-10-23T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {
-        "a0b19417709567ad2f68bc5e": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "f2065374018fe574d1c8aa98": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "9f553b2a745496fc3d77da82": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "9a4141c89ac69dc1c1c8bdeb": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 1
-        },
-        "4a7b97945fe6894aa0edba58": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "108c18b11a7fbf7b92dd3763": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -797,37 +318,6 @@
     "upcoming": false,
     "venue": "",
     "version": 3,
-    "personFacts": [
-      {
-        "faba5a52124d8335ca1367f1": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "3e490ac5ab7549080abfb6e9": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "a2c41bbcea5ce72a48823092": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "57afb7cf50c6936b6006f74f": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "bf5fa185fffa3031bcb1da7d": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ],
     "round": 2,
     "resultKind": "normal",
     "location": "",
@@ -846,102 +336,7 @@
     "time": "2026-10-26T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "personFacts": [
-      {
-        "59ea9af23612abf52c0b52ec": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": null
-        },
-        "70b57da948ec93475c7aa54d": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": 2123
-        },
-        "79b0a4f13be7a4f379345044": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": null
-        },
-        "8c0a058f6f3a385bd7f16d9c": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0,
-          "seconds": 1369
-        },
-        "133a709c21674b3f4dc3e70f": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": null
-        },
-        "326f3635391d017f8f716eae": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": 896
-        },
-        "ee8017b163561dead85c5ac8": {
-          "goals": 3,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "f8999cc29eac435543807232": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": null
-        },
-        "8bad3fe336de061b53a3ec04": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": 2105
-        },
-        "f158272cebe6751c1d282da0": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": null
-        },
-        "b47b048844f0f5b3dbb09dda": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0,
-          "seconds": 1510
-        },
-        "5c3421466927c9d0513d1e4c": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": null
-        },
-        "0aa2c41d73262636f21d8c74": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": 1492
-        },
-        "9d27e30a876b0e4f16d1b1ef": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": null
-        },
-        "83e88a42ce154abe98b664bf": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": 502
-        }
-      }
-    ]
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -956,42 +351,6 @@
     "upcoming": false,
     "venue": "",
     "version": 3,
-    "personFacts": [
-      {
-        "63ddb5f7b12f57912fa6ed3a": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "3e490ac5ab7549080abfb6e9": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "a2fb5d752e01bd2eac73e986": {
-          "goals": 1,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "34beb3c2342afd9aa2e993dd": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "10388178668f6054356c45cb": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "ad99b04dd9be2c726d56cddf": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      }
-    ],
     "location": "",
     "notes": ""
   },
@@ -1007,11 +366,7 @@
     "time": "2026-10-28T16:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {},
-      {}
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -1025,17 +380,7 @@
     "time": "2026-10-28T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "personFacts": [
-      {},
-      {
-        "65108eb26ab49b4c65fa0724": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 3
   },
   {
     "assistRefs": "都熠桐",
@@ -1046,31 +391,15 @@
     "score": "2:2",
     "team1": "XJ",
     "team2": "BGT",
-    "time": "2026-10-28T18:00+08:00",
+    "time": "2026-10-28T10:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "personFacts": [
-      {
-        "a2c41bbcea5ce72a48823092": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "faba5a52124d8335ca1367f1": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      },
-      {
-        "e83a98fffaf72c0d5333fb4e": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 4,
+    "round": 4,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
   },
   {
     "assistRefs": "",
@@ -1084,11 +413,7 @@
     "time": "2026-10-29T18:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {},
-      {}
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -1102,28 +427,7 @@
     "time": "2026-11-02T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {
-        "d38aa4b725049a22b4b30225": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "99657818da0dfa014e8688a6": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "f8feeb02cd19992f35d3f1d3": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -1137,33 +441,7 @@
     "time": "2026-11-02T17:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "personFacts": [
-      {
-        "5481cabdc37b9e5d043c3194": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "8a667fe03353cb56896d3cc7": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "5520f1e84a84c35e5a218423": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "75082fa16a67080b4f6ca013": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -1177,23 +455,7 @@
     "time": "2026-11-02T18:00+08:00",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {
-        "68a1589834c129df09ae1af7": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "69d63da6ab79a17c22c108dd": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -1207,33 +469,7 @@
     "time": "",
     "upcoming": false,
     "venue": "",
-    "version": 2,
-    "personFacts": [
-      {
-        "32d13ba0eb7d2699c5b216aa": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "d38aa4b725049a22b4b30225": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      },
-      {
-        "63ddb5f7b12f57912fa6ed3a": {
-          "goals": 2,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "19110a0db4c5856b8403102d": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 2
   },
   {
     "assistRefs": "",
@@ -1247,23 +483,7 @@
     "time": "2026-11-22T09:24:03.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3,
-    "personFacts": [
-      {
-        "326f3635391d017f8f716eae": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "6e7069b3c73e994ed1988aa7": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "version": 3
   },
   {
     "assistRefs": "",
@@ -1279,43 +499,7 @@
     "venue": "南",
     "version": 5,
     "refFee": 0,
-    "score": "2:1",
-    "personFacts": [
-      {
-        "63ddb5f7b12f57912fa6ed3a": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "3e490ac5ab7549080abfb6e9": {
-          "goals": 1,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "a2c41bbcea5ce72a48823092": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      },
-      {
-        "58cf7ea1faa0b8a86fedc86c": {
-          "goals": 1,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "a01df0beabf84af645115899": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "8a667fe03353cb56896d3cc7": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      }
-    ]
+    "score": "2:1"
   },
   {
     "assistRefs": "",
@@ -1387,33 +571,7 @@
     "venue": "北",
     "version": 2,
     "refFee": null,
-    "score": "1:2",
-    "personFacts": [
-      {
-        "0aa2c41d73262636f21d8c74": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "a7618707d131439f934d854d": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "eaa9dd42424fd2dafdf73fb4": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "67ef10a022235503ad35ca2d": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 1
-        }
-      }
-    ]
+    "score": "1:2"
   },
   {
     "assistRefs": "",
@@ -1429,38 +587,7 @@
     "venue": "南",
     "version": 2,
     "refFee": null,
-    "score": "2:3",
-    "personFacts": [
-      {
-        "75082fa16a67080b4f6ca013": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "5520f1e84a84c35e5a218423": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "253debed93506383a2323512": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "bf5fa185fffa3031bcb1da7d": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "c31c10e54c01d11aa876be15": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      }
-    ]
+    "score": "2:3"
   },
   {
     "assistRefs": "",
@@ -1476,33 +603,7 @@
     "venue": "南",
     "version": 2,
     "refFee": null,
-    "score": "3:3",
-    "personFacts": [
-      {
-        "c482ca67445a83c3b0ee013f": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "a0b19417709567ad2f68bc5e": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "cc4565d023baeb607f0e7c11": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "e919d6c08a67863610f8353f": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "score": "3:3"
   },
   {
     "assistRefs": "",
@@ -1578,17 +679,7 @@
     "venue": "南",
     "version": 2,
     "refFee": null,
-    "score": "0:3",
-    "personFacts": [
-      {},
-      {
-        "cc4565d023baeb607f0e7c11": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "score": "0:3"
   },
   {
     "assistRefs": "",
@@ -1618,23 +709,7 @@
     "venue": "北",
     "version": 2,
     "refFee": null,
-    "score": "0:1",
-    "personFacts": [
-      {
-        "e1f06a0c0c1fe8b1787c296e": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      },
-      {
-        "ee8017b163561dead85c5ac8": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "score": "0:1"
   },
   {
     "assistRefs": "",
@@ -1650,33 +725,7 @@
     "venue": "南",
     "version": 2,
     "refFee": null,
-    "score": "0:3",
-    "personFacts": [
-      {
-        "f7ddb6e0953329c930cdcd6f": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 1
-        }
-      },
-      {
-        "b69e7100a1c6f4bdfa79c548": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "4a7b97945fe6894aa0edba58": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "ff6e48aa34e8c61dffea71fe": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ]
+    "score": "0:3"
   },
   {
     "id": "my178q8c-k8642q1a6xk-qb43ho1pw6q",
@@ -1706,27 +755,6 @@
     "change": null,
     "refFee": null,
     "score": "3:1",
-    "personFacts": [
-      {
-        "63ddb5f7b12f57912fa6ed3a": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "a2c41bbcea5ce72a48823092": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "a0b19417709567ad2f68bc5e": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ],
     "referee": "",
     "assistRefs": ""
   },
@@ -1743,47 +771,6 @@
     "change": null,
     "refFee": null,
     "score": "6:3",
-    "personFacts": [
-      {
-        "8d985f2c2199d18ff2a43360": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "78058057240ff74e9f3ef3e7": {
-          "goals": 3,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "fdb076ae11c9de2a2192184c": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "c31c10e54c01d11aa876be15": {
-          "goals": 0,
-          "yellowCards": 1,
-          "redCards": 0
-        },
-        "bf5fa185fffa3031bcb1da7d": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "4cd8d71402ee732ca3d0a1df": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "f2065374018fe574d1c8aa98": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ],
     "referee": "",
     "assistRefs": ""
   },
@@ -1800,21 +787,6 @@
     "change": null,
     "refFee": null,
     "score": "0:2",
-    "personFacts": [
-      {},
-      {
-        "cfea0a82d8f1f6b49f553b0b": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "8a667fe03353cb56896d3cc7": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ],
     "referee": "",
     "assistRefs": ""
   },
@@ -1831,26 +803,6 @@
     "change": null,
     "refFee": null,
     "score": "7:0",
-    "personFacts": [
-      {
-        "8f903e397f3de76760f28e96": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "a830cd7f77e376bfa2ab7659": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "a1f459625b2e6777390333ad": {
-          "goals": 4,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {}
-    ],
     "referee": "",
     "assistRefs": ""
   },
@@ -1867,37 +819,6 @@
     "change": null,
     "refFee": null,
     "score": "7:1",
-    "personFacts": [
-      {
-        "436151010dd4d0ae14888f3a": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "b3056de1c06c37067377391d": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "4af7748492570fbdaf81d503": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "6e7069b3c73e994ed1988aa7": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "8f903e397f3de76760f28e96": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ],
     "referee": "",
     "assistRefs": ""
   },
@@ -1914,16 +835,6 @@
     "change": null,
     "refFee": null,
     "score": "3:0",
-    "personFacts": [
-      {
-        "f8999cc29eac435543807232": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {}
-    ],
     "referee": "",
     "assistRefs": ""
   },
@@ -1940,22 +851,6 @@
     "change": null,
     "refFee": null,
     "score": "3:1",
-    "personFacts": [
-      {
-        "78058057240ff74e9f3ef3e7": {
-          "goals": 3,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "fe445e36ae1d727052568641": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ],
     "referee": "",
     "assistRefs": ""
   },
@@ -1987,27 +882,6 @@
     "change": null,
     "refFee": null,
     "score": "2:2",
-    "personFacts": [
-      {
-        "72afae96ef2cf7a5ff647399": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "c0a06f695261292e5868a0f4": {
-          "goals": 1,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      },
-      {
-        "5520f1e84a84c35e5a218423": {
-          "goals": 2,
-          "yellowCards": 1,
-          "redCards": 0
-        }
-      }
-    ],
     "referee": "",
     "assistRefs": ""
   },
@@ -2024,54 +898,6 @@
     "change": null,
     "refFee": null,
     "score": "13:3",
-    "personFacts": [
-      {
-        "69d63da6ab79a17c22c108dd": {
-          "goals": 4,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "719dccb57636c537725532af": {
-          "goals": 3,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "9eb7043b702095326ee3960a": {
-          "goals": 4,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "c181caa41454b8dfddd2996e": {
-          "goals": 2,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {
-        "f71e331b3cee329ea35a01df": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": null
-        },
-        "8b7b5a7a0bb29013ce1972dd": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": 2657
-        },
-        "f2b972b36aacf7b739a60f3e": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "3b9851322ddd1fc6e92b58ce": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      }
-    ],
     "referee": "",
     "assistRefs": ""
   },
@@ -2088,55 +914,6 @@
     "change": null,
     "refFee": null,
     "score": "7:0",
-    "personFacts": [
-      {
-        "6636e089005bb0a83e7dff01": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": null
-        },
-        "11e0bca3917f005c12ca3cad": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": 1425
-        },
-        "7d677c8366d8ee617f03846b": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": null
-        },
-        "b90fd9c35555dadcbb3282c4": {
-          "goals": 0,
-          "yellowCards": 0,
-          "redCards": 0,
-          "seconds": 492
-        },
-        "0c77566064e7f394d1d5e84f": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "a3646b02a4f26888442bc9cc": {
-          "goals": 4,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "4af7748492570fbdaf81d503": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        },
-        "6e7069b3c73e994ed1988aa7": {
-          "goals": 1,
-          "yellowCards": 0,
-          "redCards": 0
-        }
-      },
-      {}
-    ],
     "referee": "",
     "assistRefs": ""
   }

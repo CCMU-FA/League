@@ -1,7 +1,7 @@
 {
   "eventSchema": 2,
   "id": "legacy-0027",
-  "time": "2026-10-28T18:00+08:00",
+  "time": "2026-10-28T10:00:00.000Z",
   "eventOrder": "time",
   "team1Name": "足球小酱",
   "team1Goal": 2,
@@ -298,9 +298,15 @@
     "score": "2:2",
     "team1": "XJ",
     "team2": "BGT",
-    "time": "2026-10-28T18:00+08:00",
+    "time": "2026-10-28T10:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3
-  }
+    "version": 4,
+    "round": 4,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
+  },
+  "round": 4
 }

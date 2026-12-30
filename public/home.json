@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 76,
-  "generatedAt": 1798615798629,
+  "revision": 77,
+  "generatedAt": 1798615828673,
   "teams": [
     {
       "id": "XZT",
@@ -1180,13 +1180,15 @@
     },
     {
       "id": "legacy-0027",
-      "time": "2026-10-28T18:00+08:00",
+      "time": "2026-10-28T10:00:00.000Z",
       "team1": "XJ",
       "team2": "BGT",
       "upcoming": false,
       "score": "2:2",
-      "version": 3,
+      "version": 4,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "张兴源",
       "assistRefs": "都熠桐",
       "refFee": 150,
