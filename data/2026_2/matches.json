@@ -674,14 +674,14 @@
     "change": null,
     "id": "179002786698917",
     "location": "",
-    "notes": "1",
+    "notes": "",
     "referee": "王巍",
     "team1": "XZT",
     "team2": "QX",
     "time": "2026-11-20T09:28:35.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 14,
+    "version": 15,
     "timeHistory": [
       {
         "teamId": "QX",

@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 121,
-  "generatedAt": 1798643973849,
+  "revision": 122,
+  "generatedAt": 1798644003788,
   "teams": [
     {
       "id": "XZT",
@@ -2848,10 +2848,10 @@
       "team2": "QX",
       "upcoming": false,
       "score": "2:1",
-      "version": 14,
+      "version": 15,
       "location": "",
       "venue": "",
-      "notes": "1",
+      "notes": "",
       "referee": "王巍",
       "assistRefs": "",
       "refFee": null,
