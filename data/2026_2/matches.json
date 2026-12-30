@@ -755,10 +755,10 @@
     "time": "2026-11-15T10:17:16.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 4,
+    "version": 5,
     "refFee": 40,
     "score": "0:3",
-    "round": 6,
+    "round": 7,
     "resultKind": "normal",
     "manualFee": true
   },
