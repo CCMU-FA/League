@@ -2307,7 +2307,7 @@
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 16,
-    "goalsFor": 16,
+    "goalsFor": 19,
     "id": "BGT",
     "level": "甲级",
     "losses": 3,
@@ -2987,10 +2987,10 @@
         "servedBans": []
       }
     ],
-    "points": 14,
+    "points": 17,
     "refFeeBalance": 70,
     "rosterVersion": 10,
-    "wins": 4,
+    "wins": 5,
     "formerPlayers": [],
     "transferRound": 8,
     "beforePlayers": [
@@ -6167,11 +6167,11 @@
     "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 26,
+    "goalsAgainst": 29,
     "goalsFor": 16,
     "id": "QX",
     "level": "甲级",
-    "losses": 6,
+    "losses": 7,
     "name": "七喜",
     "players": [
       {

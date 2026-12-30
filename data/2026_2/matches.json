@@ -1091,5 +1091,24 @@
     "score": "4:1",
     "referee": "",
     "assistRefs": ""
+  },
+  {
+    "id": "myaa2voq-2gdlkzrprm5-5ficn1oedzn",
+    "resultKind": "forfeit",
+    "round": 10,
+    "team1": "BGT",
+    "team2": "QX",
+    "time": "2026-11-27T10:00:00.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "manualFee": false,
+    "score": "3:0",
+    "referee": "",
+    "assistRefs": ""
   }
 ]
