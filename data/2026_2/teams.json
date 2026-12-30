@@ -1350,13 +1350,13 @@
       },
       {
         "docId": "2311119",
-        "goals": 6,
+        "goals": 8,
         "id": "18",
         "isEligible": false,
         "name": "薛梓恒",
         "number": "18",
         "redCards": 0,
-        "yellowCards": 4,
+        "yellowCards": 5,
         "cardBan": true,
         "playerKey": "58cf7ea1faa0b8a86fedc86c",
         "banConflicts": [
@@ -1370,9 +1370,9 @@
           "SPR": {
             "games": 0,
             "seconds": 0,
-            "goals": 5,
+            "goals": 7,
             "redCards": 0,
-            "yellowCards": 4
+            "yellowCards": 5
           },
           "XJ": {
             "games": 0,
@@ -1395,7 +1395,7 @@
         "seasonGames": 0,
         "seasonSeconds": 0,
         "cardSources": [
-          "179002786698920"
+          "179002786698945"
         ],
         "cardRemaining": 1,
         "servedBans": []
@@ -1403,7 +1403,7 @@
     ],
     "points": 28,
     "refFeeBalance": -5,
-    "rosterVersion": 15,
+    "rosterVersion": 18,
     "wins": 9,
     "formerPlayers": [],
     "transferRound": 8,
@@ -6211,7 +6211,7 @@
         "name": "陈昊阳",
         "number": "1",
         "redCards": 0,
-        "yellowCards": 1,
+        "yellowCards": 2,
         "cardBan": false,
         "playerKey": "19feaf2a89c77677341cd12d",
         "banConflicts": [],
@@ -6224,7 +6224,7 @@
             "seconds": 0,
             "goals": 0,
             "redCards": 0,
-            "yellowCards": 1
+            "yellowCards": 2
           }
         },
         "moves": [],
@@ -6702,7 +6702,7 @@
     ],
     "points": 7,
     "refFeeBalance": 50,
-    "rosterVersion": 7,
+    "rosterVersion": 8,
     "wins": 2,
     "formerPlayers": [],
     "transferRound": 8,
@@ -9224,7 +9224,7 @@
       },
       {
         "docId": "2431002",
-        "goals": 9,
+        "goals": 10,
         "id": "50",
         "isEligible": true,
         "name": "施喜强",
@@ -9241,7 +9241,7 @@
           "SPR": {
             "games": 0,
             "seconds": 0,
-            "goals": 9,
+            "goals": 10,
             "redCards": 0,
             "yellowCards": 1
           }
@@ -9459,7 +9459,7 @@
     ],
     "points": 24,
     "refFeeBalance": -5,
-    "rosterVersion": 10,
+    "rosterVersion": 11,
     "wins": 8,
     "formerPlayers": [
       {
@@ -9483,19 +9483,19 @@
           "XJ"
         ],
         "seasonRed": 0,
-        "seasonYellow": 4,
+        "seasonYellow": 5,
         "games": 0,
         "seconds": 0,
-        "goals": 5,
+        "goals": 7,
         "redCards": 0,
-        "yellowCards": 4,
+        "yellowCards": 5,
         "teamStats": {
           "SPR": {
             "games": 0,
             "seconds": 0,
-            "goals": 5,
+            "goals": 7,
             "redCards": 0,
-            "yellowCards": 4
+            "yellowCards": 5
           },
           "XJ": {
             "games": 0,
@@ -9507,7 +9507,7 @@
         },
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "seasonGoals": 6
+        "seasonGoals": 8
       }
     ],
     "transferRound": 8,

@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 96,
-  "generatedAt": 1798641448956,
+  "revision": 97,
+  "generatedAt": 1798641789573,
   "teams": [
     {
       "id": "XZT",
@@ -16,8 +16,7 @@
       "goalsAgainst": 19,
       "points": 9,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "XJ",
@@ -31,8 +30,7 @@
       "goalsAgainst": 8,
       "points": 28,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "ZDY",
@@ -46,8 +44,7 @@
       "goalsAgainst": 30,
       "points": 9,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "BGT",
@@ -61,8 +58,7 @@
       "goalsAgainst": 16,
       "points": 11,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "DSM",
@@ -76,8 +72,7 @@
       "goalsAgainst": 6,
       "points": 17,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "BQB",
@@ -91,8 +86,7 @@
       "goalsAgainst": 23,
       "points": 4,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "AHZ",
@@ -106,8 +100,7 @@
       "goalsAgainst": 52,
       "points": 0,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "JGD",
@@ -121,8 +114,7 @@
       "goalsAgainst": 7,
       "points": 7,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "DPG",
@@ -136,8 +128,7 @@
       "goalsAgainst": 5,
       "points": 16,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "QX",
@@ -151,8 +142,7 @@
       "goalsAgainst": 26,
       "points": 7,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "BX",
@@ -166,8 +156,7 @@
       "goalsAgainst": 9,
       "points": 9,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "XZD",
@@ -181,56 +170,7 @@
       "goalsAgainst": 18,
       "points": 7,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": [
-        {
-          "playerKey": "d38aa4b725049a22b4b30225",
-          "name": "陈舒简",
-          "moves": [
-            {
-              "from": "XZD",
-              "to": "SPR",
-              "round": 8,
-              "number": "30",
-              "at": 1798641447022,
-              "type": "转会"
-            }
-          ],
-          "number": "10",
-          "currentTeam": "SPIRIT",
-          "rankHere": false,
-          "teamHistory": [
-            "XZD",
-            "SPR"
-          ],
-          "seasonRed": 0,
-          "seasonYellow": 1,
-          "games": 0,
-          "seconds": 0,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 1,
-          "teamStats": {
-            "XZD": {
-              "games": 0,
-              "seconds": 0,
-              "goals": 3,
-              "redCards": 0,
-              "yellowCards": 1
-            },
-            "SPR": {
-              "games": 0,
-              "seconds": 0,
-              "goals": 1,
-              "redCards": 0,
-              "yellowCards": 0
-            }
-          },
-          "seasonGames": 0,
-          "seasonSeconds": 0,
-          "seasonGoals": 4
-        }
-      ]
+      "fairPlayPoints": 100
     },
     {
       "id": "PSG",
@@ -244,8 +184,7 @@
       "goalsAgainst": 23,
       "points": 9,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "SPR",
@@ -259,56 +198,7 @@
       "goalsAgainst": 10,
       "points": 24,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": [
-        {
-          "playerKey": "58cf7ea1faa0b8a86fedc86c",
-          "name": "薛梓恒",
-          "moves": [
-            {
-              "from": "SPR",
-              "to": "XJ",
-              "round": 8,
-              "number": "18",
-              "at": 1798641447021,
-              "type": "转会"
-            }
-          ],
-          "number": "18",
-          "currentTeam": "足球小酱",
-          "rankHere": false,
-          "teamHistory": [
-            "SPR",
-            "XJ"
-          ],
-          "seasonRed": 0,
-          "seasonYellow": 4,
-          "games": 0,
-          "seconds": 0,
-          "goals": 5,
-          "redCards": 0,
-          "yellowCards": 4,
-          "teamStats": {
-            "SPR": {
-              "games": 0,
-              "seconds": 0,
-              "goals": 5,
-              "redCards": 0,
-              "yellowCards": 4
-            },
-            "XJ": {
-              "games": 0,
-              "seconds": 0,
-              "goals": 1,
-              "redCards": 0,
-              "yellowCards": 0
-            }
-          },
-          "seasonGames": 0,
-          "seasonSeconds": 0,
-          "seasonGoals": 6
-        }
-      ]
+      "fairPlayPoints": 100
     },
     {
       "id": "MDQ",
@@ -322,8 +212,7 @@
       "goalsAgainst": 18,
       "points": 6,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     },
     {
       "id": "XWM",
@@ -337,8 +226,7 @@
       "goalsAgainst": 2,
       "points": 18,
       "forfeits": 0,
-      "fairPlayPoints": 100,
-      "formerPlayers": []
+      "fairPlayPoints": 100
     }
   ],
   "scorers": [
@@ -347,1790 +235,656 @@
       "name": "张家齐",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "XZT"
-      ],
-      "teamStats": {
-        "XZT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "XZT",
       "name": "张家铭",
       "goals": 3,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XZT"
-      ],
-      "teamStats": {
-        "XZT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XZT",
       "name": "徐泽瑞",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XZT"
-      ],
-      "teamStats": {
-        "XZT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XZT",
       "name": "都熠桐 ",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XZT"
-      ],
-      "teamStats": {
-        "XZT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XZT",
       "name": "任倬君",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XZT"
-      ],
-      "teamStats": {
-        "XZT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XJ",
       "name": "周子意",
       "goals": 3,
       "redCards": 0,
-      "yellowCards": 2,
-      "teamHistory": [
-        "XJ"
-      ],
-      "teamStats": {
-        "XJ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 2
-        }
-      }
+      "yellowCards": 2
     },
     {
       "teamId": "XJ",
       "name": "杜天雨",
       "goals": 4,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "XJ"
-      ],
-      "teamStats": {
-        "XJ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 4,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "XJ",
       "name": "赵立强",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XJ"
-      ],
-      "teamStats": {
-        "XJ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XJ",
       "name": "侬佳昊",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XJ"
-      ],
-      "teamStats": {
-        "XJ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XJ",
       "name": "张历延",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XJ"
-      ],
-      "teamStats": {
-        "XJ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XJ",
       "name": "苏绍轩",
       "goals": 7,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "XJ"
-      ],
-      "teamStats": {
-        "XJ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 7,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "XJ",
       "name": "周湛钊",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XJ"
-      ],
-      "teamStats": {
-        "XJ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XJ",
       "name": "彭伟宸",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "XJ"
-      ],
-      "teamStats": {
-        "XJ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "XJ",
       "name": "孙铭远",
       "goals": 6,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "XJ"
-      ],
-      "teamStats": {
-        "XJ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 6,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "XJ",
       "name": "薛梓恒",
-      "goals": 6,
+      "goals": 8,
       "redCards": 0,
-      "yellowCards": 4,
-      "teamHistory": [
-        "SPR",
-        "XJ"
-      ],
-      "teamStats": {
-        "SPR": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 5,
-          "redCards": 0,
-          "yellowCards": 4
-        },
-        "XJ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 5
     },
     {
       "teamId": "ZDY",
       "name": "冯允秋",
       "goals": 9,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "ZDY"
-      ],
-      "teamStats": {
-        "ZDY": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 9,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "ZDY",
       "name": "陈信",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "ZDY"
-      ],
-      "teamStats": {
-        "ZDY": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "ZDY",
       "name": "李汇楠",
       "goals": 8,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "ZDY"
-      ],
-      "teamStats": {
-        "ZDY": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 8,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "ZDY",
       "name": "林鑫波",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "ZDY"
-      ],
-      "teamStats": {
-        "ZDY": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "ZDY",
       "name": "孙睿辰",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "ZDY"
-      ],
-      "teamStats": {
-        "ZDY": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BGT",
       "name": "孙仁鸿",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BGT"
-      ],
-      "teamStats": {
-        "BGT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BGT",
       "name": "里扎别克·胡斯曼",
       "goals": 8,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BGT"
-      ],
-      "teamStats": {
-        "BGT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 9,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BGT",
       "name": "木热地力·木塔力甫",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "BGT"
-      ],
-      "teamStats": {
-        "BGT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "BGT",
       "name": "沙木哈尔·也勒波拉提",
       "goals": 2,
       "redCards": 1,
-      "yellowCards": 1,
-      "teamHistory": [
-        "BGT"
-      ],
-      "teamStats": {
-        "BGT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 2,
-          "redCards": 1,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "BGT",
       "name": "巴合波力",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 2,
-      "teamHistory": [
-        "BGT"
-      ],
-      "teamStats": {
-        "BGT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 2
-        }
-      }
+      "yellowCards": 2
     },
     {
       "teamId": "BGT",
       "name": "乃吉米丁",
       "goals": 3,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BGT"
-      ],
-      "teamStats": {
-        "BGT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BGT",
       "name": "迪力扎提",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BGT"
-      ],
-      "teamStats": {
-        "BGT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DSM",
       "name": "何嘉泽",
       "goals": 4,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DSM"
-      ],
-      "teamStats": {
-        "DSM": {
-          "games": 1,
-          "seconds": 1710,
-          "goals": 4,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DSM",
       "name": "程星策",
       "goals": 6,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DSM"
-      ],
-      "teamStats": {
-        "DSM": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 6,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DSM",
       "name": "齐彦霖",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DSM"
-      ],
-      "teamStats": {
-        "DSM": {
-          "games": 1,
-          "seconds": 1810,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DSM",
       "name": "徐浩予",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DSM"
-      ],
-      "teamStats": {
-        "DSM": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DSM",
       "name": "林悦泽",
       "goals": 4,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DSM"
-      ],
-      "teamStats": {
-        "DSM": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 4,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DSM",
       "name": "马浩宇",
       "goals": 3,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DSM"
-      ],
-      "teamStats": {
-        "DSM": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BQB",
       "name": "申沛文",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "BQB"
-      ],
-      "teamStats": {
-        "BQB": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "BQB",
       "name": "王昊辰",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BQB"
-      ],
-      "teamStats": {
-        "BQB": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BQB",
       "name": "刘俊辉",
       "goals": 5,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "BQB"
-      ],
-      "teamStats": {
-        "BQB": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 5,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "BQB",
       "name": "逄证皓",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "BQB"
-      ],
-      "teamStats": {
-        "BQB": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "BQB",
       "name": "刘俊程",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BQB"
-      ],
-      "teamStats": {
-        "BQB": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BQB",
       "name": "曹子元",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BQB"
-      ],
-      "teamStats": {
-        "BQB": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BQB",
       "name": "汤硕",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BQB"
-      ],
-      "teamStats": {
-        "BQB": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "AHZ",
       "name": "闫舒睿",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "AHZ"
-      ],
-      "teamStats": {
-        "AHZ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "AHZ",
       "name": "覃翊宸",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "AHZ"
-      ],
-      "teamStats": {
-        "AHZ": {
-          "games": 1,
-          "seconds": 2657,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "AHZ",
       "name": "毛书洋",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "AHZ"
-      ],
-      "teamStats": {
-        "AHZ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "AHZ",
       "name": "王铭宇",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "AHZ"
-      ],
-      "teamStats": {
-        "AHZ": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "JGD",
       "name": "彭志刚",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "JGD"
-      ],
-      "teamStats": {
-        "JGD": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "JGD",
       "name": "韩洋",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "JGD"
-      ],
-      "teamStats": {
-        "JGD": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "JGD",
       "name": "田野",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "JGD"
-      ],
-      "teamStats": {
-        "JGD": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "JGD",
       "name": "高利旺",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "JGD"
-      ],
-      "teamStats": {
-        "JGD": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "JGD",
       "name": "胡子净",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "JGD"
-      ],
-      "teamStats": {
-        "JGD": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "JGD",
       "name": "毕京东",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "JGD"
-      ],
-      "teamStats": {
-        "JGD": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DPG",
       "name": "郭沈亮",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DPG"
-      ],
-      "teamStats": {
-        "DPG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DPG",
       "name": "吴梓睿",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DPG"
-      ],
-      "teamStats": {
-        "DPG": {
-          "games": 1,
-          "seconds": null,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DPG",
       "name": "吴昱宸",
       "goals": 11,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DPG"
-      ],
-      "teamStats": {
-        "DPG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 11,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DPG",
       "name": "赵华隆",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DPG"
-      ],
-      "teamStats": {
-        "DPG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DPG",
       "name": "郭朗",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 3,
-      "teamHistory": [
-        "DPG"
-      ],
-      "teamStats": {
-        "DPG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 3
-        }
-      }
+      "yellowCards": 3
     },
     {
       "teamId": "DPG",
       "name": "白宇彤",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "DPG"
-      ],
-      "teamStats": {
-        "DPG": {
-          "games": 1,
-          "seconds": 1369,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "DPG",
       "name": "肖钧仁",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DPG"
-      ],
-      "teamStats": {
-        "DPG": {
-          "games": 1,
-          "seconds": null,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DPG",
       "name": "陈张俍",
       "goals": 3,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DPG"
-      ],
-      "teamStats": {
-        "DPG": {
-          "games": 1,
-          "seconds": 896,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DPG",
       "name": "耿铭泽",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DPG"
-      ],
-      "teamStats": {
-        "DPG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "DPG",
       "name": "杨睿",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "DPG"
-      ],
-      "teamStats": {
-        "DPG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "QX",
       "name": "杨轹文",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "QX"
-      ],
-      "teamStats": {
-        "QX": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "QX",
       "name": "卞宇航",
       "goals": 4,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "QX"
-      ],
-      "teamStats": {
-        "QX": {
-          "games": 1,
-          "seconds": null,
-          "goals": 4,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "QX",
       "name": "廖杨阳",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "QX"
-      ],
-      "teamStats": {
-        "QX": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "QX",
       "name": "徐易行",
       "goals": 5,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "QX"
-      ],
-      "teamStats": {
-        "QX": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 5,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "QX",
       "name": "龚思豪",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "QX"
-      ],
-      "teamStats": {
-        "QX": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "QX",
       "name": "阿卜杜哈力克·吐尔逊",
       "goals": 3,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "QX"
-      ],
-      "teamStats": {
-        "QX": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BX",
       "name": "殷浩源",
       "goals": 4,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BX"
-      ],
-      "teamStats": {
-        "BX": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 4,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BX",
       "name": "胡佳涵",
       "goals": 7,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BX"
-      ],
-      "teamStats": {
-        "BX": {
-          "games": 1,
-          "seconds": null,
-          "goals": 7,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BX",
       "name": "邓奕涵",
       "goals": 4,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BX"
-      ],
-      "teamStats": {
-        "BX": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 4,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BX",
       "name": "胡志诚",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BX"
-      ],
-      "teamStats": {
-        "BX": {
-          "games": 1,
-          "seconds": 1562,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "BX",
       "name": "蒋一川",
       "goals": 3,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BX"
-      ],
-      "teamStats": {
-        "BX": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XZD",
       "name": "沈未泽",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XZD"
-      ],
-      "teamStats": {
-        "XZD": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XZD",
       "name": "王巍",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XZD"
-      ],
-      "teamStats": {
-        "XZD": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XZD",
       "name": "姚旭阳",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "XZD"
-      ],
-      "teamStats": {
-        "XZD": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "PSG",
       "name": "NASIR",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "PSG"
-      ],
-      "teamStats": {
-        "PSG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "PSG",
       "name": "MOSAVIASL",
       "goals": 6,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "PSG"
-      ],
-      "teamStats": {
-        "PSG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 6,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "PSG",
       "name": "CHIPS",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "PSG"
-      ],
-      "teamStats": {
-        "PSG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "PSG",
       "name": "KHALED",
       "goals": 3,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "PSG"
-      ],
-      "teamStats": {
-        "PSG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "PSG",
       "name": "ALI DEIRY",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "PSG"
-      ],
-      "teamStats": {
-        "PSG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "PSG",
       "name": "AHMED TETA OMAR EDRIS",
       "goals": 3,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "PSG"
-      ],
-      "teamStats": {
-        "PSG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "SPR",
       "name": "刘子齐",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "SPR"
-      ],
-      "teamStats": {
-        "SPR": {
-          "games": 1,
-          "seconds": null,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "SPR",
       "name": "王奕琛 ",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "SPR"
-      ],
-      "teamStats": {
-        "SPR": {
-          "games": 1,
-          "seconds": 1128,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "SPR",
       "name": "冯睿清 ",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "SPR"
-      ],
-      "teamStats": {
-        "SPR": {
-          "games": 1,
-          "seconds": 1128,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "SPR",
       "name": "施喜强",
-      "goals": 9,
+      "goals": 10,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "SPR"
-      ],
-      "teamStats": {
-        "SPR": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 9,
-          "redCards": 0,
-          "yellowCards": 1
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "SPR",
       "name": "刘子文 ",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "SPR"
-      ],
-      "teamStats": {
-        "SPR": {
-          "games": 1,
-          "seconds": null,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "SPR",
       "name": "陈舒简",
       "goals": 4,
       "redCards": 0,
-      "yellowCards": 1,
-      "teamHistory": [
-        "XZD",
-        "SPR"
-      ],
-      "teamStats": {
-        "XZD": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 1
-        },
-        "SPR": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 1
     },
     {
       "teamId": "MDQ",
       "name": "李圣珏",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "MDQ"
-      ],
-      "teamStats": {
-        "MDQ": {
-          "games": 1,
-          "seconds": null,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "MDQ",
       "name": "高晨洋",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "MDQ"
-      ],
-      "teamStats": {
-        "MDQ": {
-          "games": 1,
-          "seconds": null,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "MDQ",
       "name": "叶梓皓",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "MDQ"
-      ],
-      "teamStats": {
-        "MDQ": {
-          "games": 1,
-          "seconds": 1492,
-          "goals": 6,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XWM",
       "name": "毕宸睿",
       "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XWM"
-      ],
-      "teamStats": {
-        "XWM": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XWM",
       "name": "方天",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XWM"
-      ],
-      "teamStats": {
-        "XWM": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XWM",
       "name": "郑梓健",
       "goals": 5,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XWM"
-      ],
-      "teamStats": {
-        "XWM": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 5,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     },
     {
       "teamId": "XWM",
       "name": "李唯豪",
       "goals": 2,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "XWM"
-      ],
-      "teamStats": {
-        "XWM": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
+      "yellowCards": 0
     }
   ],
   "matches": [
     {
       "id": "legacy-0001",
-      "round": 1,
-      "resultKind": "normal",
       "time": "2026-09-08T10:38:00.000Z",
       "team1": "ZDY",
       "team2": "AHZ",
@@ -2301,8 +1055,6 @@
     },
     {
       "id": "legacy-0012",
-      "round": 1,
-      "resultKind": "normal",
       "time": "2026-09-21T10:18:00.000Z",
       "team1": "XJ",
       "team2": "BQB",
@@ -2321,16 +1073,19 @@
     },
     {
       "id": "legacy-0013",
-      "time": "2026-09-21T18:23+08:00",
+      "time": "2026-09-21T10:23:00.000Z",
       "team1": "QX",
       "team2": "SPR",
       "upcoming": false,
       "score": "0:4",
-      "version": 2,
+      "version": 3,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "杨恒",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -2456,8 +1211,6 @@
     },
     {
       "id": "legacy-0022",
-      "round": 2,
-      "resultKind": "normal",
       "time": "2026-10-25T03:27:00.000Z",
       "team1": "XJ",
       "team2": "PSG",
@@ -2491,8 +1244,6 @@
     },
     {
       "id": "legacy-0024",
-      "round": 3,
-      "resultKind": "normal",
       "time": "2026-10-26T10:00:00.000Z",
       "team1": "XJ",
       "team2": "XZT",
@@ -2541,8 +1292,6 @@
     },
     {
       "id": "legacy-0027",
-      "round": 4,
-      "resultKind": "normal",
       "time": "2026-10-28T10:00:00.000Z",
       "team1": "XJ",
       "team2": "BGT",
@@ -2621,8 +1370,6 @@
     },
     {
       "id": "legacy-0032",
-      "round": 7,
-      "resultKind": "normal",
       "time": "2026-11-09T09:18:00.000Z",
       "team1": "XZD",
       "team2": "XJ",
@@ -2656,8 +1403,6 @@
     },
     {
       "id": "179002786698945",
-      "round": 6,
-      "resultKind": "normal",
       "time": "2026-11-04T10:00:00.000Z",
       "team1": "XJ",
       "team2": "SPR",
@@ -2676,7 +1421,6 @@
     },
     {
       "id": "179002786698939",
-      "resultKind": "normal",
       "time": "2026-11-20T09:18:39.000Z",
       "team1": "ZDY",
       "team2": "DPG",
@@ -2693,7 +1437,6 @@
     },
     {
       "id": "179002786698946",
-      "resultKind": "normal",
       "time": "2026-11-27T09:30:17.000Z",
       "team1": "XZT",
       "team2": "PSG",
@@ -2791,7 +1534,6 @@
     },
     {
       "id": "179002786698921",
-      "resultKind": "normal",
       "time": "2026-11-12T09:25:14.000Z",
       "team1": "DPG",
       "team2": "AHZ",
@@ -2808,7 +1550,6 @@
     },
     {
       "id": "179002786698917",
-      "resultKind": "normal",
       "time": "2026-11-20T09:28:35.000Z",
       "team1": "XZT",
       "team2": "QX",
@@ -2848,7 +1589,6 @@
     },
     {
       "id": "179002786698920",
-      "resultKind": "normal",
       "time": "2026-11-19T10:27:22.000Z",
       "team1": "BGT",
       "team2": "SPR",
@@ -2882,7 +1622,6 @@
     },
     {
       "id": "179002786698928",
-      "resultKind": "normal",
       "time": "2026-12-01T09:54:09.000Z",
       "team1": "XZT",
       "team2": "SPR",
@@ -2933,7 +1672,6 @@
     },
     {
       "id": "my178q8c-k8642q1a6xk-qb43ho1pw6q",
-      "resultKind": "normal",
       "time": "2026-12-24T10:18:49.000Z",
       "team1": "SPR",
       "team2": "BGT",
@@ -2951,8 +1689,6 @@
     },
     {
       "id": "ref-2026-11-01-XJ-QX",
-      "round": 5,
-      "resultKind": "normal",
       "time": "2026-11-01T10:31:15.000Z",
       "team1": "XJ",
       "team2": "QX",
@@ -3073,8 +1809,6 @@
     },
     {
       "id": "my70p5i5-snl3wcwrp0m-1rugdl5b3f3",
-      "round": 10,
-      "resultKind": "forfeit",
       "time": "2026-12-28T10:00:00.000Z",
       "team1": "SPR",
       "team2": "XJ",
@@ -3144,8 +1878,6 @@
     },
     {
       "id": "my9tn37l-mgcto0ogrz-4ltatfc3rio",
-      "round": 9,
-      "resultKind": "forfeit",
       "time": "2026-12-17T10:00:00.000Z",
       "team1": "BGT",
       "team2": "XJ",
@@ -3164,8 +1896,6 @@
     },
     {
       "id": "my9tpy05-ymtjfqdud3n-8xpgit5dwm7",
-      "round": 8,
-      "resultKind": "normal",
       "time": "2026-12-02T09:24:00.000Z",
       "team1": "XJ",
       "team2": "QX",
@@ -3184,7 +1914,6 @@
     },
     {
       "id": "ref-2026-11-27-MDQ-DSM",
-      "resultKind": "normal",
       "time": "2026-11-27T09:25:13.000Z",
       "team1": "MDQ",
       "team2": "DSM",
@@ -3202,7 +1931,6 @@
     },
     {
       "id": "ref-2026-12-14-QX-SPR",
-      "resultKind": "normal",
       "time": "2026-12-14T10:17:48.000Z",
       "team1": "QX",
       "team2": "SPR",
@@ -3220,7 +1948,6 @@
     },
     {
       "id": "ref-2026-12-21-XZT-XZD",
-      "resultKind": "normal",
       "time": "2026-12-21T09:24:46.000Z",
       "team1": "XZT",
       "team2": "XZD",
@@ -3271,7 +1998,7 @@
       "captain": "周子易",
       "depositBalance": 100,
       "refFeeBalance": -5,
-      "rosterVersion": 15,
+      "rosterVersion": 18,
       "rows": []
     },
     {
@@ -3298,14 +2025,7 @@
       "rosterVersion": 5,
       "rows": [
         [
-          "14",
-          {
-            "games": 1,
-            "seconds": 1710
-          }
-        ],
-        [
-          "13",
+          "30",
           {
             "games": 1,
             "seconds": null
@@ -3316,6 +2036,13 @@
           {
             "games": 2,
             "seconds": 3135
+          }
+        ],
+        [
+          "18",
+          {
+            "games": 2,
+            "seconds": null
           }
         ],
         [
@@ -3333,17 +2060,17 @@
           }
         ],
         [
-          "18",
+          "13",
           {
-            "games": 2,
+            "games": 1,
             "seconds": null
           }
         ],
         [
-          "30",
+          "14",
           {
             "games": 1,
-            "seconds": null
+            "seconds": 1710
           }
         ]
       ]
@@ -3371,10 +2098,10 @@
           }
         ],
         [
-          "42",
+          "9",
           {
             "games": 1,
-            "seconds": 2657
+            "seconds": 1583
           }
         ],
         [
@@ -3385,10 +2112,10 @@
           }
         ],
         [
-          "9",
+          "42",
           {
             "games": 1,
-            "seconds": 1583
+            "seconds": 2657
           }
         ]
       ]
@@ -3409,7 +2136,7 @@
       "rosterVersion": 6,
       "rows": [
         [
-          "18",
+          "6",
           {
             "games": 1,
             "seconds": null
@@ -3420,6 +2147,13 @@
           {
             "games": 1,
             "seconds": 2123
+          }
+        ],
+        [
+          "18",
+          {
+            "games": 1,
+            "seconds": null
           }
         ],
         [
@@ -3442,13 +2176,6 @@
             "games": 1,
             "seconds": 896
           }
-        ],
-        [
-          "6",
-          {
-            "games": 1,
-            "seconds": null
-          }
         ]
       ]
     },
@@ -3457,15 +2184,8 @@
       "captain": "杨轹文",
       "depositBalance": 100,
       "refFeeBalance": 50,
-      "rosterVersion": 7,
+      "rosterVersion": 8,
       "rows": [
-        [
-          "4",
-          {
-            "games": 1,
-            "seconds": null
-          }
-        ],
         [
           "3",
           {
@@ -3474,14 +2194,21 @@
           }
         ],
         [
-          "42",
+          "14",
           {
             "games": 1,
             "seconds": 1566
           }
         ],
         [
-          "14",
+          "4",
+          {
+            "games": 1,
+            "seconds": null
+          }
+        ],
+        [
+          "42",
           {
             "games": 1,
             "seconds": 1566
@@ -3533,10 +2260,10 @@
       "captain": "王唯一",
       "depositBalance": 100,
       "refFeeBalance": -5,
-      "rosterVersion": 10,
+      "rosterVersion": 11,
       "rows": [
         [
-          "7",
+          "98",
           {
             "games": 1,
             "seconds": null
@@ -3547,6 +2274,13 @@
           {
             "games": 1,
             "seconds": 1128
+          }
+        ],
+        [
+          "7",
+          {
+            "games": 1,
+            "seconds": null
           }
         ],
         [
@@ -3564,13 +2298,6 @@
           }
         ],
         [
-          "26",
-          {
-            "games": 1,
-            "seconds": null
-          }
-        ],
-        [
           "99",
           {
             "games": 1,
@@ -3578,17 +2305,17 @@
           }
         ],
         [
+          "26",
+          {
+            "games": 1,
+            "seconds": null
+          }
+        ],
+        [
           "24",
           {
             "games": 1,
             "seconds": 2331
-          }
-        ],
-        [
-          "98",
-          {
-            "games": 1,
-            "seconds": null
           }
         ]
       ]
@@ -3600,13 +2327,6 @@
       "refFeeBalance": 50,
       "rosterVersion": 5,
       "rows": [
-        [
-          "5",
-          {
-            "games": 1,
-            "seconds": null
-          }
-        ],
         [
           "19",
           {
@@ -3622,17 +2342,17 @@
           }
         ],
         [
+          "5",
+          {
+            "games": 1,
+            "seconds": null
+          }
+        ],
+        [
           "8",
           {
             "games": 1,
             "seconds": 1510
-          }
-        ],
-        [
-          "14",
-          {
-            "games": 1,
-            "seconds": null
           }
         ],
         [
@@ -3650,10 +2370,10 @@
           }
         ],
         [
-          "18",
+          "14",
           {
             "games": 1,
-            "seconds": 1512
+            "seconds": null
           }
         ],
         [
@@ -3664,6 +2384,13 @@
           }
         ],
         [
+          "47",
+          {
+            "games": 1,
+            "seconds": null
+          }
+        ],
+        [
           "4",
           {
             "games": 1,
@@ -3671,10 +2398,17 @@
           }
         ],
         [
-          "47",
+          "24",
           {
             "games": 1,
             "seconds": null
+          }
+        ],
+        [
+          "18",
+          {
+            "games": 1,
+            "seconds": 1512
           }
         ]
       ]
@@ -3692,89 +2426,6 @@
     {
       "id": "XZT",
       "name": "选择题对对队",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "张家齐",
-          "number": "27"
-        },
-        {
-          "name": "王浩玮",
-          "number": "1"
-        },
-        {
-          "name": "张嘉辰",
-          "number": "3"
-        },
-        {
-          "name": "张家铭",
-          "number": "18"
-        },
-        {
-          "name": "Kester",
-          "number": "28"
-        },
-        {
-          "name": "王家乐",
-          "number": "11"
-        },
-        {
-          "name": "曲竞雯",
-          "number": "12"
-        },
-        {
-          "name": "谷宇",
-          "number": "22"
-        },
-        {
-          "name": "薛子耕",
-          "number": "486"
-        },
-        {
-          "name": "郭飞宇",
-          "number": "5"
-        },
-        {
-          "name": "李炳涵",
-          "number": "47"
-        },
-        {
-          "name": "徐泽瑞",
-          "number": "14"
-        },
-        {
-          "name": "潘敏聪",
-          "number": "26"
-        },
-        {
-          "name": "都熠桐 ",
-          "number": "29"
-        },
-        {
-          "name": "姬野周",
-          "number": "9"
-        },
-        {
-          "name": "任倬君",
-          "number": "17"
-        },
-        {
-          "name": "高旭阳",
-          "number": "15"
-        },
-        {
-          "name": "卢照东",
-          "number": "23"
-        },
-        {
-          "name": "张鑫",
-          "number": "25"
-        },
-        {
-          "name": "逯博文",
-          "number": "8"
-        }
-      ],
       "players": [
         {
           "name": "张家齐",
@@ -3861,85 +2512,6 @@
     {
       "id": "XJ",
       "name": "足球小酱",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "周子意",
-          "number": "29"
-        },
-        {
-          "name": "陶浩宇",
-          "number": "15"
-        },
-        {
-          "name": "杜天雨",
-          "number": "21"
-        },
-        {
-          "name": "钱正晔",
-          "number": "24"
-        },
-        {
-          "name": "赵立强",
-          "number": "6"
-        },
-        {
-          "name": "王鼎然",
-          "number": "9"
-        },
-        {
-          "name": "刘一辰",
-          "number": "8"
-        },
-        {
-          "name": "侬佳昊",
-          "number": "3"
-        },
-        {
-          "name": "张历延",
-          "number": "11"
-        },
-        {
-          "name": "王靖钧",
-          "number": "25"
-        },
-        {
-          "name": "苏绍轩",
-          "number": "17"
-        },
-        {
-          "name": "周湛钊",
-          "number": "26"
-        },
-        {
-          "name": "彭伟宸",
-          "number": "5"
-        },
-        {
-          "name": "温正奇",
-          "number": "1"
-        },
-        {
-          "name": "孙铭远",
-          "number": "10"
-        },
-        {
-          "name": "呼昱衡",
-          "number": "20"
-        },
-        {
-          "name": "殷宜展",
-          "number": "4"
-        },
-        {
-          "name": "蒋晨宇",
-          "number": "91"
-        },
-        {
-          "name": "陆辰",
-          "number": "14"
-        }
-      ],
       "players": [
         {
           "name": "周子意",
@@ -4026,93 +2598,6 @@
     {
       "id": "ZDY",
       "name": "自定义名称138",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "冯允秋",
-          "number": "47"
-        },
-        {
-          "name": "陈信",
-          "number": "19"
-        },
-        {
-          "name": "李汇楠",
-          "number": "11"
-        },
-        {
-          "name": "田关乐耕",
-          "number": "4"
-        },
-        {
-          "name": "张谦驰",
-          "number": "16"
-        },
-        {
-          "name": "朱泽瑄",
-          "number": "1"
-        },
-        {
-          "name": "王梓涵",
-          "number": "36"
-        },
-        {
-          "name": "程鸿波",
-          "number": "91"
-        },
-        {
-          "name": "王梓骁",
-          "number": "6"
-        },
-        {
-          "name": "周云恺",
-          "number": "56"
-        },
-        {
-          "name": "王尧",
-          "number": "10"
-        },
-        {
-          "name": "徐嘉枨",
-          "number": "43"
-        },
-        {
-          "name": "张嘉硕",
-          "number": "77"
-        },
-        {
-          "name": "刘子豪",
-          "number": "7"
-        },
-        {
-          "name": "刁思然",
-          "number": "78"
-        },
-        {
-          "name": "何雨祥",
-          "number": "72"
-        },
-        {
-          "name": "候英昊",
-          "number": "99"
-        },
-        {
-          "name": "林鑫波",
-          "number": "9"
-        },
-        {
-          "name": "孙睿辰",
-          "number": "8"
-        },
-        {
-          "name": "李彦霆",
-          "number": "25"
-        },
-        {
-          "name": "孙博嘉",
-          "number": "17"
-        }
-      ],
       "players": [
         {
           "name": "冯允秋",
@@ -4203,93 +2688,6 @@
     {
       "id": "BGT",
       "name": "黑山羊",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "佧米力江·图尔迪",
-          "number": "8"
-        },
-        {
-          "name": "孙仁鸿",
-          "number": "19"
-        },
-        {
-          "name": "里扎别克·胡斯曼",
-          "number": "7"
-        },
-        {
-          "name": "木热地力·木塔力甫",
-          "number": "26"
-        },
-        {
-          "name": "沙木哈尔·也勒波拉提",
-          "number": "11"
-        },
-        {
-          "name": "巴合波力",
-          "number": "10"
-        },
-        {
-          "name": "艾力亚尔·阿布来提",
-          "number": "3"
-        },
-        {
-          "name": "赵一玮",
-          "number": "2"
-        },
-        {
-          "name": "阿卜杜热合曼·艾山",
-          "number": "48"
-        },
-        {
-          "name": "阿布",
-          "number": "6"
-        },
-        {
-          "name": "乃吉米丁",
-          "number": "35"
-        },
-        {
-          "name": "玉素甫江",
-          "number": "5"
-        },
-        {
-          "name": "玉苏普江·麦麦提阿卜杜拉",
-          "number": "21"
-        },
-        {
-          "name": "麦尔旦江·麦麦提",
-          "number": "17"
-        },
-        {
-          "name": "潘梓霆",
-          "number": "25"
-        },
-        {
-          "name": "达仁拜",
-          "number": "32"
-        },
-        {
-          "name": "孙伟",
-          "number": "21"
-        },
-        {
-          "name": "邓凯文",
-          "number": "51"
-        },
-        {
-          "name": "艾合散",
-          "number": "66"
-        },
-        {
-          "name": "迪力扎提",
-          "number": "13"
-        },
-        {
-          "name": "约麦尔",
-          "number": "19"
-        }
-      ],
       "players": [
         {
           "name": "佧米力江·图尔迪",
@@ -4380,85 +2778,6 @@
     {
       "id": "DSM",
       "name": "对什么队",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "何嘉泽",
-          "number": "14"
-        },
-        {
-          "name": "程星策",
-          "number": "5"
-        },
-        {
-          "name": "李晨飞",
-          "number": "19"
-        },
-        {
-          "name": "刘鑫霖",
-          "number": "1"
-        },
-        {
-          "name": "李云洋",
-          "number": "13"
-        },
-        {
-          "name": "林梓恒",
-          "number": "6"
-        },
-        {
-          "name": "林子崑",
-          "number": "11"
-        },
-        {
-          "name": "刘海鲲",
-          "number": "7"
-        },
-        {
-          "name": "罗乐",
-          "number": "29"
-        },
-        {
-          "name": "赵梓熙",
-          "number": "2"
-        },
-        {
-          "name": "齐彦霖",
-          "number": "28"
-        },
-        {
-          "name": "任厚宇",
-          "number": "18"
-        },
-        {
-          "name": "魏子一",
-          "number": "3"
-        },
-        {
-          "name": "王昱",
-          "number": "30"
-        },
-        {
-          "name": "王之耀",
-          "number": "12"
-        },
-        {
-          "name": "徐浩予",
-          "number": "6"
-        },
-        {
-          "name": "林悦泽",
-          "number": "4"
-        },
-        {
-          "name": "冯昕航",
-          "number": "23"
-        },
-        {
-          "name": "马浩宇",
-          "number": "8"
-        }
-      ],
       "players": [
         {
           "name": "何嘉泽",
@@ -4541,77 +2860,6 @@
     {
       "id": "BQB",
       "name": "比奇堡联",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "申沛文",
-          "number": "16"
-        },
-        {
-          "name": "宋诣",
-          "number": "14"
-        },
-        {
-          "name": "王昊辰",
-          "number": "37"
-        },
-        {
-          "name": "肖天时",
-          "number": "6"
-        },
-        {
-          "name": "孙可心",
-          "number": "5"
-        },
-        {
-          "name": "刘俊辉",
-          "number": "30"
-        },
-        {
-          "name": "逄证皓",
-          "number": "18"
-        },
-        {
-          "name": "王朔菲",
-          "number": "12"
-        },
-        {
-          "name": "陈安瑞",
-          "number": "2"
-        },
-        {
-          "name": "巩正阳",
-          "number": "9"
-        },
-        {
-          "name": "刘卓逸",
-          "number": "70"
-        },
-        {
-          "name": "刘俊程",
-          "number": "7"
-        },
-        {
-          "name": "承茂森",
-          "number": "15"
-        },
-        {
-          "name": "曹子元",
-          "number": "78"
-        },
-        {
-          "name": "汤硕",
-          "number": "69"
-        },
-        {
-          "name": "邢航远",
-          "number": "28"
-        },
-        {
-          "name": "官子栋",
-          "number": "42"
-        }
-      ],
       "players": [
         {
           "name": "申沛文",
@@ -4686,49 +2934,6 @@
     {
       "id": "AHZ",
       "name": "爱好者队",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "闫舒睿",
-          "number": "5"
-        },
-        {
-          "name": "何启昊",
-          "number": "24"
-        },
-        {
-          "name": "占京",
-          "number": "33"
-        },
-        {
-          "name": "覃翊宸",
-          "number": "42"
-        },
-        {
-          "name": "毛书洋",
-          "number": "99"
-        },
-        {
-          "name": "王铭宇",
-          "number": "29"
-        },
-        {
-          "name": "王梓庆",
-          "number": "44"
-        },
-        {
-          "name": "王镜翔",
-          "number": "19"
-        },
-        {
-          "name": "徐小康",
-          "number": "88"
-        },
-        {
-          "name": "魏来",
-          "number": "9"
-        }
-      ],
       "players": [
         {
           "name": "闫舒睿",
@@ -4775,77 +2980,6 @@
     {
       "id": "JGD",
       "name": "首医融创队",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "彭志刚",
-          "number": "18"
-        },
-        {
-          "name": "焦昆",
-          "number": "5"
-        },
-        {
-          "name": "黄韦臻",
-          "number": "16"
-        },
-        {
-          "name": "韩洋",
-          "number": "7"
-        },
-        {
-          "name": "王战京",
-          "number": "2"
-        },
-        {
-          "name": "田野",
-          "number": "6"
-        },
-        {
-          "name": "李华",
-          "number": "20"
-        },
-        {
-          "name": "高利旺",
-          "number": "12"
-        },
-        {
-          "name": " 仵毅",
-          "number": "23"
-        },
-        {
-          "name": "胡子净",
-          "number": "3"
-        },
-        {
-          "name": "毕京东",
-          "number": "15"
-        },
-        {
-          "name": "马俊",
-          "number": "9"
-        },
-        {
-          "name": "高昊然",
-          "number": "11"
-        },
-        {
-          "name": "张顺利",
-          "number": "17"
-        },
-        {
-          "name": "宋宇",
-          "number": "19"
-        },
-        {
-          "name": "杨菲",
-          "number": "10"
-        },
-        {
-          "name": "司马汉",
-          "number": "8"
-        }
-      ],
       "players": [
         {
           "name": "彭志刚",
@@ -4920,81 +3054,6 @@
     {
       "id": "DPG",
       "name": "东单公园巡游者",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "郭沈亮",
-          "number": "1"
-        },
-        {
-          "name": "吴梓睿",
-          "number": "18"
-        },
-        {
-          "name": "吴昱宸",
-          "number": "79"
-        },
-        {
-          "name": "赵华隆",
-          "number": "8"
-        },
-        {
-          "name": "郭朗",
-          "number": "5"
-        },
-        {
-          "name": "季明瞻",
-          "number": "11"
-        },
-        {
-          "name": "杨帅",
-          "number": "13"
-        },
-        {
-          "name": "白宇彤",
-          "number": "66"
-        },
-        {
-          "name": "刘仁博",
-          "number": "25"
-        },
-        {
-          "name": "肖钧仁",
-          "number": "7"
-        },
-        {
-          "name": "宋子浩",
-          "number": "5"
-        },
-        {
-          "name": "陈张俍",
-          "number": "12"
-        },
-        {
-          "name": "陈颢丹",
-          "number": "6"
-        },
-        {
-          "name": "俞德安",
-          "number": "26"
-        },
-        {
-          "name": "耿铭泽",
-          "number": "77"
-        },
-        {
-          "name": "杨睿",
-          "number": "17"
-        },
-        {
-          "name": "石稣玘",
-          "number": "9"
-        },
-        {
-          "name": "曾胜涛",
-          "number": "21"
-        }
-      ],
       "players": [
         {
           "name": "郭沈亮",
@@ -5073,81 +3132,6 @@
     {
       "id": "QX",
       "name": "七喜",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "杨轹文",
-          "number": "9"
-        },
-        {
-          "name": "刘城安",
-          "number": "7"
-        },
-        {
-          "name": "陈昊阳",
-          "number": "1"
-        },
-        {
-          "name": "拜革扎提·阿利亚",
-          "number": "63"
-        },
-        {
-          "name": "杜思达",
-          "number": "33"
-        },
-        {
-          "name": "卞宇航",
-          "number": "4"
-        },
-        {
-          "name": "廖杨阳",
-          "number": "2"
-        },
-        {
-          "name": "陈宇泰",
-          "number": "19"
-        },
-        {
-          "name": "刘键轩",
-          "number": "3"
-        },
-        {
-          "name": "徐易行",
-          "number": "10"
-        },
-        {
-          "name": "盛谦",
-          "number": "11"
-        },
-        {
-          "name": "钱煜文",
-          "number": "42"
-        },
-        {
-          "name": "土登维色",
-          "number": "14"
-        },
-        {
-          "name": "张兴源",
-          "number": "6"
-        },
-        {
-          "name": "王麟森",
-          "number": "5"
-        },
-        {
-          "name": "龚思豪",
-          "number": "22"
-        },
-        {
-          "name": "阿卜杜哈力克·吐尔逊",
-          "number": "20"
-        },
-        {
-          "name": "田易霖",
-          "number": "18"
-        }
-      ],
       "players": [
         {
           "name": "杨轹文",
@@ -5226,69 +3210,6 @@
     {
       "id": "BX",
       "name": "八喜",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "殷浩源",
-          "number": "9"
-        },
-        {
-          "name": "陈星烨",
-          "number": "29"
-        },
-        {
-          "name": "胡佳涵",
-          "number": "39"
-        },
-        {
-          "name": "杜启瑞",
-          "number": "68"
-        },
-        {
-          "name": "邓奕涵",
-          "number": "77"
-        },
-        {
-          "name": "马祖飞",
-          "number": "21"
-        },
-        {
-          "name": "李睿新",
-          "number": "5"
-        },
-        {
-          "name": "金泽正",
-          "number": "7"
-        },
-        {
-          "name": "孙周",
-          "number": "66"
-        },
-        {
-          "name": "范培钧",
-          "number": "12"
-        },
-        {
-          "name": "焦钰涵",
-          "number": "99"
-        },
-        {
-          "name": "胡志诚",
-          "number": "28"
-        },
-        {
-          "name": "陈宸",
-          "number": "23"
-        },
-        {
-          "name": "蒋一川",
-          "number": "30"
-        },
-        {
-          "name": "刘子翚",
-          "number": "83"
-        }
-      ],
       "players": [
         {
           "name": "殷浩源",
@@ -5355,85 +3276,6 @@
     {
       "id": "XZD",
       "name": "海底小纵队",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "宋有光",
-          "number": "1"
-        },
-        {
-          "name": "陈舒简",
-          "number": "10"
-        },
-        {
-          "name": "王膺铮",
-          "number": "7"
-        },
-        {
-          "name": "向育杭",
-          "number": "18"
-        },
-        {
-          "name": "王健行",
-          "number": "27"
-        },
-        {
-          "name": "张元龙",
-          "number": "8"
-        },
-        {
-          "name": "张聪睿",
-          "number": "19"
-        },
-        {
-          "name": "袁立臻",
-          "number": "5"
-        },
-        {
-          "name": "唐文渊",
-          "number": "12"
-        },
-        {
-          "name": "沈未泽",
-          "number": "6"
-        },
-        {
-          "name": "冯天睿",
-          "number": "4"
-        },
-        {
-          "name": "王巍",
-          "number": "61"
-        },
-        {
-          "name": "王嘉傲",
-          "number": "91"
-        },
-        {
-          "name": "吕心泽",
-          "number": "2"
-        },
-        {
-          "name": "商子晨",
-          "number": "69"
-        },
-        {
-          "name": "李佳航",
-          "number": "17"
-        },
-        {
-          "name": "王毅涵",
-          "number": "26"
-        },
-        {
-          "name": "刘子岳",
-          "number": "66"
-        },
-        {
-          "name": "姚旭阳",
-          "number": "37"
-        }
-      ],
       "players": [
         {
           "name": "宋有光",
@@ -5512,81 +3354,6 @@
     {
       "id": "PSG",
       "name": "PASARGAD",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "NIMA",
-          "number": "10"
-        },
-        {
-          "name": "RAHIM",
-          "number": "8"
-        },
-        {
-          "name": "KHODADADI",
-          "number": "7"
-        },
-        {
-          "name": "ABBAS",
-          "number": "17"
-        },
-        {
-          "name": "AMIRALI",
-          "number": "4"
-        },
-        {
-          "name": "NASIR",
-          "number": "9"
-        },
-        {
-          "name": "MOSAVIASL",
-          "number": "11"
-        },
-        {
-          "name": "CHIPS",
-          "number": "2"
-        },
-        {
-          "name": "AMIRZAREN",
-          "number": "19"
-        },
-        {
-          "name": "MASROR",
-          "number": "3"
-        },
-        {
-          "name": "KHALED",
-          "number": "6"
-        },
-        {
-          "name": "ABDULMOUNIM",
-          "number": "30"
-        },
-        {
-          "name": "ALI DEIRY",
-          "number": "5"
-        },
-        {
-          "name": "FARAHMAND MOHAMMADALI",
-          "number": "1"
-        },
-        {
-          "name": "MOHAMMAD AIMAN",
-          "number": "12"
-        },
-        {
-          "name": "MOHAMMAD PAKDEL",
-          "number": "99"
-        },
-        {
-          "name": "AHMED TETA OMAR EDRIS",
-          "number": "21"
-        },
-        {
-          "name": "SANJAR MUSTAKOV",
-          "number": "20"
-        }
-      ],
       "players": [
         {
           "name": "NIMA",
@@ -5665,93 +3432,6 @@
     {
       "id": "SPR",
       "name": "SPIRIT",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "王唯一",
-          "number": "10"
-        },
-        {
-          "name": "李紫腾",
-          "number": "1"
-        },
-        {
-          "name": "田亚宸 ",
-          "number": "2"
-        },
-        {
-          "name": "孙睿 ",
-          "number": "6"
-        },
-        {
-          "name": "刘子齐",
-          "number": "7"
-        },
-        {
-          "name": "王奕琛 ",
-          "number": "8"
-        },
-        {
-          "name": "冯睿清 ",
-          "number": "9"
-        },
-        {
-          "name": "连逸初",
-          "number": "13"
-        },
-        {
-          "name": "孙君诺",
-          "number": "17"
-        },
-        {
-          "name": "薛梓恒",
-          "number": "18"
-        },
-        {
-          "name": "胡楼成汉",
-          "number": "19"
-        },
-        {
-          "name": "王莫扬",
-          "number": "21"
-        },
-        {
-          "name": "郭一鸣",
-          "number": "22"
-        },
-        {
-          "name": "蔡天泽",
-          "number": "23"
-        },
-        {
-          "name": "邓梓衡",
-          "number": "26"
-        },
-        {
-          "name": "施喜强",
-          "number": "50"
-        },
-        {
-          "name": "李昕宇",
-          "number": "63"
-        },
-        {
-          "name": "孙锦阳",
-          "number": "99"
-        },
-        {
-          "name": "曹旭晨",
-          "number": "24"
-        },
-        {
-          "name": "于世杰",
-          "number": "66"
-        },
-        {
-          "name": "刘子文 ",
-          "number": "98"
-        }
-      ],
       "players": [
         {
           "name": "王唯一",
@@ -5842,85 +3522,6 @@
     {
       "id": "MDQ",
       "name": "蒙的全队",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "方俣畅",
-          "number": "5"
-        },
-        {
-          "name": "李圣珏",
-          "number": "19"
-        },
-        {
-          "name": "陈俊慈",
-          "number": "11"
-        },
-        {
-          "name": "顾春晓",
-          "number": "8"
-        },
-        {
-          "name": "高晨洋",
-          "number": "14"
-        },
-        {
-          "name": "戴子航",
-          "number": "7"
-        },
-        {
-          "name": "徐君陶",
-          "number": "1"
-        },
-        {
-          "name": "马泽明",
-          "number": "91"
-        },
-        {
-          "name": "陈兆霖",
-          "number": "6"
-        },
-        {
-          "name": "张斯凡",
-          "number": "22"
-        },
-        {
-          "name": "叶梓皓",
-          "number": "3"
-        },
-        {
-          "name": "党一诺",
-          "number": "29"
-        },
-        {
-          "name": "曹益嘉",
-          "number": "18"
-        },
-        {
-          "name": "安世博",
-          "number": "17"
-        },
-        {
-          "name": "邵晨博",
-          "number": "4"
-        },
-        {
-          "name": "张佳梓",
-          "number": "47"
-        },
-        {
-          "name": "安哲远",
-          "number": "30"
-        },
-        {
-          "name": "王昶博",
-          "number": "33"
-        },
-        {
-          "name": "李寓昊",
-          "number": "12"
-        }
-      ],
       "players": [
         {
           "name": "方俣畅",
@@ -6003,81 +3604,6 @@
     {
       "id": "XWM",
       "name": "宣武医院梦之队",
-      "transferRound": 8,
-      "beforePlayers": [
-        {
-          "name": "徐梓航",
-          "number": "37"
-        },
-        {
-          "name": "陈昱蘅",
-          "number": "99"
-        },
-        {
-          "name": "路明昊",
-          "number": "11"
-        },
-        {
-          "name": "张梓尧",
-          "number": "39"
-        },
-        {
-          "name": "常超",
-          "number": "26"
-        },
-        {
-          "name": "武岳霄",
-          "number": "27"
-        },
-        {
-          "name": "毕宸睿",
-          "number": "20"
-        },
-        {
-          "name": "方天",
-          "number": "28"
-        },
-        {
-          "name": "李睿",
-          "number": "22"
-        },
-        {
-          "name": "董子民",
-          "number": "3"
-        },
-        {
-          "name": "刘宇博",
-          "number": "77"
-        },
-        {
-          "name": "郑梓健",
-          "number": "10"
-        },
-        {
-          "name": "李唯豪",
-          "number": "4"
-        },
-        {
-          "name": "彭征桡",
-          "number": "5"
-        },
-        {
-          "name": "李沛哲",
-          "number": "30"
-        },
-        {
-          "name": "孔令然",
-          "number": "9"
-        },
-        {
-          "name": "黄雨达",
-          "number": "29"
-        },
-        {
-          "name": "高佩阳",
-          "number": "6"
-        }
-      ],
       "players": [
         {
           "name": "徐梓航",

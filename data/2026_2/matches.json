@@ -188,10 +188,15 @@
     "score": "0:4",
     "team1": "QX",
     "team2": "SPR",
-    "time": "2026-09-21T18:23+08:00",
+    "time": "2026-09-21T10:23:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 1,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
   },
   {
     "assistRefs": "张兴源、都熠桐",
