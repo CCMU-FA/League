@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 150,
-  "generatedAt": 1798646390702,
+  "revision": 151,
+  "generatedAt": 1798653214206,
   "teams": [
     {
       "id": "XZT",
@@ -29,7 +29,7 @@
       "losses": 0,
       "goalsFor": 35,
       "goalsAgainst": 8,
-      "points": 28,
+      "points": 40,
       "forfeits": 0,
       "fairPlayPoints": 100,
       "formerPlayers": []
@@ -2865,7 +2865,15 @@
       "refFee": null,
       "manualFee": false,
       "change": null,
-      "timeHistory": []
+      "timeHistory": [
+        {
+          "teamId": "QX",
+          "time": "2026-12-15T10:29:00.000Z",
+          "note": "",
+          "oldTime": "",
+          "status": "已按11月20日实际完赛时间结案"
+        }
+      ]
     },
     {
       "id": "179002786698920",

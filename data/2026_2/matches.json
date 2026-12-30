@@ -692,6 +692,15 @@
     "upcoming": false,
     "venue": "",
     "version": 18,
+    "timeHistory": [
+      {
+        "teamId": "QX",
+        "time": "2026-12-15T10:29:00.000Z",
+        "note": "",
+        "oldTime": "",
+        "status": "已按11月20日实际完赛时间结案"
+      }
+    ],
     "resultKind": "normal",
     "score": "2:1",
     "round": 4,
