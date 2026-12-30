@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 136,
-  "generatedAt": 1798644675492,
+  "revision": 138,
+  "generatedAt": 1798644705392,
   "teams": [
     {
       "id": "XZT",
@@ -3011,21 +3011,21 @@
     },
     {
       "id": "ref-2026-11-01-XJ-QX",
-      "round": 5,
+      "round": 7,
       "resultKind": "normal",
       "time": "2026-11-01T10:31:15.000Z",
       "team1": "XJ",
       "team2": "QX",
       "upcoming": false,
       "score": "3:1",
-      "version": 6,
+      "version": 8,
       "location": "",
       "venue": "",
       "notes": "",
       "referee": "佧米力江",
       "assistRefs": "",
       "refFee": 40,
-      "manualFee": false,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
