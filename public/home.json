@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 87,
-  "generatedAt": 1798616151332,
+  "revision": 88,
+  "generatedAt": 1798616220120,
   "teams": [
     {
       "id": "XZT",
@@ -1761,6 +1761,23 @@
       "referee": "",
       "assistRefs": "",
       "refFee": null,
+      "change": null,
+      "timeHistory": []
+    },
+    {
+      "id": "my9tn37l-mgcto0ogrz-4ltatfc3rio",
+      "time": "2026-12-17T10:00:00.000Z",
+      "team1": "BGT",
+      "team2": "XJ",
+      "upcoming": true,
+      "version": 1,
+      "location": "",
+      "venue": "",
+      "notes": "",
+      "referee": "",
+      "assistRefs": "",
+      "refFee": null,
+      "manualFee": false,
       "change": null,
       "timeHistory": []
     }

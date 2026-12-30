@@ -934,5 +934,23 @@
     "score": "7:0",
     "referee": "",
     "assistRefs": ""
+  },
+  {
+    "id": "my9tn37l-mgcto0ogrz-4ltatfc3rio",
+    "resultKind": "forfeit",
+    "round": 9,
+    "team1": "BGT",
+    "team2": "XJ",
+    "time": "2026-12-17T10:00:00.000Z",
+    "upcoming": true,
+    "version": 1,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "manualFee": false,
+    "referee": "",
+    "assistRefs": ""
   }
 ]
