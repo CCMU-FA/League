@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 142,
-  "generatedAt": 1798644765426,
+  "revision": 143,
+  "generatedAt": 1798644841114,
   "teams": [
     {
       "id": "XZT",
@@ -2661,14 +2661,14 @@
     },
     {
       "id": "legacy-0032",
-      "round": 5,
+      "round": 3,
       "resultKind": "normal",
       "time": "2026-11-09T09:18:00.000Z",
       "team1": "XZD",
       "team2": "XJ",
       "upcoming": false,
       "score": "0:4",
-      "version": 6,
+      "version": 7,
       "location": "",
       "venue": "",
       "notes": "",
@@ -3576,7 +3576,7 @@
       "captain": "王唯一",
       "depositBalance": 100,
       "refFeeBalance": -10,
-      "rosterVersion": 16,
+      "rosterVersion": 18,
       "rows": [
         [
           "7",

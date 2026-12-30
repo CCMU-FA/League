@@ -1,5 +1,5 @@
 {
-  "round": 5,
+  "round": 3,
   "eventSchema": 2,
   "id": "legacy-0032",
   "time": "2026-11-09T09:18:00.000Z",
@@ -130,10 +130,10 @@
     "time": "2026-11-09T09:18:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 6,
+    "version": 7,
     "manualFee": true,
     "resultKind": "normal",
-    "round": 5,
+    "round": 3,
     "location": "",
     "notes": ""
   }
