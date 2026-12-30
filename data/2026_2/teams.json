@@ -1360,18 +1360,14 @@
         "docId": "2311119",
         "goals": 8,
         "id": "18",
-        "isEligible": false,
+        "isEligible": true,
         "name": "薛梓恒",
         "number": "18",
         "redCards": 0,
         "yellowCards": 5,
-        "cardBan": true,
+        "cardBan": false,
         "playerKey": "58cf7ea1faa0b8a86fedc86c",
-        "banConflicts": [
-          "179002786698920",
-          "179002786698928",
-          "my9tpy05-ymtjfqdud3n-8xpgit5dwm7"
-        ],
+        "banConflicts": [],
         "teamHistory": [
           "SPR",
           "XJ"
@@ -1404,16 +1400,24 @@
         ],
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "cardSources": [
-          "179002786698945"
-        ],
-        "cardRemaining": 1,
-        "servedBans": []
+        "cardSources": [],
+        "cardRemaining": 0,
+        "servedBans": [
+          {
+            "matchId": "ref-2026-11-11-XZD-SPR",
+            "round": 7,
+            "teamId": "SPR",
+            "extra": false,
+            "extraSince": null,
+            "card": true,
+            "cardMatch": "179002786698945"
+          }
+        ]
       }
     ],
     "points": 28,
     "refFeeBalance": -5,
-    "rosterVersion": 26,
+    "rosterVersion": 27,
     "wins": 9,
     "formerPlayers": [],
     "transferRound": 8,
@@ -7956,7 +7960,7 @@
       }
     ],
     "points": 7,
-    "refFeeBalance": 40,
+    "refFeeBalance": 20,
     "rosterVersion": 5,
     "wins": 2,
     "formerPlayers": [
@@ -9475,7 +9479,7 @@
       }
     ],
     "points": 24,
-    "refFeeBalance": 30,
+    "refFeeBalance": 10,
     "rosterVersion": 12,
     "wins": 8,
     "formerPlayers": [
