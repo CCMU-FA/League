@@ -752,12 +752,12 @@
     "time": "2026-11-15T10:17:16.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 3,
+    "version": 4,
     "refFee": 40,
     "score": "0:3",
-    "round": 7,
+    "round": 6,
     "resultKind": "normal",
-    "manualFee": false
+    "manualFee": true
   },
   {
     "assistRefs": "",

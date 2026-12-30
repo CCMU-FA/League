@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 129,
-  "generatedAt": 1798644255252,
+  "revision": 130,
+  "generatedAt": 1798644429044,
   "teams": [
     {
       "id": "XZT",
@@ -2914,21 +2914,21 @@
     },
     {
       "id": "179002786698926",
-      "round": 7,
+      "round": 6,
       "resultKind": "normal",
       "time": "2026-11-15T10:17:16.000Z",
       "team1": "XZT",
       "team2": "BGT",
       "upcoming": false,
       "score": "0:3",
-      "version": 3,
+      "version": 4,
       "location": "南",
       "venue": "南",
       "notes": "选择题违规上人，记作黑山羊3：0，射手榜记录保留",
       "referee": "赵立强",
       "assistRefs": "",
       "refFee": 40,
-      "manualFee": false,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -3348,7 +3348,7 @@
       "captain": "张家齐",
       "depositBalance": 70,
       "refFeeBalance": 20,
-      "rosterVersion": 13,
+      "rosterVersion": 14,
       "rows": []
     },
     {
