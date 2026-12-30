@@ -354,8 +354,8 @@
         "cardRemaining": 0,
         "servedBans": [
           {
-            "matchId": "179002786698928",
-            "round": 4,
+            "matchId": "179002786698926",
+            "round": 7,
             "teamId": "XZT",
             "extra": false,
             "extraSince": null,
@@ -645,8 +645,8 @@
       }
     ],
     "points": 9,
-    "refFeeBalance": 40,
-    "rosterVersion": 12,
+    "refFeeBalance": 20,
+    "rosterVersion": 13,
     "wins": 3,
     "formerPlayers": [],
     "transferRound": 8,
@@ -2988,7 +2988,7 @@
       }
     ],
     "points": 14,
-    "refFeeBalance": 90,
+    "refFeeBalance": 70,
     "rosterVersion": 10,
     "wins": 4,
     "formerPlayers": [],
