@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 108,
-  "generatedAt": 1798643226000,
+  "revision": 109,
+  "generatedAt": 1798643256068,
   "teams": [
     {
       "id": "XZT",
@@ -3170,14 +3170,14 @@
     },
     {
       "id": "my9tn37l-mgcto0ogrz-4ltatfc3rio",
-      "round": 9,
+      "round": 8,
       "resultKind": "forfeit",
       "time": "2026-12-17T10:00:00.000Z",
       "team1": "BGT",
       "team2": "XJ",
       "upcoming": false,
       "score": "0:3",
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
       "notes": "",

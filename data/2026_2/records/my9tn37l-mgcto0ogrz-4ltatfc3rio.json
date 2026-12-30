@@ -1,5 +1,5 @@
 {
-  "round": 9,
+  "round": 8,
   "eventSchema": 2,
   "id": "my9tn37l-mgcto0ogrz-4ltatfc3rio",
   "time": "2026-12-17T10:00:00.000Z",
@@ -23,12 +23,12 @@
   "summary": {
     "id": "my9tn37l-mgcto0ogrz-4ltatfc3rio",
     "resultKind": "forfeit",
-    "round": 9,
+    "round": 8,
     "team1": "BGT",
     "team2": "XJ",
     "time": "2026-12-17T10:00:00.000Z",
     "upcoming": false,
-    "version": 2,
+    "version": 3,
     "notes": "",
     "location": "",
     "venue": "",
