@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 98,
-  "generatedAt": 1798642108732,
+  "revision": 99,
+  "generatedAt": 1798642163579,
   "teams": [
     {
       "id": "XZT",
@@ -765,7 +765,7 @@
     {
       "teamId": "PSG",
       "name": "CHIPS",
-      "goals": 2,
+      "goals": 3,
       "redCards": 0,
       "yellowCards": 0
     },
@@ -814,7 +814,7 @@
     {
       "teamId": "SPR",
       "name": "施喜强",
-      "goals": 10,
+      "goals": 12,
       "redCards": 0,
       "yellowCards": 1
     },
@@ -1267,7 +1267,7 @@
       "team2": "SPR",
       "upcoming": false,
       "score": "1:2",
-      "version": 3,
+      "version": 4,
       "location": "",
       "venue": "",
       "notes": "",
@@ -2255,7 +2255,7 @@
       "captain": "NIMA",
       "depositBalance": 70,
       "refFeeBalance": 15,
-      "rosterVersion": 6,
+      "rosterVersion": 7,
       "rows": []
     },
     {
@@ -2263,7 +2263,7 @@
       "captain": "王唯一",
       "depositBalance": 100,
       "refFeeBalance": 50,
-      "rosterVersion": 11,
+      "rosterVersion": 12,
       "rows": [
         [
           "98",

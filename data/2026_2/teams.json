@@ -8335,7 +8335,7 @@
       },
       {
         "docId": "2411390",
-        "goals": 2,
+        "goals": 3,
         "id": "2",
         "isEligible": true,
         "name": "CHIPS",
@@ -8352,7 +8352,7 @@
           "PSG": {
             "games": 0,
             "seconds": 0,
-            "goals": 2,
+            "goals": 3,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -8677,7 +8677,7 @@
     ],
     "points": 9,
     "refFeeBalance": 15,
-    "rosterVersion": 6,
+    "rosterVersion": 7,
     "wins": 3,
     "formerPlayers": [],
     "transferRound": 8,
@@ -9224,7 +9224,7 @@
       },
       {
         "docId": "2431002",
-        "goals": 10,
+        "goals": 12,
         "id": "50",
         "isEligible": true,
         "name": "施喜强",
@@ -9241,7 +9241,7 @@
           "SPR": {
             "games": 0,
             "seconds": 0,
-            "goals": 10,
+            "goals": 12,
             "redCards": 0,
             "yellowCards": 1
           }
@@ -9459,7 +9459,7 @@
     ],
     "points": 24,
     "refFeeBalance": 50,
-    "rosterVersion": 11,
+    "rosterVersion": 12,
     "wins": 8,
     "formerPlayers": [
       {
