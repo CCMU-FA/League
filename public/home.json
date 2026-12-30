@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 125,
-  "generatedAt": 1798644120982,
+  "revision": 126,
+  "generatedAt": 1798644153599,
   "teams": [
     {
       "id": "XZT",
@@ -1094,7 +1094,7 @@
     {
       "teamId": "BQB",
       "name": "汤硕",
-      "goals": 1,
+      "goals": 2,
       "redCards": 0,
       "yellowCards": 0,
       "teamHistory": [
@@ -1104,7 +1104,7 @@
         "BQB": {
           "games": 0,
           "seconds": 0,
-          "goals": 1,
+          "goals": 2,
           "redCards": 0,
           "yellowCards": 0
         }
@@ -1531,7 +1531,7 @@
     {
       "teamId": "QX",
       "name": "廖杨阳",
-      "goals": 1,
+      "goals": 2,
       "redCards": 0,
       "yellowCards": 0,
       "teamHistory": [
@@ -1541,7 +1541,7 @@
         "QX": {
           "games": 0,
           "seconds": 0,
-          "goals": 1,
+          "goals": 2,
           "redCards": 0,
           "yellowCards": 0
         }
@@ -1550,7 +1550,7 @@
     {
       "teamId": "QX",
       "name": "徐易行",
-      "goals": 5,
+      "goals": 7,
       "redCards": 0,
       "yellowCards": 0,
       "teamHistory": [
@@ -1560,7 +1560,7 @@
         "QX": {
           "games": 0,
           "seconds": 0,
-          "goals": 5,
+          "goals": 7,
           "redCards": 0,
           "yellowCards": 0
         }
@@ -1588,7 +1588,7 @@
     {
       "teamId": "QX",
       "name": "阿卜杜哈力克·吐尔逊",
-      "goals": 3,
+      "goals": 4,
       "redCards": 0,
       "yellowCards": 0,
       "teamHistory": [
@@ -1598,7 +1598,7 @@
         "QX": {
           "games": 0,
           "seconds": 0,
-          "goals": 3,
+          "goals": 4,
           "redCards": 0,
           "yellowCards": 0
         }
@@ -2466,16 +2466,21 @@
     },
     {
       "id": "legacy-0021",
-      "time": "2026-10-23T17:00+08:00",
+      "round": 3,
+      "resultKind": "normal",
+      "time": "2026-10-23T09:00:00.000Z",
       "team1": "QX",
       "team2": "BQB",
       "upcoming": false,
       "score": "5:1",
-      "version": 2,
+      "version": 3,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "张家齐",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -3432,7 +3437,7 @@
       "captain": "申沛文",
       "depositBalance": 40,
       "refFeeBalance": 70,
-      "rosterVersion": 10,
+      "rosterVersion": 11,
       "rows": []
     },
     {
@@ -3536,7 +3541,7 @@
       "captain": "杨轹文",
       "depositBalance": 100,
       "refFeeBalance": -10,
-      "rosterVersion": 8,
+      "rosterVersion": 9,
       "rows": [
         [
           "4",

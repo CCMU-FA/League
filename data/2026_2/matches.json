@@ -325,10 +325,15 @@
     "score": "5:1",
     "team1": "QX",
     "team2": "BQB",
-    "time": "2026-10-23T17:00+08:00",
+    "time": "2026-10-23T09:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 3,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
   },
   {
     "assistRefs": "",

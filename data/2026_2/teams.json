@@ -4202,7 +4202,7 @@
         "isEligible": true,
         "name": "承茂森",
         "number": "15",
-        "redCards": 3,
+        "redCards": 4,
         "yellowCards": 0,
         "cardBan": false,
         "playerKey": "9a4141c89ac69dc1c1c8bdeb",
@@ -4215,7 +4215,7 @@
             "games": 0,
             "seconds": 0,
             "goals": 0,
-            "redCards": 3,
+            "redCards": 4,
             "yellowCards": 0
           }
         },
@@ -4278,7 +4278,7 @@
       },
       {
         "docId": "2501194",
-        "goals": 1,
+        "goals": 2,
         "id": "69",
         "isEligible": true,
         "name": "汤硕",
@@ -4295,7 +4295,7 @@
           "BQB": {
             "games": 0,
             "seconds": 0,
-            "goals": 1,
+            "goals": 2,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -4342,12 +4342,12 @@
         "docId": "2211128",
         "goals": 0,
         "id": "42",
-        "isEligible": true,
+        "isEligible": false,
         "name": "官子栋",
         "number": "42",
         "redCards": 0,
-        "yellowCards": 2,
-        "cardBan": false,
+        "yellowCards": 3,
+        "cardBan": true,
         "playerKey": "4a7b97945fe6894aa0edba58",
         "banConflicts": [],
         "teamHistory": [
@@ -4359,20 +4359,22 @@
             "seconds": 0,
             "goals": 0,
             "redCards": 0,
-            "yellowCards": 2
+            "yellowCards": 3
           }
         },
         "moves": [],
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "cardSources": [],
-        "cardRemaining": 0,
+        "cardSources": [
+          "179002786698937"
+        ],
+        "cardRemaining": 1,
         "servedBans": []
       }
     ],
     "points": 4,
     "refFeeBalance": 70,
-    "rosterVersion": 10,
+    "rosterVersion": 11,
     "wins": 1,
     "formerPlayers": [],
     "transferRound": 8,
@@ -6362,7 +6364,7 @@
       },
       {
         "docId": "2411149",
-        "goals": 1,
+        "goals": 2,
         "id": "2",
         "isEligible": true,
         "name": "廖杨阳",
@@ -6379,7 +6381,7 @@
           "QX": {
             "games": 0,
             "seconds": 0,
-            "goals": 1,
+            "goals": 2,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -6455,7 +6457,7 @@
       },
       {
         "docId": "2411232",
-        "goals": 5,
+        "goals": 7,
         "id": "10",
         "isEligible": true,
         "name": "徐易行",
@@ -6472,7 +6474,7 @@
           "QX": {
             "games": 0,
             "seconds": 0,
-            "goals": 5,
+            "goals": 7,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -6672,7 +6674,7 @@
       },
       {
         "docId": "2411161",
-        "goals": 3,
+        "goals": 4,
         "id": "20",
         "isEligible": true,
         "name": "阿卜杜哈力克·吐尔逊",
@@ -6689,7 +6691,7 @@
           "QX": {
             "games": 0,
             "seconds": 0,
-            "goals": 3,
+            "goals": 4,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -6735,7 +6737,7 @@
     ],
     "points": 7,
     "refFeeBalance": -10,
-    "rosterVersion": 8,
+    "rosterVersion": 9,
     "wins": 2,
     "formerPlayers": [],
     "transferRound": 8,
