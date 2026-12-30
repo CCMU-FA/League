@@ -6,22 +6,22 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 12,
-    "goalsFor": 1,
+    "goalsAgainst": 19,
+    "goalsFor": 10,
     "id": "XZT",
     "level": "甲级",
-    "losses": 4,
+    "losses": 5,
     "name": "选择题对对队",
     "players": [
       {
         "docId": "2301062",
-        "goals": 0,
+        "goals": 1,
         "id": "27",
         "isEligible": true,
         "name": "张家齐",
         "number": "27",
         "redCards": 0,
-        "yellowCards": 0,
+        "yellowCards": 1,
         "playerKey": "56658bf3e4d380839de00c64",
         "cardBan": false,
         "banConflicts": [],
@@ -32,9 +32,9 @@
           "XZT": {
             "games": 0,
             "seconds": 0,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
-            "yellowCards": 0
+            "yellowCards": 1
           }
         },
         "moves": [],
@@ -108,7 +108,7 @@
       },
       {
         "docId": "2218024",
-        "goals": 1,
+        "goals": 3,
         "id": "18",
         "isEligible": true,
         "name": "张家铭",
@@ -125,7 +125,7 @@
           "XZT": {
             "games": 0,
             "seconds": 0,
-            "goals": 1,
+            "goals": 3,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -358,7 +358,7 @@
       },
       {
         "docId": "2511108",
-        "goals": 0,
+        "goals": 1,
         "id": "14",
         "isEligible": true,
         "name": "徐泽瑞",
@@ -375,7 +375,7 @@
           "XZT": {
             "games": 0,
             "seconds": 0,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -420,7 +420,7 @@
       },
       {
         "docId": "2637006",
-        "goals": 0,
+        "goals": 1,
         "id": "29",
         "isEligible": true,
         "name": "都熠桐 ",
@@ -437,7 +437,7 @@
           "XZT": {
             "games": 0,
             "seconds": 0,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -482,7 +482,7 @@
       },
       {
         "docId": "2511107",
-        "goals": 0,
+        "goals": 1,
         "id": "17",
         "isEligible": true,
         "name": "任倬君",
@@ -499,7 +499,7 @@
           "XZT": {
             "games": 0,
             "seconds": 0,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -636,11 +636,114 @@
         "servedBans": []
       }
     ],
-    "points": 0,
+    "points": 9,
     "refFeeBalance": 60,
-    "rosterVersion": 8,
-    "wins": 0,
-    "formerPlayers": []
+    "rosterVersion": 11,
+    "wins": 3,
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "27",
+        "name": "张家齐",
+        "playerKey": "56658bf3e4d380839de00c64"
+      },
+      {
+        "number": "1",
+        "name": "王浩玮",
+        "playerKey": "8882cbc98425d4b87c5c63e1"
+      },
+      {
+        "number": "3",
+        "name": "张嘉辰",
+        "playerKey": "50a329fa1abedf529d7f4143"
+      },
+      {
+        "number": "18",
+        "name": "张家铭",
+        "playerKey": "f8feeb02cd19992f35d3f1d3"
+      },
+      {
+        "number": "28",
+        "name": "Kester",
+        "playerKey": "ad99b04dd9be2c726d56cddf"
+      },
+      {
+        "number": "11",
+        "name": "王家乐",
+        "playerKey": "ec0b1c3146010f8acc7c7412"
+      },
+      {
+        "number": "12",
+        "name": "曲竞雯",
+        "playerKey": "0f79525328b8c54d7f60229e"
+      },
+      {
+        "number": "22",
+        "name": "谷宇",
+        "playerKey": "d66d44c1117221be855bf535"
+      },
+      {
+        "number": "486",
+        "name": "薛子耕",
+        "playerKey": "1b1d933e0488148938ad4abe"
+      },
+      {
+        "number": "5",
+        "name": "郭飞宇",
+        "playerKey": "1522a57644f04e94ae6de18f"
+      },
+      {
+        "number": "47",
+        "name": "李炳涵",
+        "playerKey": "f7ddb6e0953329c930cdcd6f"
+      },
+      {
+        "number": "14",
+        "name": "徐泽瑞",
+        "playerKey": "2e1a20a084257ba6005a700a"
+      },
+      {
+        "number": "26",
+        "name": "潘敏聪",
+        "playerKey": "c11c362808e8159f6132970f"
+      },
+      {
+        "number": "29",
+        "name": "都熠桐 ",
+        "playerKey": "d9fb23d7ac42a944e5b10cf8"
+      },
+      {
+        "number": "9",
+        "name": "姬野周",
+        "playerKey": "5eea8b6d0f5a97e6aff219bd"
+      },
+      {
+        "number": "17",
+        "name": "任倬君",
+        "playerKey": "1a123ba07f0fabfe878a098c"
+      },
+      {
+        "number": "15",
+        "name": "高旭阳",
+        "playerKey": "5a9e9f3ae9b6055f53c2308f"
+      },
+      {
+        "number": "23",
+        "name": "卢照东",
+        "playerKey": "f90ac1d4f9156c38be5db6ed"
+      },
+      {
+        "number": "25",
+        "name": "张鑫",
+        "playerKey": "3979ed5582dd3ce0b2a64f8e"
+      },
+      {
+        "number": "8",
+        "name": "逯博文",
+        "playerKey": "341fd1f7a10ef7458269c8c7"
+      }
+    ]
   },
   "XJ": {
     "abbr": "XJ",
@@ -1216,7 +1319,7 @@
       },
       {
         "docId": "",
-        "goals": 1,
+        "goals": 0,
         "id": "14",
         "isEligible": true,
         "name": "陆辰",
@@ -1233,7 +1336,7 @@
           "XJ": {
             "games": 0,
             "seconds": 0,
-            "goals": 1,
+            "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -1244,13 +1347,163 @@
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
+      },
+      {
+        "docId": "2311119",
+        "goals": 6,
+        "id": "18",
+        "isEligible": false,
+        "name": "薛梓恒",
+        "number": "18",
+        "redCards": 0,
+        "yellowCards": 4,
+        "cardBan": true,
+        "playerKey": "58cf7ea1faa0b8a86fedc86c",
+        "banConflicts": [
+          "my9tpy05-ymtjfqdud3n-8xpgit5dwm7"
+        ],
+        "teamHistory": [
+          "SPR",
+          "XJ"
+        ],
+        "teamStats": {
+          "SPR": {
+            "games": 0,
+            "seconds": 0,
+            "goals": 5,
+            "redCards": 0,
+            "yellowCards": 4
+          },
+          "XJ": {
+            "games": 0,
+            "seconds": 0,
+            "goals": 1,
+            "redCards": 0,
+            "yellowCards": 0
+          }
+        },
+        "moves": [
+          {
+            "from": "SPR",
+            "to": "XJ",
+            "round": 8,
+            "number": "18",
+            "at": 1798641447021,
+            "type": "转会"
+          }
+        ],
+        "seasonGames": 0,
+        "seasonSeconds": 0,
+        "cardSources": [
+          "179002786698920"
+        ],
+        "cardRemaining": 1,
+        "servedBans": []
       }
     ],
     "points": 28,
     "refFeeBalance": -5,
-    "rosterVersion": 13,
+    "rosterVersion": 15,
     "wins": 9,
-    "formerPlayers": []
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "29",
+        "name": "周子意",
+        "playerKey": "3e490ac5ab7549080abfb6e9"
+      },
+      {
+        "number": "15",
+        "name": "陶浩宇",
+        "playerKey": "6118af97a200f2447c821332"
+      },
+      {
+        "number": "21",
+        "name": "杜天雨",
+        "playerKey": "faba5a52124d8335ca1367f1"
+      },
+      {
+        "number": "24",
+        "name": "钱正晔",
+        "playerKey": "03c9a737a2661073e39d6711"
+      },
+      {
+        "number": "6",
+        "name": "赵立强",
+        "playerKey": "10388178668f6054356c45cb"
+      },
+      {
+        "number": "9",
+        "name": "王鼎然",
+        "playerKey": "9e64a24a7f8af739af48013a"
+      },
+      {
+        "number": "8",
+        "name": "刘一辰",
+        "playerKey": "7296b1a807f8477362780871"
+      },
+      {
+        "number": "3",
+        "name": "侬佳昊",
+        "playerKey": "34beb3c2342afd9aa2e993dd"
+      },
+      {
+        "number": "11",
+        "name": "张历延",
+        "playerKey": "6c1a24ebd3fbb4adb1fdb77f"
+      },
+      {
+        "number": "25",
+        "name": "王靖钧",
+        "playerKey": "f59b1184abf138dd8208b280"
+      },
+      {
+        "number": "17",
+        "name": "苏绍轩",
+        "playerKey": "a2c41bbcea5ce72a48823092"
+      },
+      {
+        "number": "26",
+        "name": "周湛钊",
+        "playerKey": "19110a0db4c5856b8403102d"
+      },
+      {
+        "number": "5",
+        "name": "彭伟宸",
+        "playerKey": "a2fb5d752e01bd2eac73e986"
+      },
+      {
+        "number": "1",
+        "name": "温正奇",
+        "playerKey": "b703ba85333d6dc2097978e4"
+      },
+      {
+        "number": "10",
+        "name": "孙铭远",
+        "playerKey": "63ddb5f7b12f57912fa6ed3a"
+      },
+      {
+        "number": "20",
+        "name": "呼昱衡",
+        "playerKey": "3ea304c778c701cfd8229ade"
+      },
+      {
+        "number": "4",
+        "name": "殷宜展",
+        "playerKey": "d7521571fed805a82a33b336"
+      },
+      {
+        "number": "91",
+        "name": "蒋晨宇",
+        "playerKey": "291608b20a362ea1ba9f64bb"
+      },
+      {
+        "number": "14",
+        "name": "陆辰",
+        "playerKey": "c35f3b87783d187ecea91711"
+      }
+    ]
   },
   "ZDY": {
     "abbr": "ZDY",
@@ -1259,11 +1512,11 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 25,
+    "goalsAgainst": 30,
     "goalsFor": 20,
     "id": "ZDY",
     "level": "乙级",
-    "losses": 5,
+    "losses": 6,
     "name": "自定义名称138",
     "players": [
       {
@@ -1922,7 +2175,115 @@
     "refFeeBalance": 85,
     "rosterVersion": 4,
     "wins": 3,
-    "formerPlayers": []
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "47",
+        "name": "冯允秋",
+        "playerKey": "8f903e397f3de76760f28e96"
+      },
+      {
+        "number": "19",
+        "name": "陈信",
+        "playerKey": "802c2558f73de790e6fb6bea"
+      },
+      {
+        "number": "11",
+        "name": "李汇楠",
+        "playerKey": "a1f459625b2e6777390333ad"
+      },
+      {
+        "number": "4",
+        "name": "田关乐耕",
+        "playerKey": "09804535d3c4f17eb19450fc"
+      },
+      {
+        "number": "16",
+        "name": "张谦驰",
+        "playerKey": "99ce5b949fd40363f3f5f6d0"
+      },
+      {
+        "number": "1",
+        "name": "朱泽瑄",
+        "playerKey": "196ff515cd61fe46f73af791"
+      },
+      {
+        "number": "36",
+        "name": "王梓涵",
+        "playerKey": "d7f3b7f26ab097c3ac6f410d"
+      },
+      {
+        "number": "91",
+        "name": "程鸿波",
+        "playerKey": "b7f51d4150d8f54efc96a09f"
+      },
+      {
+        "number": "6",
+        "name": "王梓骁",
+        "playerKey": "2d536d39e6e304d9d476214f"
+      },
+      {
+        "number": "56",
+        "name": "周云恺",
+        "playerKey": "23a9129f4098e35e1a086f55"
+      },
+      {
+        "number": "10",
+        "name": "王尧",
+        "playerKey": "8833e248eb45e268dd6b7423"
+      },
+      {
+        "number": "43",
+        "name": "徐嘉枨",
+        "playerKey": "03250d7ffc0d3febd4743ea9"
+      },
+      {
+        "number": "77",
+        "name": "张嘉硕",
+        "playerKey": "17971f780b9dd3706c479c3b"
+      },
+      {
+        "number": "7",
+        "name": "刘子豪",
+        "playerKey": "1c2c613f9b0e9d1165b9fa7d"
+      },
+      {
+        "number": "78",
+        "name": "刁思然",
+        "playerKey": "0561723dec026e43d74c1627"
+      },
+      {
+        "number": "72",
+        "name": "何雨祥",
+        "playerKey": "d245b195279c64b678eb8083"
+      },
+      {
+        "number": "99",
+        "name": "候英昊",
+        "playerKey": "3324ab940fe58ee92149a2ee"
+      },
+      {
+        "number": "9",
+        "name": "林鑫波",
+        "playerKey": "93353bea00cea40b46e9fd3e"
+      },
+      {
+        "number": "8",
+        "name": "孙睿辰",
+        "playerKey": "a830cd7f77e376bfa2ab7659"
+      },
+      {
+        "number": "25",
+        "name": "李彦霆",
+        "playerKey": "af79310646f4374beaa38ef5"
+      },
+      {
+        "number": "17",
+        "name": "孙博嘉",
+        "playerKey": "fc088f0807b8742f02dfcc93"
+      }
+    ]
   },
   "BGT": {
     "abbr": "BGT",
@@ -1931,11 +2292,11 @@
     "draws": 2,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 10,
-    "goalsFor": 14,
+    "goalsAgainst": 16,
+    "goalsFor": 16,
     "id": "BGT",
     "level": "甲级",
-    "losses": 1,
+    "losses": 3,
     "name": "黑山羊",
     "players": [
       {
@@ -2002,7 +2363,7 @@
       },
       {
         "docId": "",
-        "goals": 7,
+        "goals": 8,
         "id": "7",
         "isEligible": true,
         "name": "里扎别克·胡斯曼",
@@ -2019,7 +2380,7 @@
           "BGT": {
             "games": 0,
             "seconds": 0,
-            "goals": 8,
+            "goals": 9,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -2064,7 +2425,7 @@
       },
       {
         "docId": "",
-        "goals": 1,
+        "goals": 2,
         "id": "11",
         "isEligible": true,
         "name": "沙木哈尔·也勒波拉提",
@@ -2081,7 +2442,7 @@
           "BGT": {
             "games": 0,
             "seconds": 0,
-            "goals": 1,
+            "goals": 2,
             "redCards": 1,
             "yellowCards": 1
           }
@@ -2452,7 +2813,7 @@
         "name": "孙伟",
         "number": "21",
         "redCards": 0,
-        "yellowCards": 0,
+        "yellowCards": 1,
         "cardBan": false,
         "playerKey": "7f7468c05f240ed5ab28cdf5",
         "banConflicts": [],
@@ -2465,7 +2826,7 @@
             "seconds": 0,
             "goals": 0,
             "redCards": 0,
-            "yellowCards": 0
+            "yellowCards": 1
           }
         },
         "moves": [],
@@ -2576,7 +2937,7 @@
         "name": "约麦尔",
         "number": "19",
         "redCards": 0,
-        "yellowCards": 0,
+        "yellowCards": 1,
         "playerKey": "eaa087cd133c7a80c79aab10",
         "cardBan": false,
         "banConflicts": [],
@@ -2589,7 +2950,7 @@
             "seconds": 0,
             "goals": 1,
             "redCards": 0,
-            "yellowCards": 0
+            "yellowCards": 1
           }
         },
         "moves": [],
@@ -2601,10 +2962,118 @@
       }
     ],
     "points": 11,
-    "refFeeBalance": 75,
-    "rosterVersion": 5,
+    "refFeeBalance": 55,
+    "rosterVersion": 7,
     "wins": 3,
-    "formerPlayers": []
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "8",
+        "name": "佧米力江·图尔迪",
+        "playerKey": "7e0e6ff6aa83759349a8d97b"
+      },
+      {
+        "number": "19",
+        "name": "孙仁鸿",
+        "playerKey": "5612513f643ea35307738d12"
+      },
+      {
+        "number": "7",
+        "name": "里扎别克·胡斯曼",
+        "playerKey": "e83a98fffaf72c0d5333fb4e"
+      },
+      {
+        "number": "26",
+        "name": "木热地力·木塔力甫",
+        "playerKey": "e919d6c08a67863610f8353f"
+      },
+      {
+        "number": "11",
+        "name": "沙木哈尔·也勒波拉提",
+        "playerKey": "f0abc78b96f03c1451e6d554"
+      },
+      {
+        "number": "10",
+        "name": "巴合波力",
+        "playerKey": "9767aa5d996a8770070a0a8f"
+      },
+      {
+        "number": "3",
+        "name": "艾力亚尔·阿布来提",
+        "playerKey": "c0785b5433aa863a68727885"
+      },
+      {
+        "number": "2",
+        "name": "赵一玮",
+        "playerKey": "efccb32eb8db37e402cddf61"
+      },
+      {
+        "number": "48",
+        "name": "阿卜杜热合曼·艾山",
+        "playerKey": "2e22ad3c2d339cb3361babad"
+      },
+      {
+        "number": "6",
+        "name": "阿布",
+        "playerKey": "5c5c98ce135d284d31e42dd6"
+      },
+      {
+        "number": "35",
+        "name": "乃吉米丁",
+        "playerKey": "cc4565d023baeb607f0e7c11"
+      },
+      {
+        "number": "5",
+        "name": "玉素甫江",
+        "playerKey": "afcf7b40510a09ec503bf0cb"
+      },
+      {
+        "number": "21",
+        "name": "玉苏普江·麦麦提阿卜杜拉",
+        "playerKey": "0a4967b9b01130eaefbc4c09"
+      },
+      {
+        "number": "17",
+        "name": "麦尔旦江·麦麦提",
+        "playerKey": "b46b20ce5c5e0ac01d32fdd2"
+      },
+      {
+        "number": "25",
+        "name": "潘梓霆",
+        "playerKey": "58a302a7cf7662c33ea8465e"
+      },
+      {
+        "number": "32",
+        "name": "达仁拜",
+        "playerKey": "8a2c9a3ec9cc59a0569c32f7"
+      },
+      {
+        "number": "21",
+        "name": "孙伟",
+        "playerKey": "7f7468c05f240ed5ab28cdf5"
+      },
+      {
+        "number": "51",
+        "name": "邓凯文",
+        "playerKey": "caf13af4b5c01cb9f83afa98"
+      },
+      {
+        "number": "66",
+        "name": "艾合散",
+        "playerKey": "202c3c77e3c0fa7c63c3aaa5"
+      },
+      {
+        "number": "13",
+        "name": "迪力扎提",
+        "playerKey": "a1033603daf6fd8cc9048b6f"
+      },
+      {
+        "number": "19",
+        "name": "约麦尔",
+        "playerKey": "eaa087cd133c7a80c79aab10"
+      }
+    ]
   },
   "DSM": {
     "abbr": "DSM",
@@ -2614,7 +3083,7 @@
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 6,
-    "goalsFor": 22,
+    "goalsFor": 23,
     "id": "DSM",
     "level": "乙级",
     "losses": 1,
@@ -2637,23 +3106,23 @@
         ],
         "teamStats": {
           "DSM": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": 1710,
             "goals": 4,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": 1710,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
       },
       {
         "docId": "2401028",
-        "goals": 5,
+        "goals": 6,
         "id": "5",
         "isEligible": true,
         "name": "程星策",
@@ -2670,7 +3139,7 @@
           "DSM": {
             "games": 0,
             "seconds": 0,
-            "goals": 5,
+            "goals": 6,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -2761,16 +3230,16 @@
         ],
         "teamStats": {
           "DSM": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": null,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": null,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -2885,16 +3354,16 @@
         ],
         "teamStats": {
           "DSM": {
-            "games": 1,
-            "seconds": 1425,
+            "games": 2,
+            "seconds": 3135,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 1,
-        "seasonSeconds": 1425,
+        "seasonGames": 2,
+        "seasonSeconds": 3135,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -2916,16 +3385,16 @@
         ],
         "teamStats": {
           "DSM": {
-            "games": 1,
-            "seconds": 492,
+            "games": 2,
+            "seconds": null,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 1,
-        "seasonSeconds": 492,
+        "seasonGames": 2,
+        "seasonSeconds": null,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -2947,16 +3416,16 @@
         ],
         "teamStats": {
           "DSM": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": 1810,
             "goals": 2,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": 1810,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -2978,7 +3447,7 @@
         ],
         "teamStats": {
           "DSM": {
-            "games": 1,
+            "games": 2,
             "seconds": null,
             "goals": 0,
             "redCards": 0,
@@ -2986,7 +3455,7 @@
           }
         },
         "moves": [],
-        "seasonGames": 1,
+        "seasonGames": 2,
         "seasonSeconds": null,
         "cardSources": [],
         "cardRemaining": 0,
@@ -3210,11 +3679,109 @@
         "servedBans": []
       }
     ],
-    "points": 14,
+    "points": 17,
     "refFeeBalance": 25,
-    "rosterVersion": 4,
-    "wins": 4,
-    "formerPlayers": []
+    "rosterVersion": 5,
+    "wins": 5,
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "14",
+        "name": "何嘉泽",
+        "playerKey": "6e7069b3c73e994ed1988aa7"
+      },
+      {
+        "number": "5",
+        "name": "程星策",
+        "playerKey": "4af7748492570fbdaf81d503"
+      },
+      {
+        "number": "19",
+        "name": "李晨飞",
+        "playerKey": "1d446af6110a2e268e663692"
+      },
+      {
+        "number": "1",
+        "name": "刘鑫霖",
+        "playerKey": "7ab9e2caa4d1a94482b075c6"
+      },
+      {
+        "number": "13",
+        "name": "李云洋",
+        "playerKey": "a21bec61751940ab6e8f3545"
+      },
+      {
+        "number": "6",
+        "name": "林梓恒",
+        "playerKey": "7ccef9c467b1044138c56567"
+      },
+      {
+        "number": "11",
+        "name": "林子崑",
+        "playerKey": "d9a7c9c17d2e3efc4328355f"
+      },
+      {
+        "number": "7",
+        "name": "刘海鲲",
+        "playerKey": "52e49e32780aad132edd6f5b"
+      },
+      {
+        "number": "29",
+        "name": "罗乐",
+        "playerKey": "11e0bca3917f005c12ca3cad"
+      },
+      {
+        "number": "2",
+        "name": "赵梓熙",
+        "playerKey": "b90fd9c35555dadcbb3282c4"
+      },
+      {
+        "number": "28",
+        "name": "齐彦霖",
+        "playerKey": "436151010dd4d0ae14888f3a"
+      },
+      {
+        "number": "18",
+        "name": "任厚宇",
+        "playerKey": "7d677c8366d8ee617f03846b"
+      },
+      {
+        "number": "3",
+        "name": "魏子一",
+        "playerKey": "210f603f0ce507035c926923"
+      },
+      {
+        "number": "30",
+        "name": "王昱",
+        "playerKey": "6636e089005bb0a83e7dff01"
+      },
+      {
+        "number": "12",
+        "name": "王之耀",
+        "playerKey": "d2e2a0d031edf3faf87b8140"
+      },
+      {
+        "number": "6",
+        "name": "徐浩予",
+        "playerKey": "0c77566064e7f394d1d5e84f"
+      },
+      {
+        "number": "4",
+        "name": "林悦泽",
+        "playerKey": "a3646b02a4f26888442bc9cc"
+      },
+      {
+        "number": "23",
+        "name": "冯昕航",
+        "playerKey": "050d12b5b674ecec12daa9ae"
+      },
+      {
+        "number": "8",
+        "name": "马浩宇",
+        "playerKey": "b3056de1c06c37067377391d"
+      }
+    ]
   },
   "BQB": {
     "abbr": "BQB",
@@ -3774,7 +4341,95 @@
     "refFeeBalance": 70,
     "rosterVersion": 8,
     "wins": 1,
-    "formerPlayers": []
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "16",
+        "name": "申沛文",
+        "playerKey": "fe445e36ae1d727052568641"
+      },
+      {
+        "number": "14",
+        "name": "宋诣",
+        "playerKey": "04c586579c37c793daec0187"
+      },
+      {
+        "number": "37",
+        "name": "王昊辰",
+        "playerKey": "0c9f6e84240b4030f17bdead"
+      },
+      {
+        "number": "6",
+        "name": "肖天时",
+        "playerKey": "d6e8a17046136a53aa55824d"
+      },
+      {
+        "number": "5",
+        "name": "孙可心",
+        "playerKey": "28ab39eaaa1097ab8c9662ec"
+      },
+      {
+        "number": "30",
+        "name": "刘俊辉",
+        "playerKey": "5520f1e84a84c35e5a218423"
+      },
+      {
+        "number": "18",
+        "name": "逄证皓",
+        "playerKey": "75082fa16a67080b4f6ca013"
+      },
+      {
+        "number": "12",
+        "name": "王朔菲",
+        "playerKey": "e52f76241e4b07fe67281e5e"
+      },
+      {
+        "number": "2",
+        "name": "陈安瑞",
+        "playerKey": "9ec0ef2acc6052f939af9f2c"
+      },
+      {
+        "number": "9",
+        "name": "巩正阳",
+        "playerKey": "82fc4fea342ee4b831efa073"
+      },
+      {
+        "number": "70",
+        "name": "刘卓逸",
+        "playerKey": "21bb3ffc2d42a9bdb50ae26d"
+      },
+      {
+        "number": "7",
+        "name": "刘俊程",
+        "playerKey": "b69e7100a1c6f4bdfa79c548"
+      },
+      {
+        "number": "15",
+        "name": "承茂森",
+        "playerKey": "9a4141c89ac69dc1c1c8bdeb"
+      },
+      {
+        "number": "78",
+        "name": "曹子元",
+        "playerKey": "ff6e48aa34e8c61dffea71fe"
+      },
+      {
+        "number": "69",
+        "name": "汤硕",
+        "playerKey": "108c18b11a7fbf7b92dd3763"
+      },
+      {
+        "number": "28",
+        "name": "邢航远",
+        "playerKey": "bc352b568a3dae50480ccb9d"
+      },
+      {
+        "number": "42",
+        "name": "官子栋",
+        "playerKey": "4a7b97945fe6894aa0edba58"
+      }
+    ]
   },
   "AHZ": {
     "abbr": "AHZ",
@@ -3783,11 +4438,11 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 41,
-    "goalsFor": 3,
+    "goalsAgainst": 52,
+    "goalsFor": 4,
     "id": "AHZ",
     "level": "乙级",
-    "losses": 5,
+    "losses": 6,
     "name": "爱好者队",
     "players": [
       {
@@ -3869,16 +4524,16 @@
         ],
         "teamStats": {
           "AHZ": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": null,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": null,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -3916,7 +4571,7 @@
       },
       {
         "docId": "",
-        "goals": 0,
+        "goals": 1,
         "id": "99",
         "isEligible": true,
         "name": "毛书洋",
@@ -3933,7 +4588,7 @@
           "AHZ": {
             "games": 0,
             "seconds": 0,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -4086,16 +4741,16 @@
         ],
         "teamStats": {
           "AHZ": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": 1583,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": 1583,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -4103,9 +4758,62 @@
     ],
     "points": 0,
     "refFeeBalance": 110,
-    "rosterVersion": 3,
+    "rosterVersion": 4,
     "wins": 0,
-    "formerPlayers": []
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "5",
+        "name": "闫舒睿",
+        "playerKey": "3b9851322ddd1fc6e92b58ce"
+      },
+      {
+        "number": "24",
+        "name": "何启昊",
+        "playerKey": "318f9023b71dab3816b5d2ce"
+      },
+      {
+        "number": "33",
+        "name": "占京",
+        "playerKey": "1914debe23d29194e9a24c97"
+      },
+      {
+        "number": "42",
+        "name": "覃翊宸",
+        "playerKey": "8b7b5a7a0bb29013ce1972dd"
+      },
+      {
+        "number": "99",
+        "name": "毛书洋",
+        "playerKey": "b6c45321839ad04193bbf340"
+      },
+      {
+        "number": "29",
+        "name": "王铭宇",
+        "playerKey": "f2b972b36aacf7b739a60f3e"
+      },
+      {
+        "number": "44",
+        "name": "王梓庆",
+        "playerKey": "f71e331b3cee329ea35a01df"
+      },
+      {
+        "number": "19",
+        "name": "王镜翔",
+        "playerKey": "c9e67b523c39b2414f1fa3ad"
+      },
+      {
+        "number": "88",
+        "name": "徐小康",
+        "playerKey": "51bddbdf524965f32cad99be"
+      },
+      {
+        "number": "9",
+        "name": "魏来",
+        "playerKey": "ffb2dd19b5d87e86e668cf3a"
+      }
+    ]
   },
   "JGD": {
     "abbr": "JGD",
@@ -4655,7 +5363,95 @@
     "refFeeBalance": 90,
     "rosterVersion": 2,
     "wins": 2,
-    "formerPlayers": []
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "18",
+        "name": "彭志刚",
+        "playerKey": "a7618707d131439f934d854d"
+      },
+      {
+        "number": "5",
+        "name": "焦昆",
+        "playerKey": "67ef10a022235503ad35ca2d"
+      },
+      {
+        "number": "16",
+        "name": "黄韦臻",
+        "playerKey": "c1a22b2162dd42df45a8ac6e"
+      },
+      {
+        "number": "7",
+        "name": "韩洋",
+        "playerKey": "f02e1ac8546bfc16d6993369"
+      },
+      {
+        "number": "2",
+        "name": "王战京",
+        "playerKey": "c69349cf29344a392916167a"
+      },
+      {
+        "number": "6",
+        "name": "田野",
+        "playerKey": "29ff3ac54794f62b82c66665"
+      },
+      {
+        "number": "20",
+        "name": "李华",
+        "playerKey": "ddd7435bd0fe8d3c217fe61e"
+      },
+      {
+        "number": "12",
+        "name": "高利旺",
+        "playerKey": "d6ff9d466c708f4440740150"
+      },
+      {
+        "number": "23",
+        "name": " 仵毅",
+        "playerKey": "baad21a96fdbf80edefc1145"
+      },
+      {
+        "number": "3",
+        "name": "胡子净",
+        "playerKey": "a7cfa06208a29ae58e846d1f"
+      },
+      {
+        "number": "15",
+        "name": "毕京东",
+        "playerKey": "eaa9dd42424fd2dafdf73fb4"
+      },
+      {
+        "number": "9",
+        "name": "马俊",
+        "playerKey": "90c0b8c4139edc7076b1a18a"
+      },
+      {
+        "number": "11",
+        "name": "高昊然",
+        "playerKey": "333bc6534bdee66028972e70"
+      },
+      {
+        "number": "17",
+        "name": "张顺利",
+        "playerKey": "baf9eedff54c82a41689c78b"
+      },
+      {
+        "number": "19",
+        "name": "宋宇",
+        "playerKey": "4517b1068447c28c07da8008"
+      },
+      {
+        "number": "10",
+        "name": "杨菲",
+        "playerKey": "b7c20457a7f2b1c4d22f339c"
+      },
+      {
+        "number": "8",
+        "name": "司马汉",
+        "playerKey": "0f0ba15825fea49a1d3d71e7"
+      }
+    ]
   },
   "DPG": {
     "abbr": "DPG",
@@ -4664,8 +5460,8 @@
     "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 4,
-    "goalsFor": 8,
+    "goalsAgainst": 5,
+    "goalsFor": 24,
     "id": "DPG",
     "level": "乙级",
     "losses": 1,
@@ -4673,7 +5469,7 @@
     "players": [
       {
         "docId": "2614015",
-        "goals": 0,
+        "goals": 1,
         "id": "1",
         "isEligible": true,
         "name": "郭沈亮",
@@ -4690,7 +5486,7 @@
           "DPG": {
             "games": 0,
             "seconds": 0,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -4704,7 +5500,7 @@
       },
       {
         "docId": "2601141",
-        "goals": 0,
+        "goals": 2,
         "id": "18",
         "isEligible": true,
         "name": "吴梓睿",
@@ -4721,7 +5517,7 @@
           "DPG": {
             "games": 1,
             "seconds": null,
-            "goals": 0,
+            "goals": 2,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -4735,7 +5531,7 @@
       },
       {
         "docId": "2618089",
-        "goals": 6,
+        "goals": 11,
         "id": "79",
         "isEligible": true,
         "name": "吴昱宸",
@@ -4752,7 +5548,7 @@
           "DPG": {
             "games": 0,
             "seconds": 0,
-            "goals": 6,
+            "goals": 11,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -4766,7 +5562,7 @@
       },
       {
         "docId": "2601091",
-        "goals": 0,
+        "goals": 1,
         "id": "8",
         "isEligible": true,
         "name": "赵华隆",
@@ -4783,7 +5579,7 @@
           "DPG": {
             "games": 0,
             "seconds": 0,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -4797,7 +5593,7 @@
       },
       {
         "docId": "2602005",
-        "goals": 0,
+        "goals": 1,
         "id": "5",
         "isEligible": true,
         "name": "郭朗",
@@ -4814,7 +5610,7 @@
           "DPG": {
             "games": 0,
             "seconds": 0,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 3
           }
@@ -4890,7 +5686,7 @@
       },
       {
         "docId": "2601085",
-        "goals": 0,
+        "goals": 1,
         "id": "66",
         "isEligible": true,
         "name": "白宇彤",
@@ -4907,7 +5703,7 @@
           "DPG": {
             "games": 1,
             "seconds": 1369,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 1
           }
@@ -5016,7 +5812,7 @@
       },
       {
         "docId": "2601009",
-        "goals": 1,
+        "goals": 3,
         "id": "12",
         "isEligible": true,
         "name": "陈张俍",
@@ -5033,7 +5829,7 @@
           "DPG": {
             "games": 1,
             "seconds": 896,
-            "goals": 1,
+            "goals": 3,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -5109,7 +5905,7 @@
       },
       {
         "docId": "2620017",
-        "goals": 0,
+        "goals": 1,
         "id": "77",
         "isEligible": true,
         "name": "耿铭泽",
@@ -5126,7 +5922,7 @@
           "DPG": {
             "games": 0,
             "seconds": 0,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -5140,7 +5936,7 @@
       },
       {
         "docId": "2631026",
-        "goals": 0,
+        "goals": 1,
         "id": "17",
         "isEligible": true,
         "name": "杨睿",
@@ -5157,7 +5953,7 @@
           "DPG": {
             "games": 0,
             "seconds": 0,
-            "goals": 0,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -5232,11 +6028,104 @@
         "servedBans": []
       }
     ],
-    "points": 10,
+    "points": 16,
     "refFeeBalance": 30,
-    "rosterVersion": 4,
-    "wins": 3,
-    "formerPlayers": []
+    "rosterVersion": 6,
+    "wins": 5,
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "1",
+        "name": "郭沈亮",
+        "playerKey": "24934be6965234a17a316f16"
+      },
+      {
+        "number": "18",
+        "name": "吴梓睿",
+        "playerKey": "79b0a4f13be7a4f379345044"
+      },
+      {
+        "number": "79",
+        "name": "吴昱宸",
+        "playerKey": "ee8017b163561dead85c5ac8"
+      },
+      {
+        "number": "8",
+        "name": "赵华隆",
+        "playerKey": "5b8e01028a71b819108575ec"
+      },
+      {
+        "number": "5",
+        "name": "郭朗",
+        "playerKey": "a701f93c3b9f59141329b1a3"
+      },
+      {
+        "number": "11",
+        "name": "季明瞻",
+        "playerKey": "70b57da948ec93475c7aa54d"
+      },
+      {
+        "number": "13",
+        "name": "杨帅",
+        "playerKey": "56d5d30923c667b44981a799"
+      },
+      {
+        "number": "66",
+        "name": "白宇彤",
+        "playerKey": "8c0a058f6f3a385bd7f16d9c"
+      },
+      {
+        "number": "25",
+        "name": "刘仁博",
+        "playerKey": "a1f641e517d3b567d59d5504"
+      },
+      {
+        "number": "7",
+        "name": "肖钧仁",
+        "playerKey": "133a709c21674b3f4dc3e70f"
+      },
+      {
+        "number": "5",
+        "name": "宋子浩",
+        "playerKey": "ffe5307f49b9e6c9228a40bc"
+      },
+      {
+        "number": "12",
+        "name": "陈张俍",
+        "playerKey": "326f3635391d017f8f716eae"
+      },
+      {
+        "number": "6",
+        "name": "陈颢丹",
+        "playerKey": "59ea9af23612abf52c0b52ec"
+      },
+      {
+        "number": "26",
+        "name": "俞德安",
+        "playerKey": "69dcdccc41d03d4786b8d30f"
+      },
+      {
+        "number": "77",
+        "name": "耿铭泽",
+        "playerKey": "9414d5f67a7e6398b285e6e4"
+      },
+      {
+        "number": "17",
+        "name": "杨睿",
+        "playerKey": "55d2574b3841b9efdc1f9c9c"
+      },
+      {
+        "number": "9",
+        "name": "石稣玘",
+        "playerKey": "03e67785eaec56a8c15a3bd9"
+      },
+      {
+        "number": "21",
+        "name": "曾胜涛",
+        "playerKey": "2197d0c093a6760568fdc232"
+      }
+    ]
   },
   "QX": {
     "abbr": "QX",
@@ -5245,11 +6134,11 @@
     "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 22,
-    "goalsFor": 14,
+    "goalsAgainst": 26,
+    "goalsFor": 16,
     "id": "QX",
     "level": "甲级",
-    "losses": 4,
+    "losses": 6,
     "name": "七喜",
     "players": [
       {
@@ -5409,7 +6298,7 @@
       },
       {
         "docId": "2501193",
-        "goals": 3,
+        "goals": 4,
         "id": "4",
         "isEligible": true,
         "name": "卞宇航",
@@ -5424,16 +6313,16 @@
         ],
         "teamStats": {
           "QX": {
-            "games": 0,
-            "seconds": 0,
-            "goals": 3,
+            "games": 1,
+            "seconds": null,
+            "goals": 4,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": null,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -5517,16 +6406,16 @@
         ],
         "teamStats": {
           "QX": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": null,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": null,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -5610,16 +6499,16 @@
         ],
         "teamStats": {
           "QX": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": 1566,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": 1566,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -5641,16 +6530,16 @@
         ],
         "teamStats": {
           "QX": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": 1566,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": 1566,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -5750,7 +6639,7 @@
       },
       {
         "docId": "2411161",
-        "goals": 2,
+        "goals": 3,
         "id": "20",
         "isEligible": true,
         "name": "阿卜杜哈力克·吐尔逊",
@@ -5767,7 +6656,7 @@
           "QX": {
             "games": 0,
             "seconds": 0,
-            "goals": 2,
+            "goals": 3,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -5813,9 +6702,102 @@
     ],
     "points": 7,
     "refFeeBalance": 50,
-    "rosterVersion": 5,
+    "rosterVersion": 7,
     "wins": 2,
-    "formerPlayers": []
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "9",
+        "name": "杨轹文",
+        "playerKey": "4ba82417eeb0c8e167da13af"
+      },
+      {
+        "number": "7",
+        "name": "刘城安",
+        "playerKey": "d8b8ff15a990659c4faef172"
+      },
+      {
+        "number": "1",
+        "name": "陈昊阳",
+        "playerKey": "19feaf2a89c77677341cd12d"
+      },
+      {
+        "number": "63",
+        "name": "拜革扎提·阿利亚",
+        "playerKey": "071ed44f75918126db122c91"
+      },
+      {
+        "number": "33",
+        "name": "杜思达",
+        "playerKey": "cc27e9f64fdc0feb32b6cdfd"
+      },
+      {
+        "number": "4",
+        "name": "卞宇航",
+        "playerKey": "4cd8d71402ee732ca3d0a1df"
+      },
+      {
+        "number": "2",
+        "name": "廖杨阳",
+        "playerKey": "9f553b2a745496fc3d77da82"
+      },
+      {
+        "number": "19",
+        "name": "陈宇泰",
+        "playerKey": "9e5a9a4faec3fed2520a75e8"
+      },
+      {
+        "number": "3",
+        "name": "刘键轩",
+        "playerKey": "4ce222a6575501045e169a1c"
+      },
+      {
+        "number": "10",
+        "name": "徐易行",
+        "playerKey": "a0b19417709567ad2f68bc5e"
+      },
+      {
+        "number": "11",
+        "name": "盛谦",
+        "playerKey": "79effef9e8999e91b484efbb"
+      },
+      {
+        "number": "42",
+        "name": "钱煜文",
+        "playerKey": "3b049195beb3f84f3628b6b9"
+      },
+      {
+        "number": "14",
+        "name": "土登维色",
+        "playerKey": "cf012e00c9cc49f27705c17d"
+      },
+      {
+        "number": "6",
+        "name": "张兴源",
+        "playerKey": "9cd671ea3fae6349220b09ea"
+      },
+      {
+        "number": "5",
+        "name": "王麟森",
+        "playerKey": "3e66e59c4e9ac35a123daef3"
+      },
+      {
+        "number": "22",
+        "name": "龚思豪",
+        "playerKey": "c482ca67445a83c3b0ee013f"
+      },
+      {
+        "number": "20",
+        "name": "阿卜杜哈力克·吐尔逊",
+        "playerKey": "f2065374018fe574d1c8aa98"
+      },
+      {
+        "number": "18",
+        "name": "田易霖",
+        "playerKey": "652917dd585e78b84824cba3"
+      }
+    ]
   },
   "BX": {
     "abbr": "BX",
@@ -6301,7 +7283,85 @@
     "refFeeBalance": 30,
     "rosterVersion": 4,
     "wins": 3,
-    "formerPlayers": []
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "9",
+        "name": "殷浩源",
+        "playerKey": "9eb7043b702095326ee3960a"
+      },
+      {
+        "number": "29",
+        "name": "陈星烨",
+        "playerKey": "7a61bb3ddfac84782d47cda2"
+      },
+      {
+        "number": "39",
+        "name": "胡佳涵",
+        "playerKey": "69d63da6ab79a17c22c108dd"
+      },
+      {
+        "number": "68",
+        "name": "杜启瑞",
+        "playerKey": "991f36d798b98aaa855e05bb"
+      },
+      {
+        "number": "77",
+        "name": "邓奕涵",
+        "playerKey": "719dccb57636c537725532af"
+      },
+      {
+        "number": "21",
+        "name": "马祖飞",
+        "playerKey": "24783fe5990d6986d4e4777b"
+      },
+      {
+        "number": "5",
+        "name": "李睿新",
+        "playerKey": "a6a61424154a867f9ac3dce9"
+      },
+      {
+        "number": "7",
+        "name": "金泽正",
+        "playerKey": "907eec3a0d8e2b9a8dc067bf"
+      },
+      {
+        "number": "66",
+        "name": "孙周",
+        "playerKey": "75fecb61b682adea6054d81b"
+      },
+      {
+        "number": "12",
+        "name": "范培钧",
+        "playerKey": "56258d44f5a480244aa51329"
+      },
+      {
+        "number": "99",
+        "name": "焦钰涵",
+        "playerKey": "83697b952e3a3f8a7a2f99d2"
+      },
+      {
+        "number": "28",
+        "name": "胡志诚",
+        "playerKey": "39dd10a77501504bfb6c205c"
+      },
+      {
+        "number": "23",
+        "name": "陈宸",
+        "playerKey": "e1f06a0c0c1fe8b1787c296e"
+      },
+      {
+        "number": "30",
+        "name": "蒋一川",
+        "playerKey": "c181caa41454b8dfddd2996e"
+      },
+      {
+        "number": "83",
+        "name": "刘子翚",
+        "playerKey": "cddf7e67d2a812bbfe9fbdb2"
+      }
+    ]
   },
   "XZD": {
     "abbr": "XZD",
@@ -6310,11 +7370,11 @@
     "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 14,
-    "goalsFor": 8,
+    "goalsAgainst": 18,
+    "goalsFor": 9,
     "id": "XZD",
     "level": "甲级",
-    "losses": 3,
+    "losses": 4,
     "name": "海底小纵队",
     "players": [
       {
@@ -6339,37 +7399,6 @@
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
-          }
-        },
-        "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
-        "cardSources": [],
-        "cardRemaining": 0,
-        "servedBans": []
-      },
-      {
-        "docId": "",
-        "goals": 2,
-        "id": "10",
-        "isEligible": true,
-        "name": "陈舒简",
-        "number": "10",
-        "redCards": 0,
-        "yellowCards": 1,
-        "playerKey": "d38aa4b725049a22b4b30225",
-        "cardBan": false,
-        "banConflicts": [],
-        "teamHistory": [
-          "XZD"
-        ],
-        "teamStats": {
-          "XZD": {
-            "games": 0,
-            "seconds": 0,
-            "goals": 2,
-            "redCards": 0,
-            "yellowCards": 1
           }
         },
         "moves": [],
@@ -6445,12 +7474,12 @@
         "docId": "",
         "goals": 0,
         "id": "27",
-        "isEligible": true,
+        "isEligible": false,
         "name": "王健行",
         "number": "27",
         "redCards": 0,
-        "yellowCards": 2,
-        "cardBan": false,
+        "yellowCards": 3,
+        "cardBan": true,
         "playerKey": "32d13ba0eb7d2699c5b216aa",
         "banConflicts": [],
         "teamHistory": [
@@ -6462,14 +7491,16 @@
             "seconds": 0,
             "goals": 0,
             "redCards": 0,
-            "yellowCards": 2
+            "yellowCards": 3
           }
         },
         "moves": [],
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "cardSources": [],
-        "cardRemaining": 0,
+        "cardSources": [
+          "ref-2026-12-21-XZT-XZD"
+        ],
+        "cardRemaining": 1,
         "servedBans": []
       },
       {
@@ -6909,9 +7940,155 @@
     ],
     "points": 7,
     "refFeeBalance": 40,
-    "rosterVersion": 3,
+    "rosterVersion": 5,
     "wins": 2,
-    "formerPlayers": []
+    "formerPlayers": [
+      {
+        "playerKey": "d38aa4b725049a22b4b30225",
+        "name": "陈舒简",
+        "moves": [
+          {
+            "from": "XZD",
+            "to": "SPR",
+            "round": 8,
+            "number": "30",
+            "at": 1798641447022,
+            "type": "转会"
+          }
+        ],
+        "number": "10",
+        "currentTeam": "SPIRIT",
+        "rankHere": false,
+        "teamHistory": [
+          "XZD",
+          "SPR"
+        ],
+        "seasonRed": 0,
+        "seasonYellow": 1,
+        "games": 0,
+        "seconds": 0,
+        "goals": 3,
+        "redCards": 0,
+        "yellowCards": 1,
+        "teamStats": {
+          "XZD": {
+            "games": 0,
+            "seconds": 0,
+            "goals": 3,
+            "redCards": 0,
+            "yellowCards": 1
+          },
+          "SPR": {
+            "games": 0,
+            "seconds": 0,
+            "goals": 1,
+            "redCards": 0,
+            "yellowCards": 0
+          }
+        },
+        "seasonGames": 0,
+        "seasonSeconds": 0,
+        "seasonGoals": 4
+      }
+    ],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "1",
+        "name": "宋有光",
+        "playerKey": "93deea702ebf93699388f42b"
+      },
+      {
+        "number": "10",
+        "name": "陈舒简",
+        "playerKey": "d38aa4b725049a22b4b30225"
+      },
+      {
+        "number": "7",
+        "name": "王膺铮",
+        "playerKey": "77141526b0aa6113d04108aa"
+      },
+      {
+        "number": "18",
+        "name": "向育杭",
+        "playerKey": "d29a774f47691c31f2c3356d"
+      },
+      {
+        "number": "27",
+        "name": "王健行",
+        "playerKey": "32d13ba0eb7d2699c5b216aa"
+      },
+      {
+        "number": "8",
+        "name": "张元龙",
+        "playerKey": "7152adafb287e423d41d842e"
+      },
+      {
+        "number": "19",
+        "name": "张聪睿",
+        "playerKey": "f8ddf60b3065151219392d0b"
+      },
+      {
+        "number": "5",
+        "name": "袁立臻",
+        "playerKey": "a5ad254b9b7eb626139f9165"
+      },
+      {
+        "number": "12",
+        "name": "唐文渊",
+        "playerKey": "c4cba82cff9fbd7f990e2d70"
+      },
+      {
+        "number": "6",
+        "name": "沈未泽",
+        "playerKey": "72afae96ef2cf7a5ff647399"
+      },
+      {
+        "number": "4",
+        "name": "冯天睿",
+        "playerKey": "4778274d2d2f090ff3f96e19"
+      },
+      {
+        "number": "61",
+        "name": "王巍",
+        "playerKey": "99657818da0dfa014e8688a6"
+      },
+      {
+        "number": "91",
+        "name": "王嘉傲",
+        "playerKey": "6364fe962ff48ef73a173c60"
+      },
+      {
+        "number": "2",
+        "name": "吕心泽",
+        "playerKey": "fd280e64fe6b4a9a2a7af7b4"
+      },
+      {
+        "number": "69",
+        "name": "商子晨",
+        "playerKey": "d907f93ccfa8d805c5c54a01"
+      },
+      {
+        "number": "17",
+        "name": "李佳航",
+        "playerKey": "9985d8a0f12fe798406b9cc3"
+      },
+      {
+        "number": "26",
+        "name": "王毅涵",
+        "playerKey": "19e2cb08b0e624e1a7717cc1"
+      },
+      {
+        "number": "66",
+        "name": "刘子岳",
+        "playerKey": "d2cbedd33cd8b0414817a590"
+      },
+      {
+        "number": "37",
+        "name": "姚旭阳",
+        "playerKey": "c0a06f695261292e5868a0f4"
+      }
+    ]
   },
   "PSG": {
     "abbr": "PSG",
@@ -6920,11 +8097,11 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 20,
+    "goalsAgainst": 23,
     "goalsFor": 17,
     "id": "PSG",
     "level": "甲级",
-    "losses": 4,
+    "losses": 5,
     "name": "PASARGAD",
     "players": [
       {
@@ -7065,12 +8242,12 @@
         "docId": "2511501",
         "goals": 0,
         "id": "4",
-        "isEligible": true,
+        "isEligible": false,
         "name": "AMIRALI",
         "number": "4",
         "redCards": 0,
-        "yellowCards": 2,
-        "cardBan": false,
+        "yellowCards": 3,
+        "cardBan": true,
         "playerKey": "b8b7e7f4cfc57bcbde7b5b46",
         "banConflicts": [],
         "teamHistory": [
@@ -7082,14 +8259,16 @@
             "seconds": 0,
             "goals": 0,
             "redCards": 0,
-            "yellowCards": 2
+            "yellowCards": 3
           }
         },
         "moves": [],
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "cardSources": [],
-        "cardRemaining": 0,
+        "cardSources": [
+          "179002786698946"
+        ],
+        "cardRemaining": 1,
         "servedBans": []
       },
       {
@@ -7441,7 +8620,7 @@
         "name": "AHMED TETA OMAR EDRIS",
         "number": "21",
         "redCards": 0,
-        "yellowCards": 0,
+        "yellowCards": 1,
         "cardBan": false,
         "playerKey": "57afb7cf50c6936b6006f74f",
         "banConflicts": [],
@@ -7454,7 +8633,7 @@
             "seconds": 0,
             "goals": 3,
             "redCards": 0,
-            "yellowCards": 0
+            "yellowCards": 1
           }
         },
         "moves": [],
@@ -7498,9 +8677,102 @@
     ],
     "points": 9,
     "refFeeBalance": -40,
-    "rosterVersion": 5,
+    "rosterVersion": 6,
     "wins": 3,
-    "formerPlayers": []
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "10",
+        "name": "NIMA",
+        "playerKey": "a8eed5d5c5aaf12ff31e1043"
+      },
+      {
+        "number": "8",
+        "name": "RAHIM",
+        "playerKey": "5d4c22718e33e69a399e3edb"
+      },
+      {
+        "number": "7",
+        "name": "KHODADADI",
+        "playerKey": "2e5e87f705e1d7e90f5c0859"
+      },
+      {
+        "number": "17",
+        "name": "ABBAS",
+        "playerKey": "dc4e940ee3f9e9e9c1bfc092"
+      },
+      {
+        "number": "4",
+        "name": "AMIRALI",
+        "playerKey": "b8b7e7f4cfc57bcbde7b5b46"
+      },
+      {
+        "number": "9",
+        "name": "NASIR",
+        "playerKey": "8d985f2c2199d18ff2a43360"
+      },
+      {
+        "number": "11",
+        "name": "MOSAVIASL",
+        "playerKey": "78058057240ff74e9f3ef3e7"
+      },
+      {
+        "number": "2",
+        "name": "CHIPS",
+        "playerKey": "253debed93506383a2323512"
+      },
+      {
+        "number": "19",
+        "name": "AMIRZAREN",
+        "playerKey": "bcce0770dc2fc36b4aa7a721"
+      },
+      {
+        "number": "3",
+        "name": "MASROR",
+        "playerKey": "c31c10e54c01d11aa876be15"
+      },
+      {
+        "number": "6",
+        "name": "KHALED",
+        "playerKey": "bf5fa185fffa3031bcb1da7d"
+      },
+      {
+        "number": "30",
+        "name": "ABDULMOUNIM",
+        "playerKey": "4f265924fb5e80fa9b87c4c9"
+      },
+      {
+        "number": "5",
+        "name": "ALI DEIRY",
+        "playerKey": "fdb076ae11c9de2a2192184c"
+      },
+      {
+        "number": "1",
+        "name": "FARAHMAND MOHAMMADALI",
+        "playerKey": "c1ad8eb9fb3edf08b7fcf59f"
+      },
+      {
+        "number": "12",
+        "name": "MOHAMMAD AIMAN",
+        "playerKey": "09f847becc6f76b7e388fa71"
+      },
+      {
+        "number": "99",
+        "name": "MOHAMMAD PAKDEL",
+        "playerKey": "b29bd4bf41dca803e5b72f50"
+      },
+      {
+        "number": "21",
+        "name": "AHMED TETA OMAR EDRIS",
+        "playerKey": "57afb7cf50c6936b6006f74f"
+      },
+      {
+        "number": "20",
+        "name": "SANJAR MUSTAKOV",
+        "playerKey": "a6d9ef015045ef760536e5a5"
+      }
+    ]
   },
   "SPR": {
     "abbr": "SPR",
@@ -7509,8 +8781,8 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 7,
-    "goalsFor": 12,
+    "goalsAgainst": 10,
+    "goalsFor": 25,
     "id": "SPR",
     "level": "甲级",
     "losses": 2,
@@ -7642,7 +8914,7 @@
       },
       {
         "docId": "2431043",
-        "goals": 0,
+        "goals": 1,
         "id": "7",
         "isEligible": true,
         "name": "刘子齐",
@@ -7657,23 +8929,23 @@
         ],
         "teamStats": {
           "SPR": {
-            "games": 0,
-            "seconds": 0,
-            "goals": 0,
+            "games": 1,
+            "seconds": null,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": null,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
       },
       {
         "docId": "2424007",
-        "goals": 0,
+        "goals": 1,
         "id": "8",
         "isEligible": true,
         "name": "王奕琛 ",
@@ -7688,16 +8960,16 @@
         ],
         "teamStats": {
           "SPR": {
-            "games": 0,
-            "seconds": 0,
-            "goals": 0,
+            "games": 1,
+            "seconds": 1128,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": 1128,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -7719,16 +8991,16 @@
         ],
         "teamStats": {
           "SPR": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": 1128,
             "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": 1128,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -7750,16 +9022,16 @@
         ],
         "teamStats": {
           "SPR": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": null,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": null,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -7786,37 +9058,6 @@
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
-          }
-        },
-        "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
-        "cardSources": [],
-        "cardRemaining": 0,
-        "servedBans": []
-      },
-      {
-        "docId": "2311119",
-        "goals": 3,
-        "id": "18",
-        "isEligible": true,
-        "name": "薛梓恒",
-        "number": "18",
-        "redCards": 0,
-        "yellowCards": 2,
-        "cardBan": false,
-        "playerKey": "58cf7ea1faa0b8a86fedc86c",
-        "banConflicts": [],
-        "teamHistory": [
-          "SPR"
-        ],
-        "teamStats": {
-          "SPR": {
-            "games": 0,
-            "seconds": 0,
-            "goals": 3,
-            "redCards": 0,
-            "yellowCards": 2
           }
         },
         "moves": [],
@@ -7967,23 +9208,23 @@
         ],
         "teamStats": {
           "SPR": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": null,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": null,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
       },
       {
         "docId": "2431002",
-        "goals": 4,
+        "goals": 9,
         "id": "50",
         "isEligible": true,
         "name": "施喜强",
@@ -8000,7 +9241,7 @@
           "SPR": {
             "games": 0,
             "seconds": 0,
-            "goals": 4,
+            "goals": 9,
             "redCards": 0,
             "yellowCards": 1
           }
@@ -8060,16 +9301,16 @@
         ],
         "teamStats": {
           "SPR": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": 1128,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": 1128,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -8091,16 +9332,16 @@
         ],
         "teamStats": {
           "SPR": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": 2331,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 1
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": 2331,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -8153,6 +9394,45 @@
         ],
         "teamStats": {
           "SPR": {
+            "games": 1,
+            "seconds": null,
+            "goals": 1,
+            "redCards": 0,
+            "yellowCards": 0
+          }
+        },
+        "moves": [],
+        "seasonGames": 1,
+        "seasonSeconds": null,
+        "cardSources": [],
+        "cardRemaining": 0,
+        "servedBans": []
+      },
+      {
+        "docId": "",
+        "goals": 4,
+        "id": "30",
+        "isEligible": true,
+        "name": "陈舒简",
+        "number": "30",
+        "redCards": 0,
+        "yellowCards": 1,
+        "playerKey": "d38aa4b725049a22b4b30225",
+        "cardBan": false,
+        "banConflicts": [],
+        "teamHistory": [
+          "XZD",
+          "SPR"
+        ],
+        "teamStats": {
+          "XZD": {
+            "games": 0,
+            "seconds": 0,
+            "goals": 3,
+            "redCards": 0,
+            "yellowCards": 1
+          },
+          "SPR": {
             "games": 0,
             "seconds": 0,
             "goals": 1,
@@ -8160,7 +9440,16 @@
             "yellowCards": 0
           }
         },
-        "moves": [],
+        "moves": [
+          {
+            "from": "XZD",
+            "to": "SPR",
+            "round": 8,
+            "number": "30",
+            "at": 1798641447022,
+            "type": "转会"
+          }
+        ],
         "seasonGames": 0,
         "seasonSeconds": 0,
         "cardSources": [],
@@ -8168,11 +9457,167 @@
         "servedBans": []
       }
     ],
-    "points": 12,
-    "refFeeBalance": 15,
-    "rosterVersion": 4,
-    "wins": 4,
-    "formerPlayers": []
+    "points": 24,
+    "refFeeBalance": -5,
+    "rosterVersion": 10,
+    "wins": 8,
+    "formerPlayers": [
+      {
+        "playerKey": "58cf7ea1faa0b8a86fedc86c",
+        "name": "薛梓恒",
+        "moves": [
+          {
+            "from": "SPR",
+            "to": "XJ",
+            "round": 8,
+            "number": "18",
+            "at": 1798641447021,
+            "type": "转会"
+          }
+        ],
+        "number": "18",
+        "currentTeam": "足球小酱",
+        "rankHere": false,
+        "teamHistory": [
+          "SPR",
+          "XJ"
+        ],
+        "seasonRed": 0,
+        "seasonYellow": 4,
+        "games": 0,
+        "seconds": 0,
+        "goals": 5,
+        "redCards": 0,
+        "yellowCards": 4,
+        "teamStats": {
+          "SPR": {
+            "games": 0,
+            "seconds": 0,
+            "goals": 5,
+            "redCards": 0,
+            "yellowCards": 4
+          },
+          "XJ": {
+            "games": 0,
+            "seconds": 0,
+            "goals": 1,
+            "redCards": 0,
+            "yellowCards": 0
+          }
+        },
+        "seasonGames": 0,
+        "seasonSeconds": 0,
+        "seasonGoals": 6
+      }
+    ],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "10",
+        "name": "王唯一",
+        "playerKey": "809e872bfc9560c991d073fd"
+      },
+      {
+        "number": "1",
+        "name": "李紫腾",
+        "playerKey": "183ffb175f203e1919982fd1"
+      },
+      {
+        "number": "2",
+        "name": "田亚宸 ",
+        "playerKey": "234b10efd757f85df9980842"
+      },
+      {
+        "number": "6",
+        "name": "孙睿 ",
+        "playerKey": "50cfee066d69b35e94055053"
+      },
+      {
+        "number": "7",
+        "name": "刘子齐",
+        "playerKey": "d61608f727b3ee8c64cd8e0b"
+      },
+      {
+        "number": "8",
+        "name": "王奕琛 ",
+        "playerKey": "e9b86809373e59ff41e13753"
+      },
+      {
+        "number": "9",
+        "name": "冯睿清 ",
+        "playerKey": "cfea0a82d8f1f6b49f553b0b"
+      },
+      {
+        "number": "13",
+        "name": "连逸初",
+        "playerKey": "cf3c06bf38376c14b990dbf0"
+      },
+      {
+        "number": "17",
+        "name": "孙君诺",
+        "playerKey": "f461a6a9a61bab3a0c5a9619"
+      },
+      {
+        "number": "18",
+        "name": "薛梓恒",
+        "playerKey": "58cf7ea1faa0b8a86fedc86c"
+      },
+      {
+        "number": "19",
+        "name": "胡楼成汉",
+        "playerKey": "2dbf122f5d7479487e6220f0"
+      },
+      {
+        "number": "21",
+        "name": "王莫扬",
+        "playerKey": "1b03f37b18393341336fdc6d"
+      },
+      {
+        "number": "22",
+        "name": "郭一鸣",
+        "playerKey": "2027c439660864b375cade6f"
+      },
+      {
+        "number": "23",
+        "name": "蔡天泽",
+        "playerKey": "4e833c645b38ea776cf18710"
+      },
+      {
+        "number": "26",
+        "name": "邓梓衡",
+        "playerKey": "f9f74a32b5d9682416f39d84"
+      },
+      {
+        "number": "50",
+        "name": "施喜强",
+        "playerKey": "8a667fe03353cb56896d3cc7"
+      },
+      {
+        "number": "63",
+        "name": "李昕宇",
+        "playerKey": "4fcf4c4fb3c7d55a858d3488"
+      },
+      {
+        "number": "99",
+        "name": "孙锦阳",
+        "playerKey": "5c1b5f2716cc16f7ab154b6c"
+      },
+      {
+        "number": "24",
+        "name": "曹旭晨",
+        "playerKey": "a01df0beabf84af645115899"
+      },
+      {
+        "number": "66",
+        "name": "于世杰",
+        "playerKey": "d89ba4f8af8b2709fa01a4c6"
+      },
+      {
+        "number": "98",
+        "name": "刘子文 ",
+        "playerKey": "5481cabdc37b9e5d043c3194"
+      }
+    ]
   },
   "MDQ": {
     "abbr": "MDQ",
@@ -8181,11 +9626,11 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 17,
+    "goalsAgainst": 18,
     "goalsFor": 18,
     "id": "MDQ",
     "level": "乙级",
-    "losses": 6,
+    "losses": 7,
     "name": "蒙的全队",
     "players": [
       {
@@ -8577,16 +10022,16 @@
         ],
         "teamStats": {
           "MDQ": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": 1512,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": 1512,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -8639,16 +10084,16 @@
         ],
         "teamStats": {
           "MDQ": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": 1710,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": 1710,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -8670,16 +10115,16 @@
         ],
         "teamStats": {
           "MDQ": {
-            "games": 0,
-            "seconds": 0,
+            "games": 1,
+            "seconds": null,
             "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
         },
         "moves": [],
-        "seasonGames": 0,
-        "seasonSeconds": 0,
+        "seasonGames": 1,
+        "seasonSeconds": null,
         "cardSources": [],
         "cardRemaining": 0,
         "servedBans": []
@@ -8780,9 +10225,107 @@
     ],
     "points": 6,
     "refFeeBalance": 50,
-    "rosterVersion": 4,
+    "rosterVersion": 5,
     "wins": 2,
-    "formerPlayers": []
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "5",
+        "name": "方俣畅",
+        "playerKey": "f158272cebe6751c1d282da0"
+      },
+      {
+        "number": "19",
+        "name": "李圣珏",
+        "playerKey": "f8999cc29eac435543807232"
+      },
+      {
+        "number": "11",
+        "name": "陈俊慈",
+        "playerKey": "8bad3fe336de061b53a3ec04"
+      },
+      {
+        "number": "8",
+        "name": "顾春晓",
+        "playerKey": "b47b048844f0f5b3dbb09dda"
+      },
+      {
+        "number": "14",
+        "name": "高晨洋",
+        "playerKey": "9d27e30a876b0e4f16d1b1ef"
+      },
+      {
+        "number": "7",
+        "name": "戴子航",
+        "playerKey": "8099e2887212beeb867b5b19"
+      },
+      {
+        "number": "1",
+        "name": "徐君陶",
+        "playerKey": "6d7e4d7a469c6bfa3d9f28f9"
+      },
+      {
+        "number": "91",
+        "name": "马泽明",
+        "playerKey": "5c3421466927c9d0513d1e4c"
+      },
+      {
+        "number": "6",
+        "name": "陈兆霖",
+        "playerKey": "ee5f562a118ea486054651e6"
+      },
+      {
+        "number": "22",
+        "name": "张斯凡",
+        "playerKey": "ae2efbdb283336e653793a1b"
+      },
+      {
+        "number": "3",
+        "name": "叶梓皓",
+        "playerKey": "0aa2c41d73262636f21d8c74"
+      },
+      {
+        "number": "29",
+        "name": "党一诺",
+        "playerKey": "87bf80c89921ff265e5f139e"
+      },
+      {
+        "number": "18",
+        "name": "曹益嘉",
+        "playerKey": "6ee4a41bc485c64b7f84bd21"
+      },
+      {
+        "number": "17",
+        "name": "安世博",
+        "playerKey": "83e88a42ce154abe98b664bf"
+      },
+      {
+        "number": "4",
+        "name": "邵晨博",
+        "playerKey": "128407c8a79119be14e99389"
+      },
+      {
+        "number": "47",
+        "name": "张佳梓",
+        "playerKey": "c6f85e06716496fcd543a256"
+      },
+      {
+        "number": "30",
+        "name": "安哲远",
+        "playerKey": "bf6fdc88a322a61bfb4bb785"
+      },
+      {
+        "number": "33",
+        "name": "王昶博",
+        "playerKey": "3f3658abe739956eda60462a"
+      },
+      {
+        "number": "12",
+        "name": "李寓昊",
+        "playerKey": "01a7ecf4f8e7ebf730e4d73c"
+      }
+    ]
   },
   "XWM": {
     "abbr": "XWM",
@@ -9361,6 +10904,99 @@
     "refFeeBalance": -10,
     "rosterVersion": 2,
     "wins": 6,
-    "formerPlayers": []
+    "formerPlayers": [],
+    "transferRound": 8,
+    "beforePlayers": [
+      {
+        "number": "37",
+        "name": "徐梓航",
+        "playerKey": "00eb0fa1fc16360b8f46816f"
+      },
+      {
+        "number": "99",
+        "name": "陈昱蘅",
+        "playerKey": "79550a1249ec4cbd8b381d5a"
+      },
+      {
+        "number": "11",
+        "name": "路明昊",
+        "playerKey": "5375b160769870eeb05a932a"
+      },
+      {
+        "number": "39",
+        "name": "张梓尧",
+        "playerKey": "5cfb0b144713a873f6a3bc28"
+      },
+      {
+        "number": "26",
+        "name": "常超",
+        "playerKey": "95b3ec539dbd94224b9271bb"
+      },
+      {
+        "number": "27",
+        "name": "武岳霄",
+        "playerKey": "41f24a49a8f36b8d9828648f"
+      },
+      {
+        "number": "20",
+        "name": "毕宸睿",
+        "playerKey": "9d32e5b826ff3c5b2ff794f2"
+      },
+      {
+        "number": "28",
+        "name": "方天",
+        "playerKey": "68a1589834c129df09ae1af7"
+      },
+      {
+        "number": "22",
+        "name": "李睿",
+        "playerKey": "df43ec8f7f05a707a2c2d271"
+      },
+      {
+        "number": "3",
+        "name": "董子民",
+        "playerKey": "e2cd5fa3ade872f7c75c9eb5"
+      },
+      {
+        "number": "77",
+        "name": "刘宇博",
+        "playerKey": "29a217ca9db11319a3b72e0c"
+      },
+      {
+        "number": "10",
+        "name": "郑梓健",
+        "playerKey": "65108eb26ab49b4c65fa0724"
+      },
+      {
+        "number": "4",
+        "name": "李唯豪",
+        "playerKey": "b40e481f71ca2908bdd2f0f4"
+      },
+      {
+        "number": "5",
+        "name": "彭征桡",
+        "playerKey": "b9176d9235b9de2d299d69ca"
+      },
+      {
+        "number": "30",
+        "name": "李沛哲",
+        "playerKey": "efd7fdb1410ea549a497fa40"
+      },
+      {
+        "number": "9",
+        "name": "孔令然",
+        "playerKey": "d169ef056876e0483bfb75a2"
+      },
+      {
+        "number": "29",
+        "name": "黄雨达",
+        "playerKey": "0d4192de14cab312b1fc6c77"
+      },
+      {
+        "number": "6",
+        "name": "高佩阳",
+        "playerKey": "59fd68e01cd51cf0b9c38c02"
+      }
+    ]
   }
 }
