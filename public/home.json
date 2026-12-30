@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 102,
-  "generatedAt": 1798642444828,
+  "revision": 103,
+  "generatedAt": 1798642477059,
   "teams": [
     {
       "id": "XZT",
@@ -1343,16 +1343,19 @@
     },
     {
       "id": "legacy-0030",
-      "time": "2026-11-02T17:00+08:00",
+      "time": "2026-11-02T09:00:00.000Z",
       "team1": "SPR",
       "team2": "BQB",
       "upcoming": false,
       "score": "3:1",
-      "version": 3,
+      "version": 4,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "赵立强",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -2087,7 +2090,7 @@
       "captain": "申沛文",
       "depositBalance": 40,
       "refFeeBalance": 70,
-      "rosterVersion": 8,
+      "rosterVersion": 9,
       "rows": []
     },
     {

@@ -4183,12 +4183,12 @@
         "docId": "2618040",
         "goals": 0,
         "id": "15",
-        "isEligible": false,
+        "isEligible": true,
         "name": "承茂森",
         "number": "15",
         "redCards": 2,
         "yellowCards": 0,
-        "cardBan": true,
+        "cardBan": false,
         "playerKey": "9a4141c89ac69dc1c1c8bdeb",
         "banConflicts": [],
         "teamHistory": [
@@ -4206,10 +4206,8 @@
         "moves": [],
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "cardSources": [
-          "legacy-0021"
-        ],
-        "cardRemaining": 1,
+        "cardSources": [],
+        "cardRemaining": 0,
         "servedBans": [
           {
             "matchId": "legacy-0012",
@@ -4219,6 +4217,15 @@
             "extraSince": null,
             "card": true,
             "cardMatch": "legacy-0004"
+          },
+          {
+            "matchId": "legacy-0030",
+            "round": 5,
+            "teamId": "BQB",
+            "extra": false,
+            "extraSince": null,
+            "card": true,
+            "cardMatch": "legacy-0021"
           }
         ]
       },
@@ -4349,7 +4356,7 @@
     ],
     "points": 4,
     "refFeeBalance": 70,
-    "rosterVersion": 8,
+    "rosterVersion": 9,
     "wins": 1,
     "formerPlayers": [],
     "transferRound": 8,

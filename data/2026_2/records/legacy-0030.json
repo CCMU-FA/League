@@ -1,7 +1,7 @@
 {
   "eventSchema": 2,
   "id": "legacy-0030",
-  "time": "2026-11-02T17:00+08:00",
+  "time": "2026-11-02T09:00:00.000Z",
   "eventOrder": "time",
   "team1Name": "SPIRIT",
   "team1Goal": 3,
@@ -321,9 +321,15 @@
     "score": "3:1",
     "team1": "SPR",
     "team2": "BQB",
-    "time": "2026-11-02T17:00+08:00",
+    "time": "2026-11-02T09:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3
-  }
+    "version": 4,
+    "round": 5,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
+  },
+  "round": 5
 }
