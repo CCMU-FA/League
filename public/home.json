@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 143,
-  "generatedAt": 1798644841114,
+  "revision": 144,
+  "generatedAt": 1798644870961,
   "teams": [
     {
       "id": "XZT",
@@ -2521,14 +2521,14 @@
     },
     {
       "id": "legacy-0024",
-      "round": 3,
+      "round": 5,
       "resultKind": "normal",
       "time": "2026-10-26T10:00:00.000Z",
       "team1": "XJ",
       "team2": "XZT",
       "upcoming": false,
       "score": "4:0",
-      "version": 4,
+      "version": 5,
       "location": "",
       "venue": "",
       "notes": "",
