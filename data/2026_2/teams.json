@@ -4236,7 +4236,7 @@
           },
           {
             "matchId": "legacy-0030",
-            "round": 5,
+            "round": 3,
             "teamId": "BQB",
             "extra": false,
             "extraSince": null,
@@ -4374,7 +4374,7 @@
     ],
     "points": 4,
     "refFeeBalance": 70,
-    "rosterVersion": 11,
+    "rosterVersion": 12,
     "wins": 1,
     "formerPlayers": [],
     "transferRound": 8,
