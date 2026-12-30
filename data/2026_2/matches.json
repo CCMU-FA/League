@@ -723,15 +723,18 @@
     "id": "179002786698928",
     "location": "",
     "notes": "",
-    "referee": "",
+    "referee": "王巍",
     "team1": "XZT",
     "team2": "SPR",
     "time": "2026-12-01T09:54:09.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 2,
+    "version": 3,
     "resultKind": "normal",
-    "score": "0:5"
+    "score": "0:5",
+    "round": 4,
+    "refFee": 40,
+    "manualFee": false
   },
   {
     "assistRefs": "",

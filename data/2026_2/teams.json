@@ -327,12 +327,12 @@
         "docId": "2314009",
         "goals": 0,
         "id": "47",
-        "isEligible": false,
+        "isEligible": true,
         "name": "李炳涵",
         "number": "47",
         "redCards": 1,
         "yellowCards": 0,
-        "cardBan": true,
+        "cardBan": false,
         "playerKey": "f7ddb6e0953329c930cdcd6f",
         "banConflicts": [],
         "teamHistory": [
@@ -350,11 +350,19 @@
         "moves": [],
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "cardSources": [
-          "179002786698937"
-        ],
-        "cardRemaining": 1,
-        "servedBans": []
+        "cardSources": [],
+        "cardRemaining": 0,
+        "servedBans": [
+          {
+            "matchId": "179002786698928",
+            "round": 4,
+            "teamId": "XZT",
+            "extra": false,
+            "extraSince": null,
+            "card": true,
+            "cardMatch": "179002786698937"
+          }
+        ]
       },
       {
         "docId": "2511108",
@@ -637,8 +645,8 @@
       }
     ],
     "points": 9,
-    "refFeeBalance": 60,
-    "rosterVersion": 11,
+    "refFeeBalance": 40,
+    "rosterVersion": 12,
     "wins": 3,
     "formerPlayers": [],
     "transferRound": 8,
@@ -1360,6 +1368,7 @@
         "cardBan": true,
         "playerKey": "58cf7ea1faa0b8a86fedc86c",
         "banConflicts": [
+          "179002786698928",
           "my9tpy05-ymtjfqdud3n-8xpgit5dwm7"
         ],
         "teamHistory": [
@@ -1403,7 +1412,7 @@
     ],
     "points": 28,
     "refFeeBalance": -5,
-    "rosterVersion": 18,
+    "rosterVersion": 22,
     "wins": 9,
     "formerPlayers": [],
     "transferRound": 8,
@@ -9458,7 +9467,7 @@
       }
     ],
     "points": 24,
-    "refFeeBalance": 50,
+    "refFeeBalance": 30,
     "rosterVersion": 12,
     "wins": 8,
     "formerPlayers": [
