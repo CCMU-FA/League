@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 72,
-  "generatedAt": 1798615604906,
+  "revision": 73,
+  "generatedAt": 1798615728477,
   "teams": [
     {
       "id": "XZT",
@@ -792,19 +792,20 @@
       "referee": "赵立强",
       "assistRefs": "",
       "refFee": 40,
-      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
     {
       "id": "legacy-0002",
-      "time": "2026-09-15T18:24+08:00",
+      "time": "2026-09-15T10:24:00.000Z",
       "team1": "MDQ",
       "team2": "ZDY",
       "upcoming": false,
       "score": "0:5",
-      "version": 2,
+      "version": 3,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "张兴源",
       "assistRefs": "",
       "refFee": 30,
