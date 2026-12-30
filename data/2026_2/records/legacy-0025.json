@@ -3,7 +3,7 @@
   "eventSchema": 2,
   "id": "legacy-0025",
   "time": "2026-10-28T08:00:00.000Z",
-  "eventOrder": "time",
+  "eventOrder": "manual",
   "team1Starters": [],
   "team1Lineup": [],
   "team1Name": "PASARGAD",
@@ -23,6 +23,18 @@
       "time": "0:00",
       "duration": "0:00",
       "editTime": "16:27:36",
+      "content": "",
+      "playerNumber": "",
+      "note": ""
+    },
+    {
+      "team": "C",
+      "eventType": "停止🚩",
+      "type": "停止🚩",
+      "id": 2,
+      "time": "25:57",
+      "duration": "25:57",
+      "editTime": "16:53:35",
       "content": "",
       "playerNumber": "",
       "note": ""
@@ -52,21 +64,9 @@
       "teamAbbr": "PSG",
       "goalTeamAbbr": "PSG",
       "playerId": "2",
-      "note": "",
       "playerName": "CHIPS",
+      "note": "",
       "playerKey": "253debed93506383a2323512"
-    },
-    {
-      "team": "C",
-      "eventType": "停止🚩",
-      "type": "停止🚩",
-      "id": 2,
-      "time": "25:57",
-      "duration": "25:57",
-      "editTime": "16:53:35",
-      "content": "",
-      "playerNumber": "",
-      "note": ""
     },
     {
       "team": "B",
@@ -109,8 +109,8 @@
       "teamAbbr": "SPR",
       "goalTeamAbbr": "SPR",
       "playerId": "50",
-      "note": "",
       "playerName": "施喜强",
+      "note": "",
       "playerKey": "8a667fe03353cb56896d3cc7"
     },
     {
@@ -126,8 +126,8 @@
       "teamAbbr": "SPR",
       "goalTeamAbbr": "SPR",
       "playerId": "50",
-      "note": "",
       "playerName": "施喜强",
+      "note": "",
       "playerKey": "8a667fe03353cb56896d3cc7"
     },
     {
@@ -263,7 +263,7 @@
     "time": "2026-10-28T08:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 4,
+    "version": 5,
     "round": 2,
     "resultKind": "normal",
     "location": "",

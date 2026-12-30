@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 99,
-  "generatedAt": 1798642163579,
+  "revision": 100,
+  "generatedAt": 1798642272764,
   "teams": [
     {
       "id": "XZT",
@@ -1267,7 +1267,7 @@
       "team2": "SPR",
       "upcoming": false,
       "score": "1:2",
-      "version": 4,
+      "version": 5,
       "location": "",
       "venue": "",
       "notes": "",
