@@ -1,5 +1,5 @@
 {
-  "round": 8,
+  "round": 9,
   "eventSchema": 2,
   "id": "my9tpy05-ymtjfqdud3n-8xpgit5dwm7",
   "time": "2026-12-02T09:24:00.000Z",
@@ -295,18 +295,18 @@
   "summary": {
     "id": "my9tpy05-ymtjfqdud3n-8xpgit5dwm7",
     "resultKind": "normal",
-    "round": 8,
+    "round": 9,
     "team1": "XJ",
     "team2": "QX",
     "time": "2026-12-02T09:24:00.000Z",
     "upcoming": false,
-    "version": 3,
+    "version": 4,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": 40,
-    "manualFee": false,
+    "manualFee": true,
     "score": "4:0",
     "referee": "张家齐",
     "assistRefs": ""
