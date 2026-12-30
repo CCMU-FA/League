@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 119,
-  "generatedAt": 1798643862222,
+  "revision": 120,
+  "generatedAt": 1798643943867,
   "teams": [
     {
       "id": "XZT",
@@ -2841,18 +2841,21 @@
     },
     {
       "id": "179002786698917",
+      "round": 7,
       "resultKind": "normal",
       "time": "2026-11-20T09:28:35.000Z",
       "team1": "XZT",
       "team2": "QX",
       "upcoming": false,
       "score": "2:1",
-      "version": 12,
+      "version": 13,
       "location": "",
       "venue": "",
       "notes": "",
       "referee": "王巍",
       "assistRefs": "",
+      "refFee": null,
+      "manualFee": false,
       "change": null,
       "timeHistory": [
         {
