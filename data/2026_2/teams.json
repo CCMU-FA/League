@@ -1368,6 +1368,7 @@
         "cardBan": true,
         "playerKey": "58cf7ea1faa0b8a86fedc86c",
         "banConflicts": [
+          "179002786698920",
           "179002786698928",
           "my9tpy05-ymtjfqdud3n-8xpgit5dwm7"
         ],
@@ -1412,7 +1413,7 @@
     ],
     "points": 28,
     "refFeeBalance": -5,
-    "rosterVersion": 22,
+    "rosterVersion": 26,
     "wins": 9,
     "formerPlayers": [],
     "transferRound": 8,
