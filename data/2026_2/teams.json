@@ -2377,7 +2377,7 @@
       },
       {
         "docId": "",
-        "goals": 9,
+        "goals": 14,
         "id": "7",
         "isEligible": true,
         "name": "里扎别克·胡斯曼",
@@ -2394,7 +2394,7 @@
           "BGT": {
             "games": 0,
             "seconds": 0,
-            "goals": 9,
+            "goals": 14,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -2511,8 +2511,8 @@
         "cardRemaining": 0,
         "servedBans": [
           {
-            "matchId": "legacy-0027",
-            "round": 4,
+            "matchId": "legacy-0019",
+            "round": 5,
             "teamId": "BGT",
             "extra": false,
             "extraSince": null,
@@ -2988,8 +2988,8 @@
       }
     ],
     "points": 14,
-    "refFeeBalance": 35,
-    "rosterVersion": 9,
+    "refFeeBalance": 90,
+    "rosterVersion": 10,
     "wins": 4,
     "formerPlayers": [],
     "transferRound": 8,
@@ -7507,12 +7507,12 @@
         "docId": "",
         "goals": 0,
         "id": "27",
-        "isEligible": false,
+        "isEligible": true,
         "name": "王健行",
         "number": "27",
         "redCards": 0,
-        "yellowCards": 3,
-        "cardBan": true,
+        "yellowCards": 4,
+        "cardBan": false,
         "playerKey": "32d13ba0eb7d2699c5b216aa",
         "banConflicts": [],
         "teamHistory": [
@@ -7524,17 +7524,25 @@
             "seconds": 0,
             "goals": 0,
             "redCards": 0,
-            "yellowCards": 3
+            "yellowCards": 4
           }
         },
         "moves": [],
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "cardSources": [
-          "ref-2026-12-21-XZT-XZD"
-        ],
-        "cardRemaining": 1,
-        "servedBans": []
+        "cardSources": [],
+        "cardRemaining": 0,
+        "servedBans": [
+          {
+            "matchId": "ref-2026-11-11-XZD-SPR",
+            "round": 7,
+            "teamId": "XZD",
+            "extra": false,
+            "extraSince": null,
+            "card": true,
+            "cardMatch": "legacy-0032"
+          }
+        ]
       },
       {
         "docId": "",
@@ -7972,8 +7980,8 @@
       }
     ],
     "points": 7,
-    "refFeeBalance": 20,
-    "rosterVersion": 5,
+    "refFeeBalance": 75,
+    "rosterVersion": 6,
     "wins": 2,
     "formerPlayers": [
       {

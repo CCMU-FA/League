@@ -72,20 +72,26 @@
     "assistRefs": "",
     "change": null,
     "id": "legacy-0019",
-    "refFee": 150,
+    "refFee": 40,
     "referee": "赵立强",
     "score": "5:0",
     "team1": "BGT",
     "team2": "XZD",
-    "time": "2026-10-22T18:00+08:00",
+    "time": "2026-10-22T10:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 5,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
   },
   "team1Goal": 5,
   "team1Name": "黑山羊",
   "team2Goal": 0,
   "team2Name": "海底小纵队",
-  "time": "2026-10-22T18:00+08:00",
-  "eventSchema": 2
+  "time": "2026-10-22T10:00:00.000Z",
+  "eventSchema": 2,
+  "round": 5
 }

@@ -282,15 +282,20 @@
     "assistRefs": "",
     "change": null,
     "id": "legacy-0019",
-    "refFee": 150,
+    "refFee": 40,
     "referee": "赵立强",
     "score": "5:0",
     "team1": "BGT",
     "team2": "XZD",
-    "time": "2026-10-22T18:00+08:00",
+    "time": "2026-10-22T10:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 2
+    "version": 3,
+    "round": 5,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
   },
   {
     "assistRefs": "",
@@ -641,11 +646,12 @@
     "time": "2026-11-08T10:28:00.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 3,
+    "version": 4,
     "refFee": 40,
     "score": "3:3",
-    "manualFee": false,
-    "resultKind": "normal"
+    "manualFee": true,
+    "resultKind": "normal",
+    "round": 6
   },
   {
     "assistRefs": "",

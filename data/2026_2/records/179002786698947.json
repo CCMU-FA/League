@@ -320,10 +320,12 @@
     "time": "2026-11-08T10:28:00.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 3,
+    "version": 4,
     "refFee": 40,
     "score": "3:3",
-    "manualFee": false,
-    "resultKind": "normal"
-  }
+    "manualFee": true,
+    "resultKind": "normal",
+    "round": 6
+  },
+  "round": 6
 }
