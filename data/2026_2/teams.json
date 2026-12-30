@@ -2987,10 +2987,10 @@
         "servedBans": []
       }
     ],
-    "points": 17,
+    "points": 29,
     "refFeeBalance": 70,
     "rosterVersion": 10,
-    "wins": 5,
+    "wins": 9,
     "formerPlayers": [],
     "transferRound": 8,
     "beforePlayers": [
@@ -6743,10 +6743,10 @@
         "servedBans": []
       }
     ],
-    "points": 10,
+    "points": 22,
     "refFeeBalance": -10,
     "rosterVersion": 9,
-    "wins": 3,
+    "wins": 7,
     "formerPlayers": [],
     "transferRound": 8,
     "beforePlayers": [
@@ -9516,10 +9516,10 @@
         "servedBans": []
       }
     ],
-    "points": 24,
+    "points": 36,
     "refFeeBalance": -10,
     "rosterVersion": 18,
-    "wins": 8,
+    "wins": 12,
     "formerPlayers": [
       {
         "playerKey": "58cf7ea1faa0b8a86fedc86c",
