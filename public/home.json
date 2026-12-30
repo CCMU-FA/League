@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 85,
-  "generatedAt": 1798616121263,
+  "revision": 87,
+  "generatedAt": 1798616151332,
   "teams": [
     {
       "id": "XZT",
@@ -799,6 +799,7 @@
       "referee": "赵立强",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -968,6 +969,7 @@
       "referee": "杨恒",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1120,6 +1122,7 @@
       "referee": "张家齐",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1152,6 +1155,7 @@
       "referee": "刘俊辉",
       "assistRefs": "",
       "refFee": 30,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1199,6 +1203,7 @@
       "referee": "张兴源",
       "assistRefs": "都熠桐",
       "refFee": 150,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1269,11 +1274,14 @@
       "team2": "XJ",
       "upcoming": false,
       "score": "0:4",
-      "version": 3,
+      "version": 4,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "张兴源",
       "assistRefs": "",
       "refFee": 30,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -1306,6 +1314,7 @@
       "referee": "佧米力江",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": false,
       "change": null,
       "timeHistory": []
     },
@@ -1580,6 +1589,7 @@
       "referee": "",
       "assistRefs": "",
       "refFee": null,
+      "manualFee": false,
       "change": null,
       "timeHistory": []
     },
@@ -1692,13 +1702,14 @@
       "team2": "XJ",
       "upcoming": false,
       "score": "0:3",
-      "version": 6,
+      "version": 7,
       "location": "南操场",
       "venue": "南操场",
       "notes": "",
       "referee": "张兴源",
       "assistRefs": "都熠桐、王巍",
       "refFee": 50,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },

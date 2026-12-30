@@ -129,8 +129,12 @@
     "time": "2026-11-09T09:18:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3,
+    "version": 4,
     "manualFee": true,
-    "resultKind": "normal"
-  }
+    "resultKind": "normal",
+    "round": 7,
+    "location": "",
+    "notes": ""
+  },
+  "round": 7
 }
