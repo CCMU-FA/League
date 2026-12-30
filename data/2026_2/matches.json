@@ -659,12 +659,12 @@
     "time": "2026-11-08T10:28:00.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 5,
+    "version": 6,
     "refFee": 40,
     "score": "3:3",
     "manualFee": true,
     "resultKind": "normal",
-    "round": 7
+    "round": 6
   },
   {
     "assistRefs": "",
@@ -694,7 +694,7 @@
     "time": "2026-11-20T09:28:35.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 16,
+    "version": 17,
     "timeHistory": [
       {
         "teamId": "QX",
@@ -706,7 +706,7 @@
     ],
     "resultKind": "normal",
     "score": "2:1",
-    "round": 6,
+    "round": 5,
     "refFee": null,
     "manualFee": false
   },
