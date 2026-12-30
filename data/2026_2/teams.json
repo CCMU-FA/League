@@ -6169,11 +6169,11 @@
     "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 29,
+    "goalsAgainst": 23,
     "goalsFor": 16,
     "id": "QX",
     "level": "甲级",
-    "losses": 7,
+    "losses": 6,
     "name": "七喜",
     "players": [
       {
@@ -6735,10 +6735,10 @@
         "servedBans": []
       }
     ],
-    "points": 7,
+    "points": 10,
     "refFeeBalance": -10,
     "rosterVersion": 9,
-    "wins": 2,
+    "wins": 3,
     "formerPlayers": [],
     "transferRound": 8,
     "beforePlayers": [
@@ -8141,10 +8141,10 @@
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 23,
-    "goalsFor": 17,
+    "goalsFor": 11,
     "id": "PSG",
     "level": "甲级",
-    "losses": 5,
+    "losses": 6,
     "name": "PASARGAD",
     "players": [
       {
@@ -8726,10 +8726,10 @@
         "servedBans": []
       }
     ],
-    "points": 9,
+    "points": 6,
     "refFeeBalance": -5,
     "rosterVersion": 8,
-    "wins": 3,
+    "wins": 2,
     "formerPlayers": [],
     "transferRound": 8,
     "beforePlayers": [

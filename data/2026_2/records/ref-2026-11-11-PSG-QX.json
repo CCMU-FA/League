@@ -1,10 +1,15 @@
 {
+  "round": 4,
   "eventSchema": 2,
   "id": "ref-2026-11-11-PSG-QX",
   "time": "2026-11-11T09:14:18.000Z",
   "eventOrder": "time",
+  "team1Starters": [],
+  "team1Lineup": [],
   "team1Name": "PASARGAD",
-  "team1Goal": 6,
+  "team1Goal": 0,
+  "team2Starters": [],
+  "team2Lineup": [],
   "team2Name": "七喜",
   "team2Goal": 3,
   "timeForPlus": null,
@@ -19,7 +24,8 @@
       "duration": "0:00",
       "editTime": "17:14:18",
       "content": "",
-      "playerNumber": ""
+      "playerNumber": "",
+      "note": ""
     },
     {
       "team": "A",
@@ -30,11 +36,12 @@
       "editTime": "17:21:35",
       "content": "",
       "playerNumber": "9",
-      "playerName": "NASIR",
       "type": "进球",
       "teamAbbr": "PSG",
       "goalTeamAbbr": "PSG",
       "playerId": "9",
+      "playerName": "NASIR",
+      "note": "",
       "playerKey": "8d985f2c2199d18ff2a43360"
     },
     {
@@ -46,11 +53,12 @@
       "editTime": "17:24:56",
       "content": "",
       "playerNumber": "11",
-      "playerName": "MOSAVIASL",
       "type": "进球",
       "teamAbbr": "PSG",
       "goalTeamAbbr": "PSG",
       "playerId": "11",
+      "playerName": "MOSAVIASL",
+      "note": "",
       "playerKey": "78058057240ff74e9f3ef3e7"
     },
     {
@@ -62,25 +70,27 @@
       "editTime": "17:35:26",
       "content": "",
       "playerNumber": "5",
-      "playerName": "ALI DEIRY",
       "type": "进球",
       "teamAbbr": "PSG",
       "goalTeamAbbr": "PSG",
       "playerId": "5",
+      "playerName": "ALI DEIRY",
+      "note": "",
       "playerKey": "fdb076ae11c9de2a2192184c"
     },
     {
       "team": "B",
-      "eventType": "换人🙎🏻‍♂️",
+      "eventType": "换人",
       "id": 5,
       "time": "21:30",
       "duration": "21:30",
       "editTime": "17:35:49",
       "content": "1",
       "playerNumber": "",
-      "type": "换人🙎🏻‍♂️",
+      "type": "换人",
       "teamAbbr": "QX",
-      "goalTeamAbbr": "QX"
+      "goalTeamAbbr": "QX",
+      "note": "1"
     },
     {
       "team": "A",
@@ -91,12 +101,27 @@
       "editTime": "17:39:46",
       "content": "",
       "playerNumber": "11",
-      "playerName": "MOSAVIASL",
       "type": "黄牌",
       "teamAbbr": "PSG",
       "goalTeamAbbr": "PSG",
       "playerId": "11",
+      "playerName": "MOSAVIASL",
+      "note": "",
       "playerKey": "78058057240ff74e9f3ef3e7"
+    },
+    {
+      "team": "A",
+      "eventType": "换人",
+      "id": 8,
+      "time": "29:57",
+      "duration": "29:57",
+      "editTime": "17:52:09",
+      "content": "1",
+      "playerNumber": "",
+      "type": "换人",
+      "teamAbbr": "PSG",
+      "goalTeamAbbr": "PSG",
+      "note": "1"
     },
     {
       "team": "C",
@@ -107,20 +132,8 @@
       "duration": "29:57",
       "editTime": "17:44:17",
       "content": "",
-      "playerNumber": ""
-    },
-    {
-      "team": "A",
-      "eventType": "换人🙎🏻‍♂️",
-      "id": 8,
-      "time": "29:57",
-      "duration": "29:57",
-      "editTime": "17:52:09",
-      "content": "1",
       "playerNumber": "",
-      "type": "换人🙎🏻‍♂️",
-      "teamAbbr": "PSG",
-      "goalTeamAbbr": "PSG"
+      "note": ""
     },
     {
       "team": "C",
@@ -131,7 +144,8 @@
       "duration": "25:00",
       "editTime": "17:52:56",
       "content": "",
-      "playerNumber": ""
+      "playerNumber": "",
+      "note": ""
     },
     {
       "team": "A",
@@ -142,11 +156,12 @@
       "editTime": "17:53:59",
       "content": "",
       "playerNumber": "11",
-      "playerName": "MOSAVIASL",
       "type": "进球",
       "teamAbbr": "PSG",
       "goalTeamAbbr": "PSG",
       "playerId": "11",
+      "playerName": "MOSAVIASL",
+      "note": "",
       "playerKey": "78058057240ff74e9f3ef3e7"
     },
     {
@@ -158,11 +173,12 @@
       "editTime": "17:57:37",
       "content": "",
       "playerNumber": "4",
-      "playerName": "卞宇航",
       "type": "进球",
       "teamAbbr": "QX",
       "goalTeamAbbr": "QX",
       "playerId": "4",
+      "playerName": "卞宇航",
+      "note": "",
       "playerKey": "4cd8d71402ee732ca3d0a1df"
     },
     {
@@ -174,11 +190,12 @@
       "editTime": "17:58:40",
       "content": "",
       "playerNumber": "20",
-      "playerName": "阿卜杜哈力克·吐尔逊",
       "type": "进球",
       "teamAbbr": "QX",
       "goalTeamAbbr": "QX",
       "playerId": "20",
+      "playerName": "阿卜杜哈力克·吐尔逊",
+      "note": "",
       "playerKey": "f2065374018fe574d1c8aa98"
     },
     {
@@ -190,11 +207,12 @@
       "editTime": "18:00:55",
       "content": "",
       "playerNumber": "11",
-      "playerName": "MOSAVIASL",
       "type": "进球",
       "teamAbbr": "PSG",
       "goalTeamAbbr": "PSG",
       "playerId": "11",
+      "playerName": "MOSAVIASL",
+      "note": "",
       "playerKey": "78058057240ff74e9f3ef3e7"
     },
     {
@@ -206,25 +224,27 @@
       "editTime": "18:02:31",
       "content": "",
       "playerNumber": "3",
-      "playerName": "MASROR",
       "type": "黄牌",
       "teamAbbr": "PSG",
       "goalTeamAbbr": "PSG",
       "playerId": "3",
+      "playerName": "MASROR",
+      "note": "",
       "playerKey": "c31c10e54c01d11aa876be15"
     },
     {
       "team": "A",
-      "eventType": "换人🙎🏻‍♂️",
+      "eventType": "换人",
       "id": 15,
       "time": "37:53",
       "duration": "37:53",
       "editTime": "18:05:51",
       "content": "1",
       "playerNumber": "",
-      "type": "换人🙎🏻‍♂️",
+      "type": "换人",
       "teamAbbr": "PSG",
-      "goalTeamAbbr": "PSG"
+      "goalTeamAbbr": "PSG",
+      "note": "1"
     },
     {
       "team": "A",
@@ -235,11 +255,12 @@
       "editTime": "18:16:10",
       "content": "",
       "playerNumber": "6",
-      "playerName": "KHALED",
       "type": "进球",
       "teamAbbr": "PSG",
       "goalTeamAbbr": "PSG",
       "playerId": "6",
+      "playerName": "KHALED",
+      "note": "",
       "playerKey": "bf5fa185fffa3031bcb1da7d"
     },
     {
@@ -251,11 +272,12 @@
       "editTime": "18:20:24",
       "content": "",
       "playerNumber": "4",
-      "playerName": "卞宇航",
       "type": "进球",
       "teamAbbr": "QX",
       "goalTeamAbbr": "QX",
       "playerId": "4",
+      "playerName": "卞宇航",
+      "note": "",
       "playerKey": "4cd8d71402ee732ca3d0a1df"
     },
     {
@@ -267,7 +289,8 @@
       "duration": "53:24",
       "editTime": "18:21:21",
       "content": "",
-      "playerNumber": ""
+      "playerNumber": "",
+      "note": ""
     }
   ],
   "disciplineVersion": 1,
@@ -475,18 +498,17 @@
     "team2": "QX",
     "time": "2026-11-11T09:14:18.000Z",
     "upcoming": false,
-    "version": 4,
+    "version": 5,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": 40,
-    "score": "6:3",
+    "score": "0:3",
     "resultKind": "normal",
     "manualFee": true,
     "round": 4,
     "referee": "赵立强",
     "assistRefs": ""
-  },
-  "round": 4
+  }
 }
