@@ -7,7 +7,7 @@
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 19,
-    "goalsFor": 10,
+    "goalsFor": 13,
     "id": "XZT",
     "level": "甲级",
     "losses": 5,
@@ -644,10 +644,10 @@
         "servedBans": []
       }
     ],
-    "points": 9,
+    "points": 12,
     "refFeeBalance": 20,
     "rosterVersion": 16,
-    "wins": 3,
+    "wins": 4,
     "formerPlayers": [],
     "transferRound": 8,
     "beforePlayers": [
@@ -8148,11 +8148,11 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 23,
+    "goalsAgainst": 26,
     "goalsFor": 11,
     "id": "PSG",
     "level": "甲级",
-    "losses": 6,
+    "losses": 7,
     "name": "PASARGAD",
     "players": [
       {

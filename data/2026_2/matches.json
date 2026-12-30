@@ -1185,5 +1185,24 @@
     "change": null,
     "referee": "",
     "assistRefs": ""
+  },
+  {
+    "id": "myafpyah-3yv269e59un-ba9opn1gsvg",
+    "resultKind": "forfeit",
+    "round": null,
+    "team1": "XZT",
+    "team2": "PSG",
+    "time": "2026-11-04T10:00:00.000Z",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "manualFee": false,
+    "score": "3:0",
+    "referee": "",
+    "assistRefs": ""
   }
 ]
