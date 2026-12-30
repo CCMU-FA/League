@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 124,
-  "generatedAt": 1798644090961,
+  "revision": 125,
+  "generatedAt": 1798644120982,
   "teams": [
     {
       "id": "XZT",
@@ -2216,16 +2216,21 @@
     },
     {
       "id": "legacy-0006",
-      "time": "2026-09-18T17:16+08:00",
+      "round": 2,
+      "resultKind": "normal",
+      "time": "2026-09-18T09:16:00.000Z",
       "team1": "QX",
       "team2": "XZD",
       "upcoming": false,
       "score": "2:1",
-      "version": 3,
+      "version": 4,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "赵立强",
       "assistRefs": "",
       "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -3607,7 +3612,7 @@
       "captain": "王唯一",
       "depositBalance": 100,
       "refFeeBalance": -10,
-      "rosterVersion": 12,
+      "rosterVersion": 14,
       "rows": [
         [
           "7",

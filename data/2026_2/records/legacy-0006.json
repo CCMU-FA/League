@@ -1,7 +1,7 @@
 {
   "eventSchema": 2,
   "id": "legacy-0006",
-  "time": "2026-09-18T17:16+08:00",
+  "time": "2026-09-18T09:16:00.000Z",
   "eventOrder": "time",
   "team1Name": "七喜",
   "team1Goal": 2,
@@ -315,9 +315,15 @@
     "score": "2:1",
     "team1": "QX",
     "team2": "XZD",
-    "time": "2026-09-18T17:16+08:00",
+    "time": "2026-09-18T09:16:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3
-  }
+    "version": 4,
+    "round": 2,
+    "resultKind": "normal",
+    "location": "",
+    "notes": "",
+    "manualFee": true
+  },
+  "round": 2
 }
