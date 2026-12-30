@@ -475,14 +475,16 @@
     "team2": "QX",
     "time": "2026-11-11T09:14:18.000Z",
     "upcoming": false,
-    "version": 2,
+    "version": 3,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
-    "refFee": null,
+    "refFee": 40,
     "score": "6:3",
-    "referee": "",
+    "resultKind": "normal",
+    "manualFee": false,
+    "referee": "赵立强",
     "assistRefs": ""
   }
 }

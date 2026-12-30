@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 123,
-  "generatedAt": 1798644033806,
+  "revision": 124,
+  "generatedAt": 1798644090961,
   "teams": [
     {
       "id": "XZT",
@@ -3018,18 +3018,20 @@
     },
     {
       "id": "ref-2026-11-11-PSG-QX",
+      "resultKind": "normal",
       "time": "2026-11-11T09:14:18.000Z",
       "team1": "PSG",
       "team2": "QX",
       "upcoming": false,
       "score": "6:3",
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
       "notes": "",
-      "referee": "",
+      "referee": "赵立强",
       "assistRefs": "",
-      "refFee": null,
+      "refFee": 40,
+      "manualFee": false,
       "change": null,
       "timeHistory": []
     },
@@ -3528,7 +3530,7 @@
       "id": "QX",
       "captain": "杨轹文",
       "depositBalance": 100,
-      "refFeeBalance": 10,
+      "refFeeBalance": -10,
       "rosterVersion": 8,
       "rows": [
         [
@@ -3596,7 +3598,7 @@
       "id": "PSG",
       "captain": "NIMA",
       "depositBalance": 70,
-      "refFeeBalance": 15,
+      "refFeeBalance": -5,
       "rosterVersion": 8,
       "rows": []
     },
