@@ -914,7 +914,7 @@
       },
       {
         "docId": "",
-        "goals": 1,
+        "goals": 2,
         "id": "11",
         "isEligible": true,
         "name": "张历延",
@@ -931,7 +931,7 @@
           "XJ": {
             "games": 0,
             "seconds": 0,
-            "goals": 1,
+            "goals": 2,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -1224,7 +1224,7 @@
       },
       {
         "docId": "",
-        "goals": 2,
+        "goals": 1,
         "id": "14",
         "isEligible": true,
         "name": "陆辰",
@@ -1241,7 +1241,7 @@
           "XJ": {
             "games": 0,
             "seconds": 0,
-            "goals": 2,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -1256,7 +1256,7 @@
     ],
     "points": 28,
     "refFeeBalance": -5,
-    "rosterVersion": 12,
+    "rosterVersion": 13,
     "wins": 9,
     "formerPlayers": []
   },

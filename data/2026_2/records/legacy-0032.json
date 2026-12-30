@@ -1,4 +1,5 @@
 {
+  "round": 7,
   "eventSchema": 2,
   "id": "legacy-0032",
   "time": "2026-11-09T09:18:00.000Z",
@@ -24,8 +25,8 @@
       "teamAbbr": "XJ",
       "goalTeamAbbr": "XJ",
       "playerId": "10",
-      "note": "进球⚽️",
       "playerName": "孙铭远",
+      "note": "进球⚽️",
       "playerKey": "63ddb5f7b12f57912fa6ed3a"
     },
     {
@@ -38,8 +39,8 @@
       "teamAbbr": "XZD",
       "goalTeamAbbr": "XZD",
       "playerId": "10",
-      "note": "黄牌🟨",
       "playerName": "陈舒简",
+      "note": "黄牌🟨",
       "playerKey": "d38aa4b725049a22b4b30225"
     },
     {
@@ -52,8 +53,8 @@
       "teamAbbr": "XJ",
       "goalTeamAbbr": "XJ",
       "playerId": "26",
-      "note": "进球⚽️",
       "playerName": "周湛钊",
+      "note": "进球⚽️",
       "playerKey": "19110a0db4c5856b8403102d"
     },
     {
@@ -66,8 +67,8 @@
       "teamAbbr": "XZD",
       "goalTeamAbbr": "XZD",
       "playerId": "27",
-      "note": "黄牌🟨",
       "playerName": "王健行",
+      "note": "黄牌🟨",
       "playerKey": "32d13ba0eb7d2699c5b216aa"
     },
     {
@@ -80,8 +81,8 @@
       "teamAbbr": "XJ",
       "goalTeamAbbr": "XJ",
       "playerId": "10",
-      "note": "黄牌🟨",
       "playerName": "孙铭远",
+      "note": "黄牌🟨",
       "playerKey": "63ddb5f7b12f57912fa6ed3a"
     },
     {
@@ -94,8 +95,8 @@
       "teamAbbr": "XJ",
       "goalTeamAbbr": "XJ",
       "playerId": "10",
-      "note": "进球⚽️",
       "playerName": "孙铭远",
+      "note": "进球⚽️",
       "playerKey": "63ddb5f7b12f57912fa6ed3a"
     },
     {
@@ -103,14 +104,14 @@
       "eventType": "进球",
       "time": "48",
       "content": "进球⚽️",
-      "playerNumber": "14",
+      "playerNumber": "11",
       "type": "进球",
       "teamAbbr": "XJ",
       "goalTeamAbbr": "XJ",
-      "playerId": "14",
-      "playerName": "陆辰",
+      "playerId": "11",
+      "playerName": "张历延",
       "note": "进球⚽️",
-      "playerKey": "c35f3b87783d187ecea91711"
+      "playerKey": "6c1a24ebd3fbb4adb1fdb77f"
     }
   ],
   "team1Yellow": 2,
@@ -129,12 +130,11 @@
     "time": "2026-11-09T09:18:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 4,
+    "version": 5,
     "manualFee": true,
     "resultKind": "normal",
     "round": 7,
     "location": "",
     "notes": ""
-  },
-  "round": 7
+  }
 }
