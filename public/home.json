@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 80,
-  "generatedAt": 1798615897979,
+  "revision": 81,
+  "generatedAt": 1798615928099,
   "teams": [
     {
       "id": "XZT",
@@ -1571,13 +1571,14 @@
       "team2": "QX",
       "upcoming": false,
       "score": "3:1",
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
       "notes": "",
       "referee": "",
       "assistRefs": "",
       "refFee": null,
+      "manualFee": false,
       "change": null,
       "timeHistory": []
     },
