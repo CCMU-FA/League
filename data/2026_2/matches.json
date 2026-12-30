@@ -590,20 +590,6 @@
   {
     "assistRefs": "",
     "change": null,
-    "id": "179002786698949",
-    "location": "北",
-    "notes": "",
-    "referee": "",
-    "team1": "XWM",
-    "team2": "AHZ",
-    "time": "2026-11-06T18:00+08:00",
-    "upcoming": true,
-    "venue": "北",
-    "version": 1
-  },
-  {
-    "assistRefs": "",
-    "change": null,
     "id": "179002786698950",
     "location": "北",
     "notes": "",
@@ -695,20 +681,6 @@
     "round": 5,
     "refFee": null,
     "manualFee": false
-  },
-  {
-    "assistRefs": "",
-    "change": null,
-    "id": "179002786698919",
-    "location": "",
-    "notes": "延期至待定时间",
-    "referee": "",
-    "team1": "ZDY",
-    "team2": "JGD",
-    "time": "",
-    "upcoming": true,
-    "venue": "",
-    "version": 1
   },
   {
     "assistRefs": "",

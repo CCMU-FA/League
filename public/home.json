@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 140,
-  "generatedAt": 1798644735351,
+  "revision": 142,
+  "generatedAt": 1798644765426,
   "teams": [
     {
       "id": "XZT",
@@ -2752,21 +2752,6 @@
       "timeHistory": []
     },
     {
-      "id": "179002786698949",
-      "time": "2026-11-06T18:00+08:00",
-      "team1": "XWM",
-      "team2": "AHZ",
-      "upcoming": true,
-      "version": 1,
-      "location": "北",
-      "venue": "北",
-      "notes": "",
-      "referee": "",
-      "assistRefs": "",
-      "change": null,
-      "timeHistory": []
-    },
-    {
       "id": "179002786698950",
       "time": "2026-11-09T09:16:19.000Z",
       "team1": "MDQ",
@@ -2864,21 +2849,6 @@
           "status": "已按11月20日实际完赛时间结案"
         }
       ]
-    },
-    {
-      "id": "179002786698919",
-      "time": "",
-      "team1": "ZDY",
-      "team2": "JGD",
-      "upcoming": true,
-      "version": 1,
-      "location": "",
-      "venue": "",
-      "notes": "延期至待定时间",
-      "referee": "",
-      "assistRefs": "",
-      "change": null,
-      "timeHistory": []
     },
     {
       "id": "179002786698920",
