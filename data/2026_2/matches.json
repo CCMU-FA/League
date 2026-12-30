@@ -350,9 +350,12 @@
     "time": "2026-10-26T10:00:00.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 3,
+    "version": 4,
     "location": "",
-    "notes": ""
+    "notes": "",
+    "round": 3,
+    "resultKind": "normal",
+    "manualFee": true
   },
   {
     "assistRefs": "",
