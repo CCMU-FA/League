@@ -658,7 +658,7 @@
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 8,
-    "goalsFor": 28,
+    "goalsFor": 31,
     "id": "XJ",
     "level": "甲级",
     "losses": 0,
@@ -1254,10 +1254,10 @@
         "servedBans": []
       }
     ],
-    "points": 22,
+    "points": 25,
     "refFeeBalance": -40,
     "rosterVersion": 11,
-    "wins": 7,
+    "wins": 8,
     "formerPlayers": []
   },
   "ZDY": {
@@ -1939,11 +1939,11 @@
     "draws": 2,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 7,
+    "goalsAgainst": 10,
     "goalsFor": 14,
     "id": "BGT",
     "level": "甲级",
-    "losses": 0,
+    "losses": 1,
     "name": "黑山羊",
     "players": [
       {

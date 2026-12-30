@@ -942,14 +942,15 @@
     "team1": "BGT",
     "team2": "XJ",
     "time": "2026-12-17T10:00:00.000Z",
-    "upcoming": true,
-    "version": 1,
+    "upcoming": false,
+    "version": 2,
     "notes": "",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": null,
     "manualFee": false,
+    "score": "0:3",
     "referee": "",
     "assistRefs": ""
   }
