@@ -331,12 +331,12 @@
     "time": "2026-11-19T10:27:22.000Z",
     "upcoming": false,
     "venue": "",
-    "version": 7,
+    "version": 8,
     "resultKind": "normal",
     "score": "2:3",
     "round": 4,
-    "refFee": null,
-    "manualFee": false
+    "refFee": 40,
+    "manualFee": true
   },
   "round": 4
 }

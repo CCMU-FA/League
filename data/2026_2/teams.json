@@ -1417,7 +1417,7 @@
     ],
     "points": 40,
     "refFeeBalance": -5,
-    "rosterVersion": 38,
+    "rosterVersion": 42,
     "wins": 13,
     "formerPlayers": [],
     "transferRound": 8,
@@ -2988,7 +2988,7 @@
       }
     ],
     "points": 29,
-    "refFeeBalance": 70,
+    "refFeeBalance": 50,
     "rosterVersion": 11,
     "wins": 9,
     "formerPlayers": [],
@@ -9525,7 +9525,7 @@
       }
     ],
     "points": 36,
-    "refFeeBalance": -10,
+    "refFeeBalance": -30,
     "rosterVersion": 28,
     "wins": 12,
     "formerPlayers": [

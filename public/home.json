@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 186,
-  "generatedAt": 1798700051510,
+  "revision": 187,
+  "generatedAt": 1798700081355,
   "teams": [
     {
       "id": "XZT",
@@ -2861,14 +2861,14 @@
       "team2": "SPR",
       "upcoming": false,
       "score": "2:3",
-      "version": 7,
+      "version": 8,
       "location": "",
       "venue": "",
       "notes": "",
       "referee": "王巍",
       "assistRefs": "",
-      "refFee": null,
-      "manualFee": false,
+      "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -3483,7 +3483,7 @@
       "captain": "周子易",
       "depositBalance": 100,
       "refFeeBalance": -5,
-      "rosterVersion": 38,
+      "rosterVersion": 42,
       "rows": []
     },
     {
@@ -3498,7 +3498,7 @@
       "id": "BGT",
       "captain": "佧米力江·图尔迪",
       "depositBalance": 70,
-      "refFeeBalance": 70,
+      "refFeeBalance": 50,
       "rosterVersion": 11,
       "rows": []
     },
@@ -3744,7 +3744,7 @@
       "id": "SPR",
       "captain": "王唯一",
       "depositBalance": 100,
-      "refFeeBalance": -10,
+      "refFeeBalance": -30,
       "rosterVersion": 28,
       "rows": [
         [
