@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 169,
-  "generatedAt": 1798695161916,
+  "revision": 170,
+  "generatedAt": 1798695202869,
   "teams": [
     {
       "id": "XZT",
@@ -176,7 +176,7 @@
       "level": "甲级",
       "wins": 2,
       "draws": 1,
-      "losses": 5,
+      "losses": 6,
       "goalsFor": 9,
       "goalsAgainst": 18,
       "points": 7,
