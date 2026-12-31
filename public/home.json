@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 179,
-  "generatedAt": 1798699228536,
+  "revision": 180,
+  "generatedAt": 1798699258522,
   "teams": [
     {
       "id": "XZT",
@@ -2779,13 +2779,13 @@
       "team2": "PSG",
       "upcoming": false,
       "score": "2:3",
-      "version": 3,
+      "version": 4,
       "location": "南",
       "venue": "南",
       "notes": "",
-      "referee": "",
+      "referee": "赵立强",
       "assistRefs": "",
-      "refFee": null,
+      "refFee": 40,
       "manualFee": false,
       "change": null,
       "timeHistory": []
@@ -3557,7 +3557,7 @@
       "id": "BQB",
       "captain": "申沛文",
       "depositBalance": 40,
-      "refFeeBalance": 30,
+      "refFeeBalance": 10,
       "rosterVersion": 14,
       "rows": []
     },
@@ -3729,7 +3729,7 @@
       "id": "PSG",
       "captain": "NIMA",
       "depositBalance": 70,
-      "refFeeBalance": -35,
+      "refFeeBalance": -55,
       "rosterVersion": 10,
       "rows": []
     },
