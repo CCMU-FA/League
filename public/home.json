@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 158,
-  "generatedAt": 1798694334011,
+  "revision": 159,
+  "generatedAt": 1798694644653,
   "teams": [
     {
       "id": "XZT",
@@ -3357,14 +3357,14 @@
     },
     {
       "id": "myafpyah-3yv269e59un-ba9opn1gsvg",
-      "round": null,
+      "round": 5,
       "resultKind": "forfeit",
       "time": "2026-11-04T10:00:00.000Z",
       "team1": "XZT",
       "team2": "PSG",
       "upcoming": false,
       "score": "3:0",
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
       "notes": "",

@@ -22,12 +22,12 @@
   "summary": {
     "id": "myafpyah-3yv269e59un-ba9opn1gsvg",
     "resultKind": "forfeit",
-    "round": null,
+    "round": 5,
     "team1": "XZT",
     "team2": "PSG",
     "time": "2026-11-04T10:00:00.000Z",
     "upcoming": false,
-    "version": 2,
+    "version": 3,
     "notes": "",
     "location": "",
     "venue": "",
@@ -37,5 +37,10 @@
     "score": "3:0",
     "referee": "",
     "assistRefs": ""
+  },
+  "round": 5,
+  "scorerDecision": {
+    "count": false,
+    "fieldScore": "0:0"
   }
 }
