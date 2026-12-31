@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 175,
-  "generatedAt": 1798699055840,
+  "revision": 176,
+  "generatedAt": 1798699132717,
   "teams": [
     {
       "id": "XZT",
@@ -3116,18 +3116,20 @@
     {
       "id": "ref-2026-10-26-XZD-BQB",
       "round": 4,
+      "resultKind": "normal",
       "time": "2026-10-26T09:13:21.000Z",
       "team1": "XZD",
       "team2": "BQB",
       "upcoming": false,
       "score": "2:2",
-      "version": 3,
+      "version": 4,
       "location": "",
       "venue": "",
       "notes": "",
-      "referee": "",
+      "referee": "赵立强",
       "assistRefs": "",
-      "refFee": null,
+      "refFee": 40,
+      "manualFee": false,
       "change": null,
       "timeHistory": []
     },
@@ -3553,7 +3555,7 @@
       "id": "BQB",
       "captain": "申沛文",
       "depositBalance": 40,
-      "refFeeBalance": 70,
+      "refFeeBalance": 50,
       "rosterVersion": 14,
       "rows": []
     },
@@ -3717,7 +3719,7 @@
       "id": "XZD",
       "captain": "宋有光",
       "depositBalance": 100,
-      "refFeeBalance": 40,
+      "refFeeBalance": 20,
       "rosterVersion": 7,
       "rows": []
     },
