@@ -6,11 +6,11 @@
     "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 19,
+    "goalsAgainst": 22,
     "goalsFor": 13,
     "id": "XZT",
     "level": "甲级",
-    "losses": 5,
+    "losses": 6,
     "name": "选择题对对队",
     "players": [
       {
@@ -3817,7 +3817,7 @@
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 23,
-    "goalsFor": 12,
+    "goalsFor": 15,
     "id": "BQB",
     "level": "甲级",
     "losses": 6,
@@ -4372,10 +4372,10 @@
         "servedBans": []
       }
     ],
-    "points": 4,
+    "points": 7,
     "refFeeBalance": 70,
     "rosterVersion": 14,
-    "wins": 1,
+    "wins": 2,
     "formerPlayers": [],
     "transferRound": 8,
     "beforePlayers": [

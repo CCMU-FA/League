@@ -1198,5 +1198,24 @@
     "score": "3:0",
     "referee": "",
     "assistRefs": ""
+  },
+  {
+    "id": "myb4hcnr-s7kgpurjg69-b1ik08zhlvg",
+    "resultKind": "forfeit",
+    "round": 10,
+    "team1": "XZT",
+    "team2": "BQB",
+    "time": "2026-12-18",
+    "upcoming": false,
+    "version": 2,
+    "notes": "",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "manualFee": false,
+    "score": "0:3",
+    "referee": "",
+    "assistRefs": ""
   }
 ]
