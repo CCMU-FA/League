@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 188,
-  "generatedAt": 1798700951173,
+  "revision": 189,
+  "generatedAt": 1798700993090,
   "teams": [
     {
       "id": "XZT",
@@ -3728,7 +3728,7 @@
       "id": "XZD",
       "captain": "宋有光",
       "depositBalance": 100,
-      "refFeeBalance": 80,
+      "refFeeBalance": 5,
       "rosterVersion": 7,
       "rows": []
     },
