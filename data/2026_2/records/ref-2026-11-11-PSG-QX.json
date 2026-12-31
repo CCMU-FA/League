@@ -498,17 +498,21 @@
     "team2": "QX",
     "time": "2026-11-11T09:14:18.000Z",
     "upcoming": false,
-    "version": 8,
+    "version": 9,
     "notes": "PASARGAD违规上人，记七喜3：0胜，所有进球不计入射手榜",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": 40,
     "score": "0:3",
-    "resultKind": "normal",
+    "resultKind": "forfeit",
     "manualFee": true,
     "round": 6,
     "referee": "赵立强",
     "assistRefs": ""
+  },
+  "scorerDecision": {
+    "count": false,
+    "fieldScore": "6:3"
   }
 }

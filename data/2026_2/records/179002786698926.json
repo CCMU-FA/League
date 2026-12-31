@@ -145,19 +145,23 @@
     "change": null,
     "id": "179002786698926",
     "location": "南",
-    "notes": "选择题违规上人，记作黑山羊3：0，射手榜记录保留",
+    "notes": "选择题违规上人，判黑山羊 3:0 胜。现场进球不计入射手榜。",
     "referee": "赵立强",
     "team1": "XZT",
     "team2": "BGT",
     "time": "2026-11-15T10:17:16.000Z",
     "upcoming": false,
     "venue": "南",
-    "version": 6,
+    "version": 7,
     "refFee": 40,
     "score": "0:3",
     "round": 2,
-    "resultKind": "normal",
+    "resultKind": "forfeit",
     "manualFee": true
   },
-  "round": 2
+  "round": 2,
+  "scorerDecision": {
+    "count": false,
+    "fieldScore": "0:1"
+  }
 }

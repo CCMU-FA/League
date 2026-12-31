@@ -104,14 +104,19 @@
     "team2": "ZDY",
     "time": "2026-12-03T09:59:29.000Z",
     "upcoming": false,
-    "version": 2,
-    "notes": "",
+    "version": 3,
+    "notes": "自定义名称138 弃赛，判蒙的全队 3:0 胜。现场进球不计入射手榜。",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": null,
     "score": "3:0",
+    "resultKind": "forfeit",
     "referee": "",
     "assistRefs": ""
+  },
+  "scorerDecision": {
+    "count": false,
+    "fieldScore": "1:0"
   }
 }

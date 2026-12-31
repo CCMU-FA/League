@@ -354,8 +354,8 @@
         "cardRemaining": 0,
         "servedBans": [
           {
-            "matchId": "179002786698926",
-            "round": 2,
+            "matchId": "179002786698917",
+            "round": 4,
             "teamId": "XZT",
             "extra": false,
             "extraSince": null,
@@ -646,7 +646,7 @@
     ],
     "points": 12,
     "refFeeBalance": 20,
-    "rosterVersion": 16,
+    "rosterVersion": 17,
     "wins": 4,
     "formerPlayers": [],
     "transferRound": 8,
@@ -1358,7 +1358,7 @@
       },
       {
         "docId": "2311119",
-        "goals": 8,
+        "goals": 6,
         "id": "18",
         "isEligible": true,
         "name": "薛梓恒",
@@ -1376,7 +1376,7 @@
           "SPR": {
             "games": 0,
             "seconds": 0,
-            "goals": 7,
+            "goals": 5,
             "redCards": 0,
             "yellowCards": 5
           },
@@ -1417,7 +1417,7 @@
     ],
     "points": 40,
     "refFeeBalance": -5,
-    "rosterVersion": 32,
+    "rosterVersion": 33,
     "wins": 13,
     "formerPlayers": [],
     "transferRound": 8,
@@ -2346,7 +2346,7 @@
       },
       {
         "docId": "2314022",
-        "goals": 1,
+        "goals": 0,
         "id": "19",
         "isEligible": true,
         "name": "孙仁鸿",
@@ -2363,7 +2363,7 @@
           "BGT": {
             "games": 0,
             "seconds": 0,
-            "goals": 1,
+            "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -2377,7 +2377,7 @@
       },
       {
         "docId": "",
-        "goals": 14,
+        "goals": 9,
         "id": "7",
         "isEligible": true,
         "name": "里扎别克·胡斯曼",
@@ -2394,7 +2394,7 @@
           "BGT": {
             "games": 0,
             "seconds": 0,
-            "goals": 14,
+            "goals": 9,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -2408,7 +2408,7 @@
       },
       {
         "docId": "112026020216",
-        "goals": 3,
+        "goals": 2,
         "id": "26",
         "isEligible": true,
         "name": "木热地力·木塔力甫",
@@ -2425,7 +2425,7 @@
           "BGT": {
             "games": 0,
             "seconds": 0,
-            "goals": 3,
+            "goals": 2,
             "redCards": 0,
             "yellowCards": 2
           }
@@ -2439,7 +2439,7 @@
       },
       {
         "docId": "",
-        "goals": 3,
+        "goals": 2,
         "id": "11",
         "isEligible": true,
         "name": "沙木哈尔·也勒波拉提",
@@ -2456,7 +2456,7 @@
           "BGT": {
             "games": 0,
             "seconds": 0,
-            "goals": 3,
+            "goals": 2,
             "redCards": 2,
             "yellowCards": 1
           }
@@ -2480,7 +2480,7 @@
       },
       {
         "docId": "",
-        "goals": 2,
+        "goals": 1,
         "id": "10",
         "isEligible": true,
         "name": "巴合波力",
@@ -2499,7 +2499,7 @@
           "BGT": {
             "games": 0,
             "seconds": 0,
-            "goals": 2,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 4
           }
@@ -2647,7 +2647,7 @@
       },
       {
         "docId": "2638017",
-        "goals": 3,
+        "goals": 2,
         "id": "35",
         "isEligible": true,
         "name": "乃吉米丁",
@@ -2664,7 +2664,7 @@
           "BGT": {
             "games": 0,
             "seconds": 0,
-            "goals": 3,
+            "goals": 2,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -2926,7 +2926,7 @@
       },
       {
         "docId": "2437027",
-        "goals": 2,
+        "goals": 1,
         "id": "13",
         "isEligible": true,
         "name": "迪力扎提",
@@ -2943,7 +2943,7 @@
           "BGT": {
             "games": 0,
             "seconds": 0,
-            "goals": 2,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -2957,7 +2957,7 @@
       },
       {
         "docId": "2437042",
-        "goals": 0,
+        "goals": 1,
         "id": "19",
         "isEligible": true,
         "name": "约麦尔",
@@ -2989,7 +2989,7 @@
     ],
     "points": 29,
     "refFeeBalance": 70,
-    "rosterVersion": 10,
+    "rosterVersion": 11,
     "wins": 9,
     "formerPlayers": [],
     "transferRound": 8,
@@ -3980,7 +3980,7 @@
       },
       {
         "docId": "2514006",
-        "goals": 6,
+        "goals": 5,
         "id": "30",
         "isEligible": true,
         "name": "刘俊辉",
@@ -3997,7 +3997,7 @@
           "BQB": {
             "games": 0,
             "seconds": 0,
-            "goals": 6,
+            "goals": 5,
             "redCards": 0,
             "yellowCards": 1
           }
@@ -4278,7 +4278,7 @@
       },
       {
         "docId": "2501194",
-        "goals": 2,
+        "goals": 1,
         "id": "69",
         "isEligible": true,
         "name": "汤硕",
@@ -4295,7 +4295,7 @@
           "BQB": {
             "games": 0,
             "seconds": 0,
-            "goals": 2,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -4374,7 +4374,7 @@
     ],
     "points": 4,
     "refFeeBalance": 70,
-    "rosterVersion": 13,
+    "rosterVersion": 14,
     "wins": 1,
     "formerPlayers": [],
     "transferRound": 8,
@@ -6341,7 +6341,7 @@
       },
       {
         "docId": "2501193",
-        "goals": 4,
+        "goals": 2,
         "id": "4",
         "isEligible": true,
         "name": "卞宇航",
@@ -6358,7 +6358,7 @@
           "QX": {
             "games": 1,
             "seconds": null,
-            "goals": 4,
+            "goals": 2,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -6372,7 +6372,7 @@
       },
       {
         "docId": "2411149",
-        "goals": 2,
+        "goals": 1,
         "id": "2",
         "isEligible": true,
         "name": "廖杨阳",
@@ -6389,7 +6389,7 @@
           "QX": {
             "games": 0,
             "seconds": 0,
-            "goals": 2,
+            "goals": 1,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -6465,7 +6465,7 @@
       },
       {
         "docId": "2411232",
-        "goals": 7,
+        "goals": 5,
         "id": "10",
         "isEligible": true,
         "name": "徐易行",
@@ -6482,7 +6482,7 @@
           "QX": {
             "games": 0,
             "seconds": 0,
-            "goals": 7,
+            "goals": 5,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -6682,7 +6682,7 @@
       },
       {
         "docId": "2411161",
-        "goals": 4,
+        "goals": 2,
         "id": "20",
         "isEligible": true,
         "name": "阿卜杜哈力克·吐尔逊",
@@ -6699,7 +6699,7 @@
           "QX": {
             "games": 0,
             "seconds": 0,
-            "goals": 4,
+            "goals": 2,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -6745,7 +6745,7 @@
     ],
     "points": 22,
     "refFeeBalance": -10,
-    "rosterVersion": 9,
+    "rosterVersion": 10,
     "wins": 7,
     "formerPlayers": [],
     "transferRound": 8,
@@ -8332,7 +8332,7 @@
       },
       {
         "docId": "122025091754",
-        "goals": 1,
+        "goals": 0,
         "id": "9",
         "isEligible": true,
         "name": "NASIR",
@@ -8349,7 +8349,7 @@
           "PSG": {
             "games": 0,
             "seconds": 0,
-            "goals": 1,
+            "goals": 0,
             "redCards": 0,
             "yellowCards": 2
           }
@@ -8363,7 +8363,7 @@
       },
       {
         "docId": "2311W002",
-        "goals": 6,
+        "goals": 3,
         "id": "11",
         "isEligible": true,
         "name": "MOSAVIASL",
@@ -8380,7 +8380,7 @@
           "PSG": {
             "games": 0,
             "seconds": 0,
-            "goals": 6,
+            "goals": 3,
             "redCards": 0,
             "yellowCards": 1
           }
@@ -8487,7 +8487,7 @@
       },
       {
         "docId": "2511515",
-        "goals": 3,
+        "goals": 2,
         "id": "6",
         "isEligible": true,
         "name": "KHALED",
@@ -8504,7 +8504,7 @@
           "PSG": {
             "games": 0,
             "seconds": 0,
-            "goals": 3,
+            "goals": 2,
             "redCards": 0,
             "yellowCards": 2
           }
@@ -8549,7 +8549,7 @@
       },
       {
         "docId": "2011W017",
-        "goals": 1,
+        "goals": 0,
         "id": "5",
         "isEligible": true,
         "name": "ALI DEIRY",
@@ -8566,7 +8566,7 @@
           "PSG": {
             "games": 0,
             "seconds": 0,
-            "goals": 1,
+            "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -8673,7 +8673,7 @@
       },
       {
         "docId": "2611544",
-        "goals": 4,
+        "goals": 3,
         "id": "21",
         "isEligible": true,
         "name": "AHMED TETA OMAR EDRIS",
@@ -8690,7 +8690,7 @@
           "PSG": {
             "games": 0,
             "seconds": 0,
-            "goals": 4,
+            "goals": 3,
             "redCards": 0,
             "yellowCards": 1
           }
@@ -8736,7 +8736,7 @@
     ],
     "points": 6,
     "refFeeBalance": -5,
-    "rosterVersion": 9,
+    "rosterVersion": 10,
     "wins": 2,
     "formerPlayers": [],
     "transferRound": 8,
@@ -9283,7 +9283,7 @@
       },
       {
         "docId": "2431002",
-        "goals": 12,
+        "goals": 11,
         "id": "50",
         "isEligible": true,
         "name": "施喜强",
@@ -9300,7 +9300,7 @@
           "SPR": {
             "games": 0,
             "seconds": 0,
-            "goals": 12,
+            "goals": 11,
             "redCards": 0,
             "yellowCards": 1
           }
@@ -9518,7 +9518,7 @@
     ],
     "points": 36,
     "refFeeBalance": -10,
-    "rosterVersion": 18,
+    "rosterVersion": 19,
     "wins": 12,
     "formerPlayers": [
       {
@@ -9545,14 +9545,14 @@
         "seasonYellow": 5,
         "games": 0,
         "seconds": 0,
-        "goals": 7,
+        "goals": 5,
         "redCards": 0,
         "yellowCards": 5,
         "teamStats": {
           "SPR": {
             "games": 0,
             "seconds": 0,
-            "goals": 7,
+            "goals": 5,
             "redCards": 0,
             "yellowCards": 5
           },
@@ -9566,7 +9566,7 @@
         },
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "seasonGoals": 8
+        "seasonGoals": 6
       }
     ],
     "transferRound": 8,
@@ -9725,7 +9725,7 @@
       },
       {
         "docId": "2601214",
-        "goals": 1,
+        "goals": 0,
         "id": "19",
         "isEligible": true,
         "name": "李圣珏",
@@ -9742,7 +9742,7 @@
           "MDQ": {
             "games": 1,
             "seconds": null,
-            "goals": 1,
+            "goals": 0,
             "redCards": 0,
             "yellowCards": 0
           }
@@ -9818,7 +9818,7 @@
       },
       {
         "docId": "2611226",
-        "goals": 2,
+        "goals": 3,
         "id": "14",
         "isEligible": true,
         "name": "高晨洋",
@@ -9911,7 +9911,7 @@
       },
       {
         "docId": "2601216",
-        "goals": 0,
+        "goals": 2,
         "id": "91",
         "isEligible": true,
         "name": "马泽明",
@@ -9942,7 +9942,7 @@
       },
       {
         "docId": "122026010027",
-        "goals": 0,
+        "goals": 3,
         "id": "6",
         "isEligible": true,
         "name": "陈兆霖",
@@ -10004,7 +10004,7 @@
       },
       {
         "docId": "2615042",
-        "goals": 1,
+        "goals": 6,
         "id": "3",
         "isEligible": true,
         "name": "叶梓皓",
@@ -10284,7 +10284,7 @@
     ],
     "points": 6,
     "refFeeBalance": 50,
-    "rosterVersion": 5,
+    "rosterVersion": 6,
     "wins": 2,
     "formerPlayers": [],
     "transferRound": 8,

@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 156,
-  "generatedAt": 1798653358968,
+  "revision": 157,
+  "generatedAt": 1798694213712,
   "teams": [
     {
       "id": "XZT",
@@ -285,14 +285,14 @@
           "seasonYellow": 5,
           "games": 0,
           "seconds": 0,
-          "goals": 7,
+          "goals": 5,
           "redCards": 0,
           "yellowCards": 5,
           "teamStats": {
             "SPR": {
               "games": 0,
               "seconds": 0,
-              "goals": 7,
+              "goals": 5,
               "redCards": 0,
               "yellowCards": 5
             },
@@ -306,7 +306,7 @@
           },
           "seasonGames": 0,
           "seasonSeconds": 0,
-          "seasonGoals": 8
+          "seasonGoals": 6
         }
       ]
     },
@@ -611,7 +611,7 @@
     {
       "teamId": "XJ",
       "name": "薛梓恒",
-      "goals": 8,
+      "goals": 6,
       "redCards": 0,
       "yellowCards": 5,
       "teamHistory": [
@@ -622,7 +622,7 @@
         "SPR": {
           "games": 0,
           "seconds": 0,
-          "goals": 7,
+          "goals": 5,
           "redCards": 0,
           "yellowCards": 5
         },
@@ -732,7 +732,102 @@
     },
     {
       "teamId": "BGT",
-      "name": "孙仁鸿",
+      "name": "里扎别克·胡斯曼",
+      "goals": 9,
+      "redCards": 0,
+      "yellowCards": 0,
+      "teamHistory": [
+        "BGT"
+      ],
+      "teamStats": {
+        "BGT": {
+          "games": 0,
+          "seconds": 0,
+          "goals": 9,
+          "redCards": 0,
+          "yellowCards": 0
+        }
+      }
+    },
+    {
+      "teamId": "BGT",
+      "name": "木热地力·木塔力甫",
+      "goals": 2,
+      "redCards": 0,
+      "yellowCards": 2,
+      "teamHistory": [
+        "BGT"
+      ],
+      "teamStats": {
+        "BGT": {
+          "games": 0,
+          "seconds": 0,
+          "goals": 2,
+          "redCards": 0,
+          "yellowCards": 2
+        }
+      }
+    },
+    {
+      "teamId": "BGT",
+      "name": "沙木哈尔·也勒波拉提",
+      "goals": 2,
+      "redCards": 2,
+      "yellowCards": 1,
+      "teamHistory": [
+        "BGT"
+      ],
+      "teamStats": {
+        "BGT": {
+          "games": 0,
+          "seconds": 0,
+          "goals": 2,
+          "redCards": 2,
+          "yellowCards": 1
+        }
+      }
+    },
+    {
+      "teamId": "BGT",
+      "name": "巴合波力",
+      "goals": 1,
+      "redCards": 0,
+      "yellowCards": 4,
+      "teamHistory": [
+        "BGT"
+      ],
+      "teamStats": {
+        "BGT": {
+          "games": 0,
+          "seconds": 0,
+          "goals": 1,
+          "redCards": 0,
+          "yellowCards": 4
+        }
+      }
+    },
+    {
+      "teamId": "BGT",
+      "name": "乃吉米丁",
+      "goals": 2,
+      "redCards": 0,
+      "yellowCards": 0,
+      "teamHistory": [
+        "BGT"
+      ],
+      "teamStats": {
+        "BGT": {
+          "games": 0,
+          "seconds": 0,
+          "goals": 2,
+          "redCards": 0,
+          "yellowCards": 0
+        }
+      }
+    },
+    {
+      "teamId": "BGT",
+      "name": "迪力扎提",
       "goals": 1,
       "redCards": 0,
       "yellowCards": 0,
@@ -751,47 +846,9 @@
     },
     {
       "teamId": "BGT",
-      "name": "里扎别克·胡斯曼",
-      "goals": 14,
+      "name": "约麦尔",
+      "goals": 1,
       "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BGT"
-      ],
-      "teamStats": {
-        "BGT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 14,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
-    },
-    {
-      "teamId": "BGT",
-      "name": "木热地力·木塔力甫",
-      "goals": 3,
-      "redCards": 0,
-      "yellowCards": 2,
-      "teamHistory": [
-        "BGT"
-      ],
-      "teamStats": {
-        "BGT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 2
-        }
-      }
-    },
-    {
-      "teamId": "BGT",
-      "name": "沙木哈尔·也勒波拉提",
-      "goals": 3,
-      "redCards": 2,
       "yellowCards": 1,
       "teamHistory": [
         "BGT"
@@ -800,66 +857,9 @@
         "BGT": {
           "games": 0,
           "seconds": 0,
-          "goals": 3,
-          "redCards": 2,
+          "goals": 1,
+          "redCards": 0,
           "yellowCards": 1
-        }
-      }
-    },
-    {
-      "teamId": "BGT",
-      "name": "巴合波力",
-      "goals": 2,
-      "redCards": 0,
-      "yellowCards": 4,
-      "teamHistory": [
-        "BGT"
-      ],
-      "teamStats": {
-        "BGT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 4
-        }
-      }
-    },
-    {
-      "teamId": "BGT",
-      "name": "乃吉米丁",
-      "goals": 3,
-      "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BGT"
-      ],
-      "teamStats": {
-        "BGT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 3,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
-    },
-    {
-      "teamId": "BGT",
-      "name": "迪力扎提",
-      "goals": 2,
-      "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "BGT"
-      ],
-      "teamStats": {
-        "BGT": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 2,
-          "redCards": 0,
-          "yellowCards": 0
         }
       }
     },
@@ -1018,7 +1018,7 @@
     {
       "teamId": "BQB",
       "name": "刘俊辉",
-      "goals": 6,
+      "goals": 5,
       "redCards": 0,
       "yellowCards": 1,
       "teamHistory": [
@@ -1028,7 +1028,7 @@
         "BQB": {
           "games": 0,
           "seconds": 0,
-          "goals": 6,
+          "goals": 5,
           "redCards": 0,
           "yellowCards": 1
         }
@@ -1094,7 +1094,7 @@
     {
       "teamId": "BQB",
       "name": "汤硕",
-      "goals": 2,
+      "goals": 1,
       "redCards": 0,
       "yellowCards": 0,
       "teamHistory": [
@@ -1104,7 +1104,7 @@
         "BQB": {
           "games": 0,
           "seconds": 0,
-          "goals": 2,
+          "goals": 1,
           "redCards": 0,
           "yellowCards": 0
         }
@@ -1512,7 +1512,7 @@
     {
       "teamId": "QX",
       "name": "卞宇航",
-      "goals": 4,
+      "goals": 2,
       "redCards": 0,
       "yellowCards": 0,
       "teamHistory": [
@@ -1522,25 +1522,6 @@
         "QX": {
           "games": 1,
           "seconds": null,
-          "goals": 4,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
-    },
-    {
-      "teamId": "QX",
-      "name": "廖杨阳",
-      "goals": 2,
-      "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "QX"
-      ],
-      "teamStats": {
-        "QX": {
-          "games": 0,
-          "seconds": 0,
           "goals": 2,
           "redCards": 0,
           "yellowCards": 0
@@ -1549,8 +1530,8 @@
     },
     {
       "teamId": "QX",
-      "name": "徐易行",
-      "goals": 7,
+      "name": "廖杨阳",
+      "goals": 1,
       "redCards": 0,
       "yellowCards": 0,
       "teamHistory": [
@@ -1560,7 +1541,26 @@
         "QX": {
           "games": 0,
           "seconds": 0,
-          "goals": 7,
+          "goals": 1,
+          "redCards": 0,
+          "yellowCards": 0
+        }
+      }
+    },
+    {
+      "teamId": "QX",
+      "name": "徐易行",
+      "goals": 5,
+      "redCards": 0,
+      "yellowCards": 0,
+      "teamHistory": [
+        "QX"
+      ],
+      "teamStats": {
+        "QX": {
+          "games": 0,
+          "seconds": 0,
+          "goals": 5,
           "redCards": 0,
           "yellowCards": 0
         }
@@ -1588,7 +1588,7 @@
     {
       "teamId": "QX",
       "name": "阿卜杜哈力克·吐尔逊",
-      "goals": 4,
+      "goals": 2,
       "redCards": 0,
       "yellowCards": 0,
       "teamHistory": [
@@ -1598,7 +1598,7 @@
         "QX": {
           "games": 0,
           "seconds": 0,
-          "goals": 4,
+          "goals": 2,
           "redCards": 0,
           "yellowCards": 0
         }
@@ -1758,27 +1758,8 @@
     },
     {
       "teamId": "PSG",
-      "name": "NASIR",
-      "goals": 1,
-      "redCards": 0,
-      "yellowCards": 2,
-      "teamHistory": [
-        "PSG"
-      ],
-      "teamStats": {
-        "PSG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 2
-        }
-      }
-    },
-    {
-      "teamId": "PSG",
       "name": "MOSAVIASL",
-      "goals": 6,
+      "goals": 3,
       "redCards": 0,
       "yellowCards": 1,
       "teamHistory": [
@@ -1788,7 +1769,7 @@
         "PSG": {
           "games": 0,
           "seconds": 0,
-          "goals": 6,
+          "goals": 3,
           "redCards": 0,
           "yellowCards": 1
         }
@@ -1816,7 +1797,7 @@
     {
       "teamId": "PSG",
       "name": "KHALED",
-      "goals": 3,
+      "goals": 2,
       "redCards": 0,
       "yellowCards": 2,
       "teamHistory": [
@@ -1826,7 +1807,7 @@
         "PSG": {
           "games": 0,
           "seconds": 0,
-          "goals": 3,
+          "goals": 2,
           "redCards": 0,
           "yellowCards": 2
         }
@@ -1834,27 +1815,8 @@
     },
     {
       "teamId": "PSG",
-      "name": "ALI DEIRY",
-      "goals": 1,
-      "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "PSG"
-      ],
-      "teamStats": {
-        "PSG": {
-          "games": 0,
-          "seconds": 0,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
-    },
-    {
-      "teamId": "PSG",
       "name": "AHMED TETA OMAR EDRIS",
-      "goals": 4,
+      "goals": 3,
       "redCards": 0,
       "yellowCards": 1,
       "teamHistory": [
@@ -1864,7 +1826,7 @@
         "PSG": {
           "games": 0,
           "seconds": 0,
-          "goals": 4,
+          "goals": 3,
           "redCards": 0,
           "yellowCards": 1
         }
@@ -1930,7 +1892,7 @@
     {
       "teamId": "SPR",
       "name": "施喜强",
-      "goals": 12,
+      "goals": 11,
       "redCards": 0,
       "yellowCards": 1,
       "teamHistory": [
@@ -1940,7 +1902,7 @@
         "SPR": {
           "games": 0,
           "seconds": 0,
-          "goals": 12,
+          "goals": 11,
           "redCards": 0,
           "yellowCards": 1
         }
@@ -1994,27 +1956,8 @@
     },
     {
       "teamId": "MDQ",
-      "name": "李圣珏",
-      "goals": 1,
-      "redCards": 0,
-      "yellowCards": 0,
-      "teamHistory": [
-        "MDQ"
-      ],
-      "teamStats": {
-        "MDQ": {
-          "games": 1,
-          "seconds": null,
-          "goals": 1,
-          "redCards": 0,
-          "yellowCards": 0
-        }
-      }
-    },
-    {
-      "teamId": "MDQ",
       "name": "高晨洋",
-      "goals": 2,
+      "goals": 3,
       "redCards": 0,
       "yellowCards": 0,
       "teamHistory": [
@@ -2032,8 +1975,46 @@
     },
     {
       "teamId": "MDQ",
+      "name": "马泽明",
+      "goals": 2,
+      "redCards": 0,
+      "yellowCards": 0,
+      "teamHistory": [
+        "MDQ"
+      ],
+      "teamStats": {
+        "MDQ": {
+          "games": 1,
+          "seconds": null,
+          "goals": 2,
+          "redCards": 0,
+          "yellowCards": 0
+        }
+      }
+    },
+    {
+      "teamId": "MDQ",
+      "name": "陈兆霖",
+      "goals": 3,
+      "redCards": 0,
+      "yellowCards": 0,
+      "teamHistory": [
+        "MDQ"
+      ],
+      "teamStats": {
+        "MDQ": {
+          "games": 0,
+          "seconds": 0,
+          "goals": 3,
+          "redCards": 0,
+          "yellowCards": 0
+        }
+      }
+    },
+    {
+      "teamId": "MDQ",
       "name": "叶梓皓",
-      "goals": 1,
+      "goals": 6,
       "redCards": 0,
       "yellowCards": 0,
       "teamHistory": [
@@ -2865,15 +2846,7 @@
       "refFee": null,
       "manualFee": false,
       "change": null,
-      "timeHistory": [
-        {
-          "teamId": "QX",
-          "time": "2026-12-15T10:29:00.000Z",
-          "note": "",
-          "oldTime": "",
-          "status": "已按11月20日实际完赛时间结案"
-        }
-      ]
+      "timeHistory": []
     },
     {
       "id": "179002786698920",
@@ -2898,16 +2871,16 @@
     {
       "id": "179002786698926",
       "round": 2,
-      "resultKind": "normal",
+      "resultKind": "forfeit",
       "time": "2026-11-15T10:17:16.000Z",
       "team1": "XZT",
       "team2": "BGT",
       "upcoming": false,
       "score": "0:3",
-      "version": 6,
+      "version": 7,
       "location": "南",
       "venue": "南",
-      "notes": "选择题违规上人，记作黑山羊3：0，射手榜记录保留",
+      "notes": "选择题违规上人，判黑山羊 3:0 胜。现场进球不计入射手榜。",
       "referee": "赵立强",
       "assistRefs": "",
       "refFee": 40,
@@ -3014,13 +2987,13 @@
     {
       "id": "ref-2026-11-11-PSG-QX",
       "round": 6,
-      "resultKind": "normal",
+      "resultKind": "forfeit",
       "time": "2026-11-11T09:14:18.000Z",
       "team1": "PSG",
       "team2": "QX",
       "upcoming": false,
       "score": "0:3",
-      "version": 8,
+      "version": 9,
       "location": "",
       "venue": "",
       "notes": "PASARGAD违规上人，记七喜3：0胜，所有进球不计入射手榜",
@@ -3087,15 +3060,16 @@
     },
     {
       "id": "ref-2026-12-03-MDQ-ZDY",
+      "resultKind": "forfeit",
       "time": "2026-12-03T09:59:29.000Z",
       "team1": "MDQ",
       "team2": "ZDY",
       "upcoming": false,
       "score": "3:0",
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
-      "notes": "",
+      "notes": "自定义名称138 弃赛，判蒙的全队 3:0 胜。现场进球不计入射手榜。",
       "referee": "",
       "assistRefs": "",
       "refFee": null,
@@ -3428,7 +3402,7 @@
       "captain": "张家齐",
       "depositBalance": 70,
       "refFeeBalance": 20,
-      "rosterVersion": 16,
+      "rosterVersion": 17,
       "rows": []
     },
     {
@@ -3436,7 +3410,7 @@
       "captain": "周子易",
       "depositBalance": 100,
       "refFeeBalance": -5,
-      "rosterVersion": 32,
+      "rosterVersion": 33,
       "rows": []
     },
     {
@@ -3452,7 +3426,7 @@
       "captain": "佧米力江·图尔迪",
       "depositBalance": 70,
       "refFeeBalance": 70,
-      "rosterVersion": 10,
+      "rosterVersion": 11,
       "rows": []
     },
     {
@@ -3518,7 +3492,7 @@
       "captain": "申沛文",
       "depositBalance": 40,
       "refFeeBalance": 70,
-      "rosterVersion": 13,
+      "rosterVersion": 14,
       "rows": []
     },
     {
@@ -3622,7 +3596,7 @@
       "captain": "杨轹文",
       "depositBalance": 100,
       "refFeeBalance": -10,
-      "rosterVersion": 9,
+      "rosterVersion": 10,
       "rows": [
         [
           "4",
@@ -3690,7 +3664,7 @@
       "captain": "NIMA",
       "depositBalance": 70,
       "refFeeBalance": -5,
-      "rosterVersion": 9,
+      "rosterVersion": 10,
       "rows": []
     },
     {
@@ -3698,7 +3672,7 @@
       "captain": "王唯一",
       "depositBalance": 100,
       "refFeeBalance": -10,
-      "rosterVersion": 18,
+      "rosterVersion": 19,
       "rows": [
         [
           "7",
@@ -3763,7 +3737,7 @@
       "captain": "方俣畅",
       "depositBalance": 100,
       "refFeeBalance": 50,
-      "rosterVersion": 5,
+      "rosterVersion": 6,
       "rows": [
         [
           "5",
