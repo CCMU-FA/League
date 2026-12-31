@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 183,
-  "generatedAt": 1798699348530,
+  "revision": 184,
+  "generatedAt": 1798699387133,
   "teams": [
     {
       "id": "XZT",
@@ -2609,16 +2609,20 @@
     {
       "id": "legacy-0029",
       "round": 7,
-      "time": "2026-11-02T17:00+08:00",
+      "resultKind": "normal",
+      "time": "2026-11-02T09:00:00.000Z",
       "team1": "XZD",
       "team2": "XZT",
       "upcoming": false,
       "score": "2:1",
-      "version": 3,
+      "version": 4,
+      "location": "",
       "venue": "",
+      "notes": "",
       "referee": "张兴源",
       "assistRefs": "",
-      "refFee": 150,
+      "refFee": 30,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -3470,7 +3474,7 @@
       "id": "XZT",
       "captain": "张家齐",
       "depositBalance": 70,
-      "refFeeBalance": -35,
+      "refFeeBalance": 25,
       "rosterVersion": 17,
       "rows": []
     },
@@ -3724,7 +3728,7 @@
       "id": "XZD",
       "captain": "宋有光",
       "depositBalance": 100,
-      "refFeeBalance": 20,
+      "refFeeBalance": 80,
       "rosterVersion": 7,
       "rows": []
     },
@@ -3741,7 +3745,7 @@
       "captain": "王唯一",
       "depositBalance": 100,
       "refFeeBalance": -10,
-      "rosterVersion": 26,
+      "rosterVersion": 28,
       "rows": [
         [
           "7",
