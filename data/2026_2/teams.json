@@ -1358,7 +1358,7 @@
       },
       {
         "docId": "2311119",
-        "goals": 6,
+        "goals": 5,
         "id": "18",
         "isEligible": true,
         "name": "薛梓恒",
@@ -1376,7 +1376,7 @@
           "SPR": {
             "games": 0,
             "seconds": 0,
-            "goals": 5,
+            "goals": 4,
             "redCards": 0,
             "yellowCards": 5
           },
@@ -1417,7 +1417,7 @@
     ],
     "points": 40,
     "refFeeBalance": -5,
-    "rosterVersion": 33,
+    "rosterVersion": 38,
     "wins": 13,
     "formerPlayers": [],
     "transferRound": 8,
@@ -9283,7 +9283,7 @@
       },
       {
         "docId": "2431002",
-        "goals": 11,
+        "goals": 12,
         "id": "50",
         "isEligible": true,
         "name": "施喜强",
@@ -9300,7 +9300,7 @@
           "SPR": {
             "games": 0,
             "seconds": 0,
-            "goals": 11,
+            "goals": 12,
             "redCards": 0,
             "yellowCards": 1
           }
@@ -9518,7 +9518,7 @@
     ],
     "points": 36,
     "refFeeBalance": -10,
-    "rosterVersion": 19,
+    "rosterVersion": 20,
     "wins": 12,
     "formerPlayers": [
       {
@@ -9545,14 +9545,14 @@
         "seasonYellow": 5,
         "games": 0,
         "seconds": 0,
-        "goals": 5,
+        "goals": 4,
         "redCards": 0,
         "yellowCards": 5,
         "teamStats": {
           "SPR": {
             "games": 0,
             "seconds": 0,
-            "goals": 5,
+            "goals": 4,
             "redCards": 0,
             "yellowCards": 5
           },
@@ -9566,7 +9566,7 @@
         },
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "seasonGoals": 6
+        "seasonGoals": 5
       }
     ],
     "transferRound": 8,

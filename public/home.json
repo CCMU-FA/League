@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 157,
-  "generatedAt": 1798694213712,
+  "revision": 158,
+  "generatedAt": 1798694334011,
   "teams": [
     {
       "id": "XZT",
@@ -285,14 +285,14 @@
           "seasonYellow": 5,
           "games": 0,
           "seconds": 0,
-          "goals": 5,
+          "goals": 4,
           "redCards": 0,
           "yellowCards": 5,
           "teamStats": {
             "SPR": {
               "games": 0,
               "seconds": 0,
-              "goals": 5,
+              "goals": 4,
               "redCards": 0,
               "yellowCards": 5
             },
@@ -306,7 +306,7 @@
           },
           "seasonGames": 0,
           "seasonSeconds": 0,
-          "seasonGoals": 6
+          "seasonGoals": 5
         }
       ]
     },
@@ -611,7 +611,7 @@
     {
       "teamId": "XJ",
       "name": "薛梓恒",
-      "goals": 6,
+      "goals": 5,
       "redCards": 0,
       "yellowCards": 5,
       "teamHistory": [
@@ -622,7 +622,7 @@
         "SPR": {
           "games": 0,
           "seconds": 0,
-          "goals": 5,
+          "goals": 4,
           "redCards": 0,
           "yellowCards": 5
         },
@@ -1892,7 +1892,7 @@
     {
       "teamId": "SPR",
       "name": "施喜强",
-      "goals": 11,
+      "goals": 12,
       "redCards": 0,
       "yellowCards": 1,
       "teamHistory": [
@@ -1902,7 +1902,7 @@
         "SPR": {
           "games": 0,
           "seconds": 0,
-          "goals": 11,
+          "goals": 12,
           "redCards": 0,
           "yellowCards": 1
         }
@@ -2327,7 +2327,7 @@
       "team2": "SPR",
       "upcoming": false,
       "score": "0:4",
-      "version": 3,
+      "version": 4,
       "location": "",
       "venue": "",
       "notes": "",
@@ -3410,7 +3410,7 @@
       "captain": "周子易",
       "depositBalance": 100,
       "refFeeBalance": -5,
-      "rosterVersion": 33,
+      "rosterVersion": 38,
       "rows": []
     },
     {
@@ -3672,7 +3672,7 @@
       "captain": "王唯一",
       "depositBalance": 100,
       "refFeeBalance": -10,
-      "rosterVersion": 19,
+      "rosterVersion": 20,
       "rows": [
         [
           "7",
