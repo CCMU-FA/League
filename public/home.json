@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 182,
-  "generatedAt": 1798699319596,
+  "revision": 183,
+  "generatedAt": 1798699348530,
   "teams": [
     {
       "id": "XZT",
@@ -3406,21 +3406,21 @@
     },
     {
       "id": "myb4lev7-q8cu4he1yg8-3xkxp9vebz3",
-      "round": null,
+      "round": 10,
       "resultKind": "forfeit",
       "time": "",
       "team1": "PSG",
       "team2": "XZD",
       "upcoming": false,
       "score": "0:0",
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
       "notes": "双方同时弃权，记0：0，双方均得0分",
       "referee": "张兴源",
       "assistRefs": "",
       "refFee": 30,
-      "manualFee": false,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },

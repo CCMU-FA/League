@@ -26,20 +26,21 @@
   "summary": {
     "id": "myb4lev7-q8cu4he1yg8-3xkxp9vebz3",
     "resultKind": "forfeit",
-    "round": null,
+    "round": 10,
     "team1": "PSG",
     "team2": "XZD",
     "time": "",
     "upcoming": false,
-    "version": 2,
+    "version": 3,
     "notes": "双方同时弃权，记0：0，双方均得0分",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": 30,
-    "manualFee": false,
+    "manualFee": true,
     "score": "0:0",
     "referee": "张兴源",
     "assistRefs": ""
-  }
+  },
+  "round": 10
 }
