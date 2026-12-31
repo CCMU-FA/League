@@ -1225,14 +1225,15 @@
     "team1": "PSG",
     "team2": "XZD",
     "time": "",
-    "upcoming": true,
-    "version": 1,
+    "upcoming": false,
+    "version": 2,
     "notes": "双方同时弃权，记0：0，双方均得0分",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": 30,
     "manualFee": false,
+    "score": "0:0",
     "referee": "张兴源",
     "assistRefs": ""
   }

@@ -7410,7 +7410,7 @@
     "abbr": "XZD",
     "captain": "宋有光",
     "depositBalance": 100,
-    "draws": 1,
+    "draws": 2,
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 18,
@@ -7989,8 +7989,8 @@
         "servedBans": []
       }
     ],
-    "points": 7,
-    "refFeeBalance": 55,
+    "points": 8,
+    "refFeeBalance": 40,
     "rosterVersion": 7,
     "wins": 2,
     "formerPlayers": [
@@ -8145,7 +8145,7 @@
     "abbr": "PSG",
     "captain": "NIMA",
     "depositBalance": 70,
-    "draws": 0,
+    "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 26,
@@ -8734,8 +8734,8 @@
         "servedBans": []
       }
     ],
-    "points": 6,
-    "refFeeBalance": -20,
+    "points": 7,
+    "refFeeBalance": -35,
     "rosterVersion": 10,
     "wins": 2,
     "formerPlayers": [],

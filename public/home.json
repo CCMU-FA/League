@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 166,
-  "generatedAt": 1798695101909,
+  "revision": 167,
+  "generatedAt": 1798695131975,
   "teams": [
     {
       "id": "XZT",
@@ -175,11 +175,11 @@
       "abbr": "XZD",
       "level": "甲级",
       "wins": 2,
-      "draws": 1,
+      "draws": 2,
       "losses": 4,
       "goalsFor": 9,
       "goalsAgainst": 18,
-      "points": 7,
+      "points": 8,
       "forfeits": 0,
       "fairPlayPoints": 100,
       "formerPlayers": [
@@ -238,11 +238,11 @@
       "abbr": "PSG",
       "level": "甲级",
       "wins": 2,
-      "draws": 0,
+      "draws": 1,
       "losses": 7,
       "goalsFor": 11,
       "goalsAgainst": 26,
-      "points": 6,
+      "points": 7,
       "forfeits": 0,
       "fairPlayPoints": 100,
       "formerPlayers": []
@@ -3404,8 +3404,9 @@
       "time": "",
       "team1": "PSG",
       "team2": "XZD",
-      "upcoming": true,
-      "version": 1,
+      "upcoming": false,
+      "score": "0:0",
+      "version": 2,
       "location": "",
       "venue": "",
       "notes": "双方同时弃权，记0：0，双方均得0分",
@@ -3696,7 +3697,7 @@
       "id": "XZD",
       "captain": "宋有光",
       "depositBalance": 100,
-      "refFeeBalance": 55,
+      "refFeeBalance": 40,
       "rosterVersion": 7,
       "rows": []
     },
@@ -3704,7 +3705,7 @@
       "id": "PSG",
       "captain": "NIMA",
       "depositBalance": 70,
-      "refFeeBalance": -20,
+      "refFeeBalance": -35,
       "rosterVersion": 10,
       "rows": []
     },
