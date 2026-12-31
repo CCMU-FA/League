@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 180,
-  "generatedAt": 1798699258522,
+  "revision": 181,
+  "generatedAt": 1798699288468,
   "teams": [
     {
       "id": "XZT",
@@ -3080,18 +3080,21 @@
     },
     {
       "id": "ref-2026-12-24-PSG-BQB",
+      "round": 9,
+      "resultKind": "normal",
       "time": "2026-12-24T10:26:58.000Z",
       "team1": "PSG",
       "team2": "BQB",
       "upcoming": false,
       "score": "3:1",
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
       "notes": "",
-      "referee": "",
+      "referee": "赵立强",
       "assistRefs": "",
-      "refFee": null,
+      "refFee": 40,
+      "manualFee": false,
       "change": null,
       "timeHistory": []
     },
@@ -3557,8 +3560,8 @@
       "id": "BQB",
       "captain": "申沛文",
       "depositBalance": 40,
-      "refFeeBalance": 10,
-      "rosterVersion": 14,
+      "refFeeBalance": -10,
+      "rosterVersion": 15,
       "rows": []
     },
     {
@@ -3729,7 +3732,7 @@
       "id": "PSG",
       "captain": "NIMA",
       "depositBalance": 70,
-      "refFeeBalance": -55,
+      "refFeeBalance": -75,
       "rosterVersion": 10,
       "rows": []
     },

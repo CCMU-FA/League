@@ -4342,12 +4342,12 @@
         "docId": "2211128",
         "goals": 0,
         "id": "42",
-        "isEligible": false,
+        "isEligible": true,
         "name": "官子栋",
         "number": "42",
         "redCards": 0,
         "yellowCards": 3,
-        "cardBan": true,
+        "cardBan": false,
         "playerKey": "4a7b97945fe6894aa0edba58",
         "banConflicts": [],
         "teamHistory": [
@@ -4365,16 +4365,24 @@
         "moves": [],
         "seasonGames": 0,
         "seasonSeconds": 0,
-        "cardSources": [
-          "179002786698937"
-        ],
-        "cardRemaining": 1,
-        "servedBans": []
+        "cardSources": [],
+        "cardRemaining": 0,
+        "servedBans": [
+          {
+            "matchId": "ref-2026-12-24-PSG-BQB",
+            "round": 9,
+            "teamId": "BQB",
+            "extra": false,
+            "extraSince": null,
+            "card": true,
+            "cardMatch": "179002786698937"
+          }
+        ]
       }
     ],
     "points": 10,
-    "refFeeBalance": 10,
-    "rosterVersion": 14,
+    "refFeeBalance": -10,
+    "rosterVersion": 15,
     "wins": 3,
     "formerPlayers": [],
     "transferRound": 8,
@@ -8735,7 +8743,7 @@
       }
     ],
     "points": 6,
-    "refFeeBalance": -55,
+    "refFeeBalance": -75,
     "rosterVersion": 10,
     "wins": 2,
     "formerPlayers": [],
