@@ -1244,14 +1244,15 @@
     "team1": "BQB",
     "team2": "XZD",
     "time": "2026-11-29T10:00:00.000Z",
-    "upcoming": true,
-    "version": 1,
+    "upcoming": false,
+    "version": 2,
     "notes": "小纵队弃赛",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": null,
     "manualFee": false,
+    "score": "3:0",
     "referee": "",
     "assistRefs": ""
   }

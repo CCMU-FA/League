@@ -3817,7 +3817,7 @@
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 23,
-    "goalsFor": 15,
+    "goalsFor": 18,
     "id": "BQB",
     "level": "甲级",
     "losses": 6,
@@ -4372,10 +4372,10 @@
         "servedBans": []
       }
     ],
-    "points": 7,
+    "points": 10,
     "refFeeBalance": 70,
     "rosterVersion": 14,
-    "wins": 2,
+    "wins": 3,
     "formerPlayers": [],
     "transferRound": 8,
     "beforePlayers": [
@@ -7413,11 +7413,11 @@
     "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
-    "goalsAgainst": 18,
+    "goalsAgainst": 21,
     "goalsFor": 9,
     "id": "XZD",
     "level": "甲级",
-    "losses": 6,
+    "losses": 7,
     "name": "海底小纵队",
     "players": [
       {
