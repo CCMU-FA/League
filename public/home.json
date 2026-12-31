@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 159,
-  "generatedAt": 1798694644653,
+  "revision": 160,
+  "generatedAt": 1798694702308,
   "teams": [
     {
       "id": "XZT",
@@ -3253,13 +3253,14 @@
       "team2": "XZD",
       "upcoming": false,
       "score": "4:1",
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
-      "notes": "海底小纵队使用已转会球员，判负。保留现场比分 4:1 和全部进球，37:27 进球计陈舒简。",
+      "notes": "海底小纵队使用已转会球员，判负。保留现场比分 4:1 和全部进球。",
       "referee": "",
       "assistRefs": "",
       "refFee": null,
+      "manualFee": false,
       "change": null,
       "timeHistory": []
     },
@@ -3672,7 +3673,7 @@
       "captain": "王唯一",
       "depositBalance": 100,
       "refFeeBalance": -10,
-      "rosterVersion": 20,
+      "rosterVersion": 22,
       "rows": [
         [
           "7",

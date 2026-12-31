@@ -276,14 +276,15 @@
     "team2": "XZD",
     "time": "2026-12-21T09:24:46.000Z",
     "upcoming": false,
-    "version": 2,
-    "notes": "海底小纵队使用已转会球员，判负。保留现场比分 4:1 和全部进球，37:27 进球计陈舒简。",
+    "version": 3,
+    "notes": "海底小纵队使用已转会球员，判负。保留现场比分 4:1 和全部进球。",
     "location": "",
     "venue": "",
     "change": null,
     "refFee": null,
     "resultKind": "normal",
     "score": "4:1",
+    "manualFee": false,
     "referee": "",
     "assistRefs": ""
   }
