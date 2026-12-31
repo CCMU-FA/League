@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 177,
-  "generatedAt": 1798699168453,
+  "revision": 178,
+  "generatedAt": 1798699198457,
   "teams": [
     {
       "id": "XZT",
@@ -2935,14 +2935,14 @@
       "team2": "BQB",
       "upcoming": false,
       "score": "0:3",
-      "version": 4,
+      "version": 5,
       "location": "南",
       "venue": "南",
       "notes": "",
       "referee": "王巍",
       "assistRefs": "",
-      "refFee": null,
-      "manualFee": false,
+      "refFee": 0,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
