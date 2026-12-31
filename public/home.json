@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 167,
-  "generatedAt": 1798695131975,
+  "revision": 169,
+  "generatedAt": 1798695161916,
   "teams": [
     {
       "id": "XZT",
@@ -175,11 +175,11 @@
       "abbr": "XZD",
       "level": "甲级",
       "wins": 2,
-      "draws": 2,
-      "losses": 4,
+      "draws": 1,
+      "losses": 5,
       "goalsFor": 9,
       "goalsAgainst": 18,
-      "points": 8,
+      "points": 7,
       "forfeits": 0,
       "fairPlayPoints": 100,
       "formerPlayers": [
@@ -238,11 +238,11 @@
       "abbr": "PSG",
       "level": "甲级",
       "wins": 2,
-      "draws": 1,
-      "losses": 7,
+      "draws": 0,
+      "losses": 8,
       "goalsFor": 11,
       "goalsAgainst": 26,
-      "points": 7,
+      "points": 6,
       "forfeits": 0,
       "fairPlayPoints": 100,
       "formerPlayers": []

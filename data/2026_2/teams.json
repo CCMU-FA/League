@@ -7410,14 +7410,14 @@
     "abbr": "XZD",
     "captain": "宋有光",
     "depositBalance": 100,
-    "draws": 2,
+    "draws": 1,
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 18,
     "goalsFor": 9,
     "id": "XZD",
     "level": "甲级",
-    "losses": 4,
+    "losses": 5,
     "name": "海底小纵队",
     "players": [
       {
@@ -7989,7 +7989,7 @@
         "servedBans": []
       }
     ],
-    "points": 8,
+    "points": 7,
     "refFeeBalance": 40,
     "rosterVersion": 7,
     "wins": 2,
@@ -8145,14 +8145,14 @@
     "abbr": "PSG",
     "captain": "NIMA",
     "depositBalance": 70,
-    "draws": 1,
+    "draws": 0,
     "fairPlayPoints": 100,
     "forfeits": 0,
     "goalsAgainst": 26,
     "goalsFor": 11,
     "id": "PSG",
     "level": "甲级",
-    "losses": 7,
+    "losses": 8,
     "name": "PASARGAD",
     "players": [
       {
@@ -8734,7 +8734,7 @@
         "servedBans": []
       }
     ],
-    "points": 7,
+    "points": 6,
     "refFeeBalance": -35,
     "rosterVersion": 10,
     "wins": 2,
