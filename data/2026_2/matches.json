@@ -1080,7 +1080,7 @@
     "team2": "XZD",
     "time": "2026-12-21T09:24:46.000Z",
     "upcoming": false,
-    "version": 4,
+    "version": 5,
     "notes": "海底小纵队使用已转会球员，判负。保留现场比分 4:1 和全部进球。",
     "location": "",
     "venue": "",
@@ -1088,7 +1088,8 @@
     "refFee": 40,
     "resultKind": "normal",
     "score": "4:1",
-    "manualFee": false,
+    "manualFee": true,
+    "round": 9,
     "referee": "赵立强",
     "assistRefs": ""
   },
