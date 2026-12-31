@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 185,
-  "generatedAt": 1798700021461,
+  "revision": 186,
+  "generatedAt": 1798700051510,
   "teams": [
     {
       "id": "XZT",
@@ -2841,14 +2841,14 @@
       "team2": "QX",
       "upcoming": false,
       "score": "2:1",
-      "version": 19,
+      "version": 20,
       "location": "",
       "venue": "",
       "notes": "",
       "referee": "王巍",
       "assistRefs": "",
-      "refFee": null,
-      "manualFee": false,
+      "refFee": 40,
+      "manualFee": true,
       "change": null,
       "timeHistory": []
     },
@@ -3474,7 +3474,7 @@
       "id": "XZT",
       "captain": "张家齐",
       "depositBalance": 70,
-      "refFeeBalance": 25,
+      "refFeeBalance": 5,
       "rosterVersion": 17,
       "rows": []
     },
@@ -3668,7 +3668,7 @@
       "id": "QX",
       "captain": "杨轹文",
       "depositBalance": 100,
-      "refFeeBalance": -10,
+      "refFeeBalance": -30,
       "rosterVersion": 10,
       "rows": [
         [

@@ -645,7 +645,7 @@
       }
     ],
     "points": 12,
-    "refFeeBalance": 25,
+    "refFeeBalance": 5,
     "rosterVersion": 17,
     "wins": 4,
     "formerPlayers": [],
@@ -6752,7 +6752,7 @@
       }
     ],
     "points": 22,
-    "refFeeBalance": -10,
+    "refFeeBalance": -30,
     "rosterVersion": 10,
     "wins": 7,
     "formerPlayers": [],
