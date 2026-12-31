@@ -2988,7 +2988,7 @@
       }
     ],
     "points": 29,
-    "refFeeBalance": 50,
+    "refFeeBalance": -25,
     "rosterVersion": 11,
     "wins": 9,
     "formerPlayers": [],

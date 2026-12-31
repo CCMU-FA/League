@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 187,
-  "generatedAt": 1798700081355,
+  "revision": 188,
+  "generatedAt": 1798700951173,
   "teams": [
     {
       "id": "XZT",
@@ -3498,7 +3498,7 @@
       "id": "BGT",
       "captain": "佧米力江·图尔迪",
       "depositBalance": 70,
-      "refFeeBalance": 50,
+      "refFeeBalance": -25,
       "rosterVersion": 11,
       "rows": []
     },
