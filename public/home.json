@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 189,
-  "generatedAt": 1798700993090,
+  "revision": 190,
+  "generatedAt": 1798701034902,
   "teams": [
     {
       "id": "XZT",
@@ -3736,7 +3736,7 @@
       "id": "PSG",
       "captain": "NIMA",
       "depositBalance": 70,
-      "refFeeBalance": -75,
+      "refFeeBalance": -10,
       "rosterVersion": 10,
       "rows": []
     },
