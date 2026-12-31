@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 181,
-  "generatedAt": 1798699288468,
+  "revision": 182,
+  "generatedAt": 1798699319596,
   "teams": [
     {
       "id": "XZT",
@@ -3393,10 +3393,10 @@
       "team2": "BQB",
       "upcoming": false,
       "score": "0:3",
-      "version": 2,
+      "version": 3,
       "location": "",
       "venue": "",
-      "notes": "",
+      "notes": "选择题弃赛",
       "referee": "",
       "assistRefs": "",
       "refFee": null,
