@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 162,
-  "generatedAt": 1798694762136,
+  "revision": 163,
+  "generatedAt": 1798694805296,
   "teams": [
     {
       "id": "XZT",
@@ -2741,13 +2741,13 @@
       "team2": "PSG",
       "upcoming": false,
       "score": "3:0",
-      "version": 3,
+      "version": 4,
       "location": "北",
       "venue": "北",
       "notes": "PASARGAD 违规上人，判选择题对对队 3:0 胜。保留现场事件和牌，现场入球不计射手榜。",
-      "referee": "",
+      "referee": "刘俊辉",
       "assistRefs": "",
-      "refFee": null,
+      "refFee": 30,
       "manualFee": false,
       "change": null,
       "timeHistory": []
@@ -3403,7 +3403,7 @@
       "id": "XZT",
       "captain": "张家齐",
       "depositBalance": 70,
-      "refFeeBalance": 0,
+      "refFeeBalance": -15,
       "rosterVersion": 17,
       "rows": []
     },
@@ -3665,7 +3665,7 @@
       "id": "PSG",
       "captain": "NIMA",
       "depositBalance": 70,
-      "refFeeBalance": -5,
+      "refFeeBalance": -20,
       "rosterVersion": 10,
       "rows": []
     },
