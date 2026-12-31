@@ -1236,5 +1236,23 @@
     "score": "0:0",
     "referee": "张兴源",
     "assistRefs": ""
+  },
+  {
+    "id": "myb4rmlc-arko7zij09r-tqp8uungx7",
+    "resultKind": "forfeit",
+    "round": 8,
+    "team1": "BQB",
+    "team2": "XZD",
+    "time": "2026-11-29T10:00:00.000Z",
+    "upcoming": true,
+    "version": 1,
+    "notes": "小纵队弃赛",
+    "location": "",
+    "venue": "",
+    "change": null,
+    "refFee": null,
+    "manualFee": false,
+    "referee": "",
+    "assistRefs": ""
   }
 ]

@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 170,
-  "generatedAt": 1798695202869,
+  "revision": 171,
+  "generatedAt": 1798695382192,
   "teams": [
     {
       "id": "XZT",
@@ -3413,6 +3413,25 @@
       "referee": "张兴源",
       "assistRefs": "",
       "refFee": 30,
+      "manualFee": false,
+      "change": null,
+      "timeHistory": []
+    },
+    {
+      "id": "myb4rmlc-arko7zij09r-tqp8uungx7",
+      "round": 8,
+      "resultKind": "forfeit",
+      "time": "2026-11-29T10:00:00.000Z",
+      "team1": "BQB",
+      "team2": "XZD",
+      "upcoming": true,
+      "version": 1,
+      "location": "",
+      "venue": "",
+      "notes": "小纵队弃赛",
+      "referee": "",
+      "assistRefs": "",
+      "refFee": null,
       "manualFee": false,
       "change": null,
       "timeHistory": []
