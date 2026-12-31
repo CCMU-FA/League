@@ -1,8 +1,8 @@
 {
   "format": 2,
   "season": "2026_2",
-  "revision": 160,
-  "generatedAt": 1798694702308,
+  "revision": 161,
+  "generatedAt": 1798694732626,
   "teams": [
     {
       "id": "XZT",
@@ -3253,13 +3253,13 @@
       "team2": "XZD",
       "upcoming": false,
       "score": "4:1",
-      "version": 3,
+      "version": 4,
       "location": "",
       "venue": "",
       "notes": "海底小纵队使用已转会球员，判负。保留现场比分 4:1 和全部进球。",
-      "referee": "",
+      "referee": "赵立强",
       "assistRefs": "",
-      "refFee": null,
+      "refFee": 40,
       "manualFee": false,
       "change": null,
       "timeHistory": []
@@ -3402,7 +3402,7 @@
       "id": "XZT",
       "captain": "张家齐",
       "depositBalance": 70,
-      "refFeeBalance": 20,
+      "refFeeBalance": 0,
       "rosterVersion": 17,
       "rows": []
     },
@@ -3656,7 +3656,7 @@
       "id": "XZD",
       "captain": "宋有光",
       "depositBalance": 100,
-      "refFeeBalance": 75,
+      "refFeeBalance": 55,
       "rosterVersion": 7,
       "rows": []
     },
@@ -3673,7 +3673,7 @@
       "captain": "王唯一",
       "depositBalance": 100,
       "refFeeBalance": -10,
-      "rosterVersion": 22,
+      "rosterVersion": 24,
       "rows": [
         [
           "7",
